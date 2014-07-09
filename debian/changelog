@@ -1,0 +1,6 @@
+kglobalaccel (5.0.0-0ubuntu1) utopic; urgency=medium
+
+  [ Jonathan Riddell ]
+  * Initial stable upstream release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Wed, 09 Jul 2014 18:21:24 +0200
