@@ -22,42 +22,42 @@ msgstr ""
 "X-Environment: kde\n"
 "X-Wrapping: fine\n"
 
-#: kglobalaccel.cpp:508
+#: kglobalaccel.cpp:511
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Сукоб са глобалном пречицом"
 
-#: kglobalaccel.cpp:509
+#: kglobalaccel.cpp:512
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
-"The '%1' key combination has already been allocated to the global action \""
-"%2\" in %3.\n"
+"The '%1' key combination has already been allocated to the global action "
+"\"%2\" in %3.\n"
 "Do you want to reassign it from that action to the current one?"
 msgstr ""
 "Комбинација тастера %1 већ је додељена глобалној радњи „%2“ у %3.\n"
 "Желите ли ипак да доделите ову комбинацију текућој радњи?"
 
-#: kglobalaccel.cpp:518 kglobalaccel.cpp:562
+#: kglobalaccel.cpp:521 kglobalaccel.cpp:565
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Поново додели"
 
-#: kglobalaccel.cpp:540
+#: kglobalaccel.cpp:543
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "Комбинацију тастера %1 региструје програм %2 за радњу „%3“:"
 
 # >> Appended as list items to the following message.
-#: kglobalaccel.cpp:547
+#: kglobalaccel.cpp:550
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "у контексту „%1“ за радњу „%2“\n"
 
 # >> %3 is an assembly of list items for the previous message
-#: kglobalaccel.cpp:551
+#: kglobalaccel.cpp:554
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -67,7 +67,7 @@ msgstr ""
 "Комбинацију тастера %1 региструје програм %2:\n"
 "%3"
 
-#: kglobalaccel.cpp:557
+#: kglobalaccel.cpp:560
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Сукоб са регистрованом глобалном пречицом"
