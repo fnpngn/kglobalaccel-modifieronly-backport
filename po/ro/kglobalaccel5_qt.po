@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2014-03-26 19:20+0200\n"
+"PO-Revision-Date: 2014-08-16 14:50+0300\n"
 "Last-Translator: Sergiu Bivol <sergiu@ase.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
 "Language: ro\n"
@@ -20,8 +20,6 @@ msgstr ""
 "20)) ? 1 : 2;\n"
 
 #: kglobalaccel.cpp:511
-#, fuzzy
-#| msgid "Conflict with Global Shortcut"
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Conflict cu un accelerator global"
@@ -43,8 +41,6 @@ msgstr ""
 "Doriți să o reatribuiți de la acea acțiune la aceasta curentă?"
 
 #: kglobalaccel.cpp:521 kglobalaccel.cpp:565
-#, fuzzy
-#| msgid "Reassign"
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Reatribuie"
