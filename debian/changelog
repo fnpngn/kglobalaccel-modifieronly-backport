@@ -1,3 +1,10 @@
+kglobalaccel (5.2.0-0ubuntu1) utopic; urgency=medium
+
+  * New upstream release
+  * Use pkg-kde-tools version 3 scripts
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 22 Sep 2014 19:51:50 +0200
+
 kglobalaccel (5.1.0-0ubuntu1) utopic; urgency=medium
 
   [ Scarlett Clark ]
