@@ -1,14 +1,13 @@
 Source: kglobalaccel
 Section: libs
 Priority: optional
-Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
-XSBC-Original-Maintainer: Jonathan Riddell <jriddell@ubuntu.com>
+Maintainer: Debian/Kubuntu Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Maximiliano Curia <maxy@debian.org>
 Build-Depends: cmake,
                debhelper (>= 9.0.0),
                extra-cmake-modules (>= 1.2.0),
                libqt5x11extras5-dev,
                pkg-kde-tools (>= 0.15.15ubuntu1~),
-               qt5-default,
                qtbase5-dev,
                qttools5-dev,
                qttools5-dev-tools,
@@ -16,8 +15,8 @@ Build-Depends: cmake,
                xvfb
 Standards-Version: 3.9.5
 Homepage: https://projects.kde.org/projects/frameworks/kglobalaccel
-Vcs-Browser: http://bazaar.launchpad.net/~kubuntu-packagers/kubuntu-packaging-next/kglobalaccel
-Vcs-Bzr: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging-next/kglobalaccel
+Vcs-Browser: http://anonscm.debian.org/gitweb/?p=pkg-kde/frameworks/kglobalaccel.git
+Vcs-Git: git://anonscm.debian.org/pkg-kde/frameworks/kglobalaccel.git
 
 Package: libkf5globalaccel-dev
 Section: libdevel
