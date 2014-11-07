@@ -20,6 +20,7 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: qtrich\n"
 "X-Environment: kde\n"
+"X-Qt-Contexts: true\n"
 
 #: kglobalaccel.cpp:511
 msgctxt "KGlobalAccel|"
