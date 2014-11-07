@@ -28,6 +28,7 @@ msgstr ""
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
+"X-Qt-Contexts: true\n"
 
 #: kglobalaccel.cpp:511
 #, fuzzy

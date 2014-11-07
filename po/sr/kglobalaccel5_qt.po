@@ -21,6 +21,7 @@ msgstr ""
 "X-Text-Markup: qtrich\n"
 "X-Environment: kde\n"
 "X-Wrapping: fine\n"
+"X-Qt-Contexts: true\n"
 
 #: kglobalaccel.cpp:511
 msgctxt "KGlobalAccel|"

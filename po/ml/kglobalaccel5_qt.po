@@ -22,6 +22,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: KBabel 1.11.4\n"
 "X-Poedit-Country: INDIA\n"
+"X-Qt-Contexts: true\n"
 
 #: kglobalaccel.cpp:511
 #, fuzzy
