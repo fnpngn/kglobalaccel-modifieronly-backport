@@ -1,4 +1,4 @@
-# Translation of kdelibs4 to Northern Sami
+# Translation of kglobalaccel5_qt to Northern Sami
 #
 # Børre Gaup <boerre@skolelinux.no>, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012.
 msgid ""
@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
+"X-Text-Markup: qtrich\n"
 "X-Qt-Contexts: true\n"
 
 #: kglobalaccel.cpp:511
