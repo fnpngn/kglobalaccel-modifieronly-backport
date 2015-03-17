@@ -19,14 +19,14 @@ msgstr ""
 "X-Poedit-Language: asturian\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:511
+#: kglobalaccel.cpp:512
 #, fuzzy
 #| msgid "Conflict with Global Shortcut"
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Engarradiella con accesu rápidu global"
 
-#: kglobalaccel.cpp:512
+#: kglobalaccel.cpp:513
 #, fuzzy, qt-format
 #| msgid ""
 #| "The '%1' key combination has already been allocated to the global action "
@@ -41,14 +41,14 @@ msgstr ""
 "La combinación de tecles «%1» yá ta asignada a l'aición global «%2» en %3.\n"
 "¿Quier reasignala d'esa aición a l'aición actual?"
 
-#: kglobalaccel.cpp:521 kglobalaccel.cpp:565
+#: kglobalaccel.cpp:522 kglobalaccel.cpp:566
 #, fuzzy
 #| msgid "Reassign"
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Reasignar"
 
-#: kglobalaccel.cpp:543
+#: kglobalaccel.cpp:544
 #, fuzzy, qt-format
 #| msgid ""
 #| "The '%1' key combination is registered by application %2 for action %3:"
@@ -58,14 +58,14 @@ msgstr ""
 "La combinación de tecles «%1» ta rexistrada pola aplicación %2 pa l'aición "
 "%3:"
 
-#: kglobalaccel.cpp:550
+#: kglobalaccel.cpp:551
 #, fuzzy, qt-format
 #| msgid "In context '%1' for action '%2'\n"
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "Nel contestu «%1» pa l'aición «%2»\n"
 
-#: kglobalaccel.cpp:554
+#: kglobalaccel.cpp:555
 #, fuzzy, qt-format
 #| msgid ""
 #| "The '%1' key combination is registered by application %2.\n"
@@ -78,7 +78,7 @@ msgstr ""
 "La combinación de tecles «%1» ta rexistrada pola aplicación %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:560
+#: kglobalaccel.cpp:561
 #, fuzzy
 #| msgid "Conflict With Registered Global Shortcut"
 msgctxt "KGlobalAccel|"
