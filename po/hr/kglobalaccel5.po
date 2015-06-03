@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kglobalaccel\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
-"POT-Creation-Date: 2014-09-09 10:29+0000\n"
+"POT-Creation-Date: 2015-04-23 08:43+0000\n"
 "PO-Revision-Date: 2009-08-25 09:40+0200\n"
 "Last-Translator: Zarko Pintar <zarko.pintar@gmail.com>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -28,22 +28,22 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "zarko.pintar@gmail.com"
 
-#: main.cpp:61 main.cpp:63
+#: main.cpp:62 main.cpp:64
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE Global Shortcuts Service"
 
-#: main.cpp:65
+#: main.cpp:66
 msgid "(C) 2007-2009  Andreas Hartmetz, Michael Jansen"
 msgstr "© 2007–2009  Andreas Hartmetz, Michael Jansen"
 
-#: main.cpp:66
+#: main.cpp:67
 msgid "Andreas Hartmetz"
 msgstr "Andreas Hartmetz"
 
-#: main.cpp:66 main.cpp:67
+#: main.cpp:67 main.cpp:68
 msgid "Maintainer"
 msgstr "Održavatelj"
 
-#: main.cpp:67
+#: main.cpp:68
 msgid "Michael Jansen"
 msgstr "Michael Jansen"
