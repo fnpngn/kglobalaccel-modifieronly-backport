@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
-"POT-Creation-Date: 2014-09-09 10:29+0000\n"
+"POT-Creation-Date: 2015-04-23 08:43+0000\n"
 "PO-Revision-Date: 2011-09-17 21:24+0200\n"
 "Last-Translator: Dimitrios Glentadakis <dglent@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -26,22 +26,22 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "dglent@gmail.com"
 
-#: main.cpp:61 main.cpp:63
+#: main.cpp:62 main.cpp:64
 msgid "KDE Global Shortcuts Service"
 msgstr "Υπηρεσία καθολικών συντομεύσεων του KDE"
 
-#: main.cpp:65
+#: main.cpp:66
 msgid "(C) 2007-2009  Andreas Hartmetz, Michael Jansen"
 msgstr "(C) 2007-2009  Andreas Hartmetz, Michael Jansen"
 
-#: main.cpp:66
+#: main.cpp:67
 msgid "Andreas Hartmetz"
 msgstr "Andreas Hartmetz"
 
-#: main.cpp:66 main.cpp:67
+#: main.cpp:67 main.cpp:68
 msgid "Maintainer"
 msgstr "Συντηρητής"
 
-#: main.cpp:67
+#: main.cpp:68
 msgid "Michael Jansen"
 msgstr "Michael Jansen"

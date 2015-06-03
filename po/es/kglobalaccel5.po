@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
-"POT-Creation-Date: 2014-09-09 10:29+0000\n"
+"POT-Creation-Date: 2015-04-23 08:43+0000\n"
 "PO-Revision-Date: 2014-04-09 12:15+0200\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -25,22 +25,22 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "ecuadra@eloihr.net"
 
-#: main.cpp:61 main.cpp:63
+#: main.cpp:62 main.cpp:64
 msgid "KDE Global Shortcuts Service"
 msgstr "Servicio de accesos rápidos de teclado globales de KDE"
 
-#: main.cpp:65
+#: main.cpp:66
 msgid "(C) 2007-2009  Andreas Hartmetz, Michael Jansen"
 msgstr "© 2007-2009  Andreas Hartmetz, Michael Jansen"
 
-#: main.cpp:66
+#: main.cpp:67
 msgid "Andreas Hartmetz"
 msgstr "Andreas Hartmetz"
 
-#: main.cpp:66 main.cpp:67
+#: main.cpp:67 main.cpp:68
 msgid "Maintainer"
 msgstr "Encargado"
 
-#: main.cpp:67
+#: main.cpp:68
 msgid "Michael Jansen"
 msgstr "Michael Jansen"

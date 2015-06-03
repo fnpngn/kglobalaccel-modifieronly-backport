@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdebase trunk\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
-"POT-Creation-Date: 2014-09-09 10:29+0000\n"
+"POT-Creation-Date: 2015-04-23 08:43+0000\n"
 "PO-Revision-Date: 2010-02-12 12:18+0530\n"
 "Last-Translator: Manoj.K <manojkmohanme03107@gmail.com>\n"
 "Language-Team: Malayalam <smc-discuss@googlegroups.com>\n"
@@ -25,22 +25,22 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "manojkmohanme03107@gmail.com"
 
-#: main.cpp:61 main.cpp:63
+#: main.cpp:62 main.cpp:64
 msgid "KDE Global Shortcuts Service"
 msgstr "ആഗോള എളുപ്പവഴികള്‍ക്കുള്ള കെഡിഇ സേവനം"
 
-#: main.cpp:65
+#: main.cpp:66
 msgid "(C) 2007-2009  Andreas Hartmetz, Michael Jansen"
 msgstr "(C) 2007-2009  ആന്‍ഡ്രിയാസ് ഹാര്‍ട്ട്മെറ്റ്സ്, മൈക്കല്‍ ജാന്‍സന്‍"
 
-#: main.cpp:66
+#: main.cpp:67
 msgid "Andreas Hartmetz"
 msgstr "ആന്‍ഡ്രിയാസ് ഹാര്‍ട്ട്മെറ്റ്സ്"
 
-#: main.cpp:66 main.cpp:67
+#: main.cpp:67 main.cpp:68
 msgid "Maintainer"
 msgstr "പരിപാലകന്‍"
 
-#: main.cpp:67
+#: main.cpp:68
 msgid "Michael Jansen"
 msgstr "മൈക്കല്‍ ജാന്‍സന്‍"

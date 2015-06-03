@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
-"POT-Creation-Date: 2014-09-09 10:29+0000\n"
-"PO-Revision-Date: 2015-02-27 21:54+0100\n"
+"POT-Creation-Date: 2015-04-23 08:43+0000\n"
+"PO-Revision-Date: 2015-04-06 14:25+0100\n"
 "Last-Translator: enolp <enolp@softastur.org>\n"
 "Language-Team: Asturian <kde-i18n-doc@kde.org>\n"
 "Language: ast\n"
@@ -17,30 +17,37 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 2.0\n"
 
+#, fuzzy
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
 msgstr "Softastur"
 
+#, fuzzy
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "alministradores@softastur.org"
 
-#: main.cpp:61 main.cpp:63
+#: main.cpp:62 main.cpp:64
+#, fuzzy
 msgid "KDE Global Shortcuts Service"
 msgstr "Serviciu d'atayos global KDE"
 
-#: main.cpp:65
+#: main.cpp:66
+#, fuzzy
 msgid "(C) 2007-2009  Andreas Hartmetz, Michael Jansen"
 msgstr "(C) 2007-2009  Andreas Hartmetz, Michael Jansen"
 
-#: main.cpp:66
+#: main.cpp:67
+#, fuzzy
 msgid "Andreas Hartmetz"
 msgstr "Andreas Hartmetz"
 
-#: main.cpp:66 main.cpp:67
+#: main.cpp:67 main.cpp:68
+#, fuzzy
 msgid "Maintainer"
 msgstr "Caltenedor"
 
-#: main.cpp:67
+#: main.cpp:68
+#, fuzzy
 msgid "Michael Jansen"
 msgstr "Michael Jansen"
