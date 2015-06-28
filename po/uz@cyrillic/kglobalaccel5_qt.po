@@ -73,3 +73,15 @@ msgstr ""
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Умумий тугмалар бирикмаси билан муаммо"
+
+#: runtime/main.cpp:61 runtime/main.cpp:63
+#, fuzzy
+msgctxt "QObject|"
+msgid "KDE Global Shortcuts Service"
+msgstr "Тугмалар бирикмаси"
+
+#: runtime/main.cpp:66 runtime/main.cpp:67
+#, fuzzy
+msgctxt "QObject|"
+msgid "Maintainer"
+msgstr "Oйна"

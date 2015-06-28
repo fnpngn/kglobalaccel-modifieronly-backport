@@ -65,3 +65,15 @@ msgstr "'%1' ही कळ संयोजना आधीच %2 या अन�
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "पंजीकृत जागतिक शॉर्टकटसह मतभेद"
+
+#: runtime/main.cpp:61 runtime/main.cpp:63
+msgctxt "QObject|"
+msgid "KDE Global Shortcuts Service"
+msgstr ""
+
+#: runtime/main.cpp:66 runtime/main.cpp:67
+#, fuzzy
+#| msgid "Maintainer"
+msgctxt "QObject|"
+msgid "Maintainer"
+msgstr "व्यवस्थापक"
