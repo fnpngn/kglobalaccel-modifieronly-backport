@@ -85,3 +85,15 @@ msgstr ""
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Croestyniad efo Byrlwybr Eang"
+
+#: runtime/main.cpp:61 runtime/main.cpp:63
+#, fuzzy
+msgctxt "QObject|"
+msgid "KDE Global Shortcuts Service"
+msgstr "Byrlwybrau"
+
+#: runtime/main.cpp:66 runtime/main.cpp:67
+#, fuzzy
+msgctxt "QObject|"
+msgid "Maintainer"
+msgstr "Ffenest"

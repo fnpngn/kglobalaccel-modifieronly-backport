@@ -81,3 +81,15 @@ msgstr ""
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "ग्लोबल शार्टकट केर परस्पर विरोध मे अछि"
+
+#: runtime/main.cpp:61 runtime/main.cpp:63
+msgctxt "QObject|"
+msgid "KDE Global Shortcuts Service"
+msgstr ""
+
+#: runtime/main.cpp:66 runtime/main.cpp:67
+#, fuzzy
+#| msgid "Maintainer"
+msgctxt "QObject|"
+msgid "Maintainer"
+msgstr "अनुरक्षक"
