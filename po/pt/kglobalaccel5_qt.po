@@ -10,12 +10,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: kglobalaccel.cpp:512
+#: kglobalaccel.cpp:520
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Conflito com o Atalho Global"
 
-#: kglobalaccel.cpp:513
+#: kglobalaccel.cpp:521
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -26,25 +26,25 @@ msgstr ""
 "A combinação de teclas '%1' já foi atribuída à acção global \"%2\" em %3.\n"
 "Deseja atribui-la de novo dessa acção para a actual?"
 
-#: kglobalaccel.cpp:522 kglobalaccel.cpp:566
+#: kglobalaccel.cpp:530 kglobalaccel.cpp:574
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Atribuir de Novo"
 
-#: kglobalaccel.cpp:544
+#: kglobalaccel.cpp:552
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 "A combinação de teclas '%1' está registada pela aplicação %2 para a acção %3:"
 
-#: kglobalaccel.cpp:551
+#: kglobalaccel.cpp:559
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "No contexto '%1' da acção '%2'\n"
 
-#: kglobalaccel.cpp:555
+#: kglobalaccel.cpp:563
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -54,7 +54,7 @@ msgstr ""
 "A combinação de teclas '%1' está registada pela aplicação %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:561
+#: kglobalaccel.cpp:569
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Conflito com o Atalho Global Registado"
