@@ -29,12 +29,12 @@ msgstr ""
 "|| n%100>=20) ? 1 : 2);\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:512
+#: kglobalaccel.cpp:520
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Konflikt ze skrótem globalnym"
 
-#: kglobalaccel.cpp:513
+#: kglobalaccel.cpp:521
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -45,12 +45,12 @@ msgstr ""
 "Kombinacja klawiszy %1 została przypisana globalnemu działaniu \"%2\" w %3.\n"
 "Czy przypisać ją zamiast tego aktualnemu działaniu?"
 
-#: kglobalaccel.cpp:522 kglobalaccel.cpp:566
+#: kglobalaccel.cpp:530 kglobalaccel.cpp:574
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Przypisz ponownie"
 
-#: kglobalaccel.cpp:544
+#: kglobalaccel.cpp:552
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
@@ -58,13 +58,13 @@ msgstr ""
 "Kombinacja klawiszy '%1' jest zarejestrowana przez program %2 dla działania "
 "%3:"
 
-#: kglobalaccel.cpp:551
+#: kglobalaccel.cpp:559
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "W kontekście '%1' dla działania '%2'\n"
 
-#: kglobalaccel.cpp:555
+#: kglobalaccel.cpp:563
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -74,7 +74,7 @@ msgstr ""
 "Kombinacja klawiszy '%1' jest zarejestrowana przez program %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:561
+#: kglobalaccel.cpp:569
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konflikt z zarejestrowanym skrótem globalnym"
