@@ -1,3 +1,9 @@
+kglobalaccel (5.13.0-1) unstable; urgency=medium
+
+  * New upstream release (5.13.0).
+
+ -- Maximiliano Curia <maxy@debian.org>  Sun, 30 Aug 2015 20:02:00 +0200
+
 kglobalaccel (5.12.0-1) unstable; urgency=medium
 
   * New upstream release (5.12.0).

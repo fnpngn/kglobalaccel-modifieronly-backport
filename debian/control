@@ -5,13 +5,13 @@ Maintainer: Debian/Kubuntu Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Uploaders: Maximiliano Curia <maxy@debian.org>
 Build-Depends: cmake (>= 2.8.12),
                debhelper (>= 9),
-               extra-cmake-modules (>= 5.11.0~),
-               libkf5config-dev (>= 5.11.0~),
-               libkf5coreaddons-dev (>= 5.11.0~),
-               libkf5crash-dev (>= 5.11.0~),
-               libkf5dbusaddons-dev (>= 5.11.0~),
+               extra-cmake-modules (>= 5.12.0~),
+               libkf5config-dev (>= 5.12.0~),
+               libkf5coreaddons-dev (>= 5.12.0~),
+               libkf5crash-dev (>= 5.12.0~),
+               libkf5dbusaddons-dev (>= 5.12.0~),
                libkf5i18n-dev (>= 5.10.0~),
-               libkf5windowsystem-dev (>= 5.11.0~),
+               libkf5windowsystem-dev (>= 5.12.0~),
                libqt5x11extras5-dev (>= 5.4),
                libx11-dev,
                libxcb-keysyms1-dev,
@@ -25,7 +25,6 @@ Build-Depends: cmake (>= 2.8.12),
                xauth,
                xvfb
 Standards-Version: 3.9.6
-XS-Testsuite: autopkgtest
 Homepage: https://projects.kde.org/projects/frameworks/kglobalaccel
 Vcs-Browser: http://anonscm.debian.org/cgit/pkg-kde/frameworks/kglobalaccel.git
 Vcs-Git: git://anonscm.debian.org/pkg-kde/frameworks/kglobalaccel.git
@@ -70,7 +69,7 @@ Description: Configurable global shortcut support - private runtime library
  the application's window does not need focus for them to be
  activated.
  .
- This library is considered private and must not be used by by users of
+ This library is considered private and must not be used by users of
  KGlobalAccel.
 
 Package: libkf5globalaccel-bin
