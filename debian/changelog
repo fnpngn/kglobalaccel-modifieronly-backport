@@ -1,3 +1,9 @@
+kglobalaccel (5.13.0-2) unstable; urgency=medium
+
+  * Bump build dependencies versions.
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 01 Sep 2015 15:41:20 +0200
+
 kglobalaccel (5.13.0-1) unstable; urgency=medium
 
   * New upstream release (5.13.0).
