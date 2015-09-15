@@ -1,3 +1,10 @@
+kglobalaccel (5.14.0-1) unstable; urgency=medium
+
+  * New upstream release (5.14.0).
+  * Update install files, private library is no longer shipped.
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 15 Sep 2015 13:49:30 +0200
+
 kglobalaccel (5.13.0-2) unstable; urgency=medium
 
   * Bump build dependencies versions.
