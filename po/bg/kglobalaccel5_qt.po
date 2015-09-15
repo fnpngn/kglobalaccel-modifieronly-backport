@@ -22,14 +22,14 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:520
+#: kglobalaccel.cpp:535
 #, fuzzy
 #| msgid "Conflict with Global Shortcut"
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Конфликт с глобална клавишна комбинация"
 
-#: kglobalaccel.cpp:521
+#: kglobalaccel.cpp:536
 #, fuzzy, qt-format
 #| msgid ""
 #| "The '%1' key combination has already been allocated to the global action "
@@ -44,14 +44,14 @@ msgstr ""
 "Клавишната комбинация \"%1\" вече е зададена за действието \"%2\" в %3.\n"
 "Искате ли тя да бъде зададена за това действие?"
 
-#: kglobalaccel.cpp:530 kglobalaccel.cpp:574
+#: kglobalaccel.cpp:545 kglobalaccel.cpp:589
 #, fuzzy
 #| msgid "Reassign"
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Прехвърляне"
 
-#: kglobalaccel.cpp:552
+#: kglobalaccel.cpp:567
 #, fuzzy, qt-format
 #| msgid ""
 #| "The '%1' key combination is registered by application %2 for action %3:"
@@ -60,14 +60,14 @@ msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 "Клавишната комбинация \"%1\" вече е зададена за действието \"%3\" в %2."
 
-#: kglobalaccel.cpp:559
+#: kglobalaccel.cpp:574
 #, fuzzy, qt-format
 #| msgid "Shortcut '%1' for action '%2'\n"
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "Бърз клавиши \"%1\" за действие \"%2\"\n"
 
-#: kglobalaccel.cpp:563
+#: kglobalaccel.cpp:578
 #, fuzzy, qt-format
 #| msgid ""
 #| "The '%1' key combination is registered by application %2.\n"
@@ -80,7 +80,7 @@ msgstr ""
 "Клавишната комбинация \"%1\" вече е зададена за %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:569
+#: kglobalaccel.cpp:584
 #, fuzzy
 #| msgid "Conflict With Registered Global Shortcut"
 msgctxt "KGlobalAccel|"
