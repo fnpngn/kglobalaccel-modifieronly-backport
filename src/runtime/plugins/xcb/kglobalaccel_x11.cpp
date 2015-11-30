@@ -113,70 +113,75 @@ bool KGlobalAccelImpl::grabKey( int keyQt, bool grab )
     if (!keyCodes) {
         return false;
     }
-    xcb_keycode_t keyCodeX = keyCodes[0];
-    free(keyCodes);
+    int i = 0;
+    bool success = !grab;
+    while (keyCodes[i] != XCB_NO_SYMBOL) {
+        xcb_keycode_t keyCodeX = keyCodes[i++];
 
-	// Check if shift needs to be added to the grab since KKeySequenceWidget
-	// can remove shift for some keys. (all the %&* and such)
-	if( !(keyQt & Qt::SHIFT) &&
-	    !KKeyServer::isShiftAsModifierAllowed( keyQt ) &&
-	    keySymX != xcb_key_symbols_get_keysym(m_keySymbols, keyCodeX, 0) &&
-	    keySymX == xcb_key_symbols_get_keysym(m_keySymbols, keyCodeX, 1) )
-	{
-		qCDebug(KGLOBALACCELD) << "adding shift to the grab";
-		keyModX |= KKeyServer::modXShift();
-	}
+        // Check if shift needs to be added to the grab since KKeySequenceWidget
+        // can remove shift for some keys. (all the %&* and such)
+        if( !(keyQt & Qt::SHIFT) &&
+            !KKeyServer::isShiftAsModifierAllowed( keyQt ) &&
+            keySymX != xcb_key_symbols_get_keysym(m_keySymbols, keyCodeX, 0) &&
+            keySymX == xcb_key_symbols_get_keysym(m_keySymbols, keyCodeX, 1) )
+        {
+            qCDebug(KGLOBALACCELD) << "adding shift to the grab";
+            keyModX |= KKeyServer::modXShift();
+        }
 
-	keyModX &= g_keyModMaskXAccel; // Get rid of any non-relevant bits in mod
+        keyModX &= g_keyModMaskXAccel; // Get rid of any non-relevant bits in mod
 
-	if( !keyCodeX ) {
-		qCDebug(KGLOBALACCELD) << "keyQt (0x" << hex << keyQt << ") was resolved to x11 keycode 0";
-		return false;
-	}
+        if( !keyCodeX ) {
+            qCDebug(KGLOBALACCELD) << "keyQt (0x" << hex << keyQt << ") was resolved to x11 keycode 0";
+            continue;
+        }
 
-	// We'll have to grab 8 key modifier combinations in order to cover all
-	//  combinations of CapsLock, NumLock, ScrollLock.
-	// Does anyone with more X-savvy know how to set a mask on QX11Info::appRootWindow so that
-	//  the irrelevant bits are always ignored and we can just make one XGrabKey
-	//  call per accelerator? -- ellis
-#ifndef NDEBUG
-	QString sDebug = QString("\tcode: 0x%1 state: 0x%2 | ").arg(keyCodeX,0,16).arg(keyModX,0,16);
-#endif
-	uint keyModMaskX = ~g_keyModMaskXOnOrOff;
-        QVector<xcb_void_cookie_t> cookies;
-	for( uint irrelevantBitsMask = 0; irrelevantBitsMask <= 0xff; irrelevantBitsMask++ ) {
-		if( (irrelevantBitsMask & keyModMaskX) == 0 ) {
-#ifndef NDEBUG
-			sDebug += QString("0x%3, ").arg(irrelevantBitsMask, 0, 16);
-#endif
-			if( grab )
-                            cookies << xcb_grab_key_checked(QX11Info::connection(), true,
-                                                            QX11Info::appRootWindow(), keyModX | irrelevantBitsMask,
-                                                            keyCodeX, XCB_GRAB_MODE_ASYNC, XCB_GRAB_MODE_SYNC);
-			else
-                            cookies << xcb_ungrab_key_checked(QX11Info::connection(), keyCodeX,
-                                                              QX11Info::appRootWindow(), keyModX | irrelevantBitsMask);
-		}
-	}
-
-	bool failed = false;
-	if( grab ) {
-            for (int i = 0; i < cookies.size(); ++i) {
-                QScopedPointer<xcb_generic_error_t, QScopedPointerPodDeleter> error(xcb_request_check(QX11Info::connection(), cookies.at(i)));
-                if (!error.isNull()) {
-                    failed = true;
-                }
+        // We'll have to grab 8 key modifier combinations in order to cover all
+        //  combinations of CapsLock, NumLock, ScrollLock.
+        // Does anyone with more X-savvy know how to set a mask on QX11Info::appRootWindow so that
+        //  the irrelevant bits are always ignored and we can just make one XGrabKey
+        //  call per accelerator? -- ellis
+    #ifndef NDEBUG
+        QString sDebug = QString("\tcode: 0x%1 state: 0x%2 | ").arg(keyCodeX,0,16).arg(keyModX,0,16);
+    #endif
+        uint keyModMaskX = ~g_keyModMaskXOnOrOff;
+            QVector<xcb_void_cookie_t> cookies;
+        for( uint irrelevantBitsMask = 0; irrelevantBitsMask <= 0xff; irrelevantBitsMask++ ) {
+            if( (irrelevantBitsMask & keyModMaskX) == 0 ) {
+    #ifndef NDEBUG
+                sDebug += QString("0x%3, ").arg(irrelevantBitsMask, 0, 16);
+    #endif
+                if( grab )
+                    cookies << xcb_grab_key_checked(QX11Info::connection(), true,
+                                                    QX11Info::appRootWindow(), keyModX | irrelevantBitsMask,
+                                                    keyCodeX, XCB_GRAB_MODE_ASYNC, XCB_GRAB_MODE_SYNC);
+                else
+                    cookies << xcb_ungrab_key_checked(QX11Info::connection(), keyCodeX,
+                                                    QX11Info::appRootWindow(), keyModX | irrelevantBitsMask);
             }
-		if( failed ) {
-			qCDebug(KGLOBALACCELD) << "grab failed!\n";
-			for( uint m = 0; m <= 0xff; m++ ) {
-				if(( m & keyModMaskX ) == 0 )
-                                    xcb_ungrab_key(QX11Info::connection(), keyCodeX, QX11Info::appRootWindow(), keyModX | m);
-			}
-		}
-	}
+        }
 
-	return !failed;
+        bool failed = false;
+        if( grab ) {
+                for (int i = 0; i < cookies.size(); ++i) {
+                    QScopedPointer<xcb_generic_error_t, QScopedPointerPodDeleter> error(xcb_request_check(QX11Info::connection(), cookies.at(i)));
+                    if (!error.isNull()) {
+                        failed = true;
+                    }
+                }
+            if( failed ) {
+                qCDebug(KGLOBALACCELD) << "grab failed!\n";
+                for( uint m = 0; m <= 0xff; m++ ) {
+                    if(( m & keyModMaskX ) == 0 )
+                        xcb_ungrab_key(QX11Info::connection(), keyCodeX, QX11Info::appRootWindow(), keyModX | m);
+                }
+            } else {
+                success = true;
+            }
+        }
+    }
+    free(keyCodes);
+	return success;
 }
 
 bool KGlobalAccelImpl::nativeEventFilter(const QByteArray &eventType, void *message, long *)
@@ -246,10 +251,9 @@ bool KGlobalAccelImpl::x11KeyPress(xcb_key_press_event_t *pEvent)
 	// If numlock is active and a keypad key is pressed, XOR the SHIFT state.
 	//  e.g., KP_4 => Shift+KP_Left, and Shift+KP_4 => KP_Left.
     if (pEvent->state & KKeyServer::modXNumLock()) {
-        xcb_keysym_t sym = xcb_key_symbols_get_keysym(m_keySymbols, keyCodeX, 0);
 		// If this is a keypad key,
-		if( sym >= XK_KP_Space && sym <= XK_KP_9 ) {
-			switch( sym ) {
+		if( keySymX >= XK_KP_Space && keySymX <= XK_KP_9 ) {
+			switch( keySymX ) {
 
 				// Leave the following keys unaltered
 				// FIXME: The proper solution is to see which keysyms don't change when shifted.
@@ -257,6 +261,7 @@ bool KGlobalAccelImpl::x11KeyPress(xcb_key_press_event_t *pEvent)
 				case XK_KP_Add:
 				case XK_KP_Subtract:
 				case XK_KP_Divide:
+                case XK_KP_Enter:
 					break;
 
 				default:
@@ -270,10 +275,15 @@ bool KGlobalAccelImpl::x11KeyPress(xcb_key_press_event_t *pEvent)
 	KKeyServer::symXToKeyQt(keySymX, &keyCodeQt);
 	KKeyServer::modXToQt(keyModX, &keyModQt);
 
-	if( keyModQt & Qt::SHIFT && !KKeyServer::isShiftAsModifierAllowed( keyCodeQt ) ) {
+	if ((keyModQt & Qt::SHIFT) && !KKeyServer::isShiftAsModifierAllowed( keyCodeQt ) ) {
 #ifdef KDEDGLOBALACCEL_TRACE
 		qCDebug(KGLOBALACCELD) << "removing shift modifier";
 #endif
+        if (keyCodeQt != Qt::Key_Tab) { // KKeySequenceWidget does not map shift+tab to backtab
+            static const int FirstLevelShift = 1;
+            keySymX = xcb_key_symbols_get_keysym(m_keySymbols, keyCodeX, FirstLevelShift);
+            KKeyServer::symXToKeyQt(keySymX, &keyCodeQt);
+        }
 		keyModQt &= ~Qt::SHIFT;
 	}
 
