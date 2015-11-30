@@ -60,7 +60,7 @@ msgid ""
 "The '%1' key combination is registered by application %2.\n"
 "%3"
 msgstr ""
-"'%1' 키 조합은 프로그램 %2이(가) 등록하였습니다.\n"
+"'%1' 키 조합은 프로그램 %2이(가) 등록했습니다.\n"
 "%3"
 
 #: kglobalaccel.cpp:584
