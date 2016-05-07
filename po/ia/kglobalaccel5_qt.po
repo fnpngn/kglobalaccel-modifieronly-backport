@@ -68,12 +68,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Conflicto con Via Breve Global Registrate"
 
-#: runtime/main.cpp:61 runtime/main.cpp:63
+#: runtime/main.cpp:51 runtime/main.cpp:53
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "Servicio de KDE de vias breve global"
 
-#: runtime/main.cpp:66 runtime/main.cpp:67
+#: runtime/main.cpp:56 runtime/main.cpp:57
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Mantenitor"

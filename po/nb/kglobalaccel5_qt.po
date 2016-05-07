@@ -77,12 +77,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konflikt med registrert global snarvei"
 
-#: runtime/main.cpp:61 runtime/main.cpp:63
+#: runtime/main.cpp:51 runtime/main.cpp:53
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE-tjeneste forr globale hurtigtaster"
 
-#: runtime/main.cpp:66 runtime/main.cpp:67
+#: runtime/main.cpp:56 runtime/main.cpp:57
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Vedlikeholder:"

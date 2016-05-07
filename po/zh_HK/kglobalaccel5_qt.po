@@ -93,13 +93,13 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "與系統的全域快速鍵定義衝突"
 
-#: runtime/main.cpp:61 runtime/main.cpp:63
+#: runtime/main.cpp:51 runtime/main.cpp:53
 #, fuzzy
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "快速鍵"
 
-#: runtime/main.cpp:66 runtime/main.cpp:67
+#: runtime/main.cpp:56 runtime/main.cpp:57
 #, fuzzy
 msgctxt "QObject|"
 msgid "Maintainer"

@@ -29,21 +29,11 @@
 #include <QApplication>
 #include <QIcon>
 
-#include <signal.h>
-
 static bool isEnabled()
 {
     // TODO: Check if kglobalaccel can be disabled
     return true;
 }
-
-
-static void sighandler(int /*sig*/)
-{
-    if (qApp)
-       qApp->quit();
-}
-
 
 extern "C" Q_DECL_EXPORT int main(int argc, char **argv)
 {
@@ -78,12 +68,8 @@ extern "C" Q_DECL_EXPORT int main(int argc, char **argv)
     KDBusService service(KDBusService::Unique);
 
     app.setQuitOnLastWindowClosed( false );
-
-    // Stop gracefully
-    ::signal(SIGINT, sighandler);
-    ::signal(SIGTERM, sighandler);
-#ifndef Q_OS_WIN
-    ::signal(SIGHUP, sighandler);
+#if QT_VERSION >= QT_VERSION_CHECK(5, 6, 0)
+    QGuiApplication::setFallbackSessionManagementEnabled(false);
 #endif
 
     // Restart on a crash

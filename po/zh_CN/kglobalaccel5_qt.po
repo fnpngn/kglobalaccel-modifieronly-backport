@@ -74,12 +74,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "和已注册的全局快捷键冲突"
 
-#: runtime/main.cpp:61 runtime/main.cpp:63
+#: runtime/main.cpp:51 runtime/main.cpp:53
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE 全局快捷键服务"
 
-#: runtime/main.cpp:66 runtime/main.cpp:67
+#: runtime/main.cpp:56 runtime/main.cpp:57
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "维护者"
