@@ -82,12 +82,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Kaydedilmiş Genel Kısayollarda Çakışma"
 
-#: runtime/main.cpp:61 runtime/main.cpp:63
+#: runtime/main.cpp:51 runtime/main.cpp:53
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE Genel Kısayol Servisi"
 
-#: runtime/main.cpp:66 runtime/main.cpp:67
+#: runtime/main.cpp:56 runtime/main.cpp:57
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Projeyi Yürüten"
