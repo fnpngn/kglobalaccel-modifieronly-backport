@@ -1,3 +1,10 @@
+kglobalaccel (5.23.0-1) unstable; urgency=medium
+
+  [ Automatic packaging ]
+  * Update build-deps and deps with the info from cmake
+
+ -- Maximiliano Curia <maxy@debian.org>  Sun, 19 Jun 2016 11:07:19 +0200
+
 kglobalaccel (5.22.0-1) unstable; urgency=medium
 
   [ Automatic packaging ]
