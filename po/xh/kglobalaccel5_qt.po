@@ -24,13 +24,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:535
+#: kglobalaccel.cpp:553
 #, fuzzy
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Ungqubano Neendlela ezimfutshane Zamazwe"
 
-#: kglobalaccel.cpp:536
+#: kglobalaccel.cpp:554
 #, fuzzy, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -41,25 +41,25 @@ msgstr ""
 "Indibaniselwano '%1' yesitshixo sele inikezelwe kwi \"%2\"ntshukumo.\n"
 "Nceda khetha indibaniselwano yesinye isitshixo."
 
-#: kglobalaccel.cpp:545 kglobalaccel.cpp:589
+#: kglobalaccel.cpp:563 kglobalaccel.cpp:607
 #, fuzzy
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Isirashiya"
 
-#: kglobalaccel.cpp:567
+#: kglobalaccel.cpp:585
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 
-#: kglobalaccel.cpp:574
+#: kglobalaccel.cpp:592
 #, fuzzy, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "Ulwazi lwetyala"
 
-#: kglobalaccel.cpp:578
+#: kglobalaccel.cpp:596
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -67,7 +67,7 @@ msgid ""
 "%3"
 msgstr ""
 
-#: kglobalaccel.cpp:584
+#: kglobalaccel.cpp:602
 #, fuzzy
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
