@@ -73,12 +73,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Сукоб са регистрованом глобалном пречицом"
 
-#: runtime/main.cpp:51 runtime/main.cpp:53
+#: runtime/main.cpp:52 runtime/main.cpp:54
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "КДЕ сервис глобалних пречица"
 
-#: runtime/main.cpp:56 runtime/main.cpp:57
+#: runtime/main.cpp:57 runtime/main.cpp:58
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Одржавалац"
