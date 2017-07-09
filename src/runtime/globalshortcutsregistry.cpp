@@ -58,7 +58,7 @@ static KGlobalAccelInterface *loadPlugin(GlobalShortcutsRegistry *parent)
         }
     }
     qCWarning(KGLOBALACCELD) << "Could not find any platform plugin";
-    return Q_NULLPTR;
+    return nullptr;
 }
 
 GlobalShortcutsRegistry::GlobalShortcutsRegistry()
@@ -66,7 +66,7 @@ GlobalShortcutsRegistry::GlobalShortcutsRegistry()
         ,_active_keys()
         ,_components()
         ,_manager(loadPlugin(this))
-        ,_config("kglobalshortcutsrc", KConfig::SimpleConfig)
+        ,_config(qEnvironmentVariableIsSet("KGLOBALACCEL_TEST_MODE") ? QString() : QStringLiteral("kglobalshortcutsrc"), KConfig::SimpleConfig)
     {
     if (_manager) {
         _manager->setEnabled(true);
@@ -171,7 +171,7 @@ GlobalShortcut *GlobalShortcutsRegistry::getShortcutByKey(int key) const
         GlobalShortcut *rc = component->getShortcutByKey(key);
         if (rc) return rc;
         }
-    return NULL;
+    return nullptr;
     }
 
 
