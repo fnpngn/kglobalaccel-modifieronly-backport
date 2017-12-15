@@ -22,12 +22,12 @@
 
 #include "kglobalaccel.h"
 #include "kglobalaccel_p.h"
+#include "kglobalaccel_debug.h"
 
 #include <memory>
 
 #include <QAction>
 #include <QActionEvent>
-#include <QDebug>
 #include <QGuiApplication>
 #include <QMessageBox>
 #include <QPushButton>
@@ -41,8 +41,11 @@
 org::kde::kglobalaccel::Component *KGlobalAccelPrivate::getComponent(const QString &componentUnique, bool remember = false)
 {
     // Check if we already have this component
-    if (components.contains(componentUnique)) {
-        return components[componentUnique];
+    {
+        auto component = components.value(componentUnique);
+        if (component) {
+            return component;
+        }
     }
 
     // Connect to the kglobalaccel daemon
@@ -51,7 +54,7 @@ org::kde::kglobalaccel::Component *KGlobalAccelPrivate::getComponent(const QStri
         QStringLiteral("/kglobalaccel"),
         QDBusConnection::sessionBus());
     if (!kglobalaccel.isValid()) {
-        qDebug() << "Failed to connect to the kglobalaccel daemon" << QDBusConnection::sessionBus().lastError();
+        qCDebug(KGLOBALACCEL_LOG) << "Failed to connect to the kglobalaccel daemon" << QDBusConnection::sessionBus().lastError();
         return nullptr;
     }
 
@@ -66,7 +69,7 @@ org::kde::kglobalaccel::Component *KGlobalAccelPrivate::getComponent(const QStri
         }
 
         // An unknown error.
-        qDebug() << "Failed to get dbus path for component " << componentUnique << reply.error();
+        qCDebug(KGLOBALACCEL_LOG) << "Failed to get dbus path for component " << componentUnique << reply.error();
         return nullptr;
     }
 
@@ -79,7 +82,7 @@ org::kde::kglobalaccel::Component *KGlobalAccelPrivate::getComponent(const QStri
 
     // No component no cleaning
     if (!component->isValid()) {
-        qDebug() << "Failed to get component" << componentUnique << QDBusConnection::sessionBus().lastError();
+        qCDebug(KGLOBALACCEL_LOG) << "Failed to get component" << componentUnique << QDBusConnection::sessionBus().lastError();
         return nullptr;
     }
 
@@ -305,8 +308,6 @@ void KGlobalAccelPrivate::updateGlobalShortcut(/*const would be better*/QAction*
     }
 
     QStringList actionId = makeActionId(action);
-    const QList<QKeySequence> activeShortcut = actionShortcuts.value(action);
-    const QList<QKeySequence> defaultShortcut = actionDefaultShortcuts.value(action);
 
     uint setterFlags = 0;
     if (globalFlags & NoAutoloading) {
@@ -314,6 +315,7 @@ void KGlobalAccelPrivate::updateGlobalShortcut(/*const would be better*/QAction*
     }
 
     if (actionFlags & ActiveShortcut) {
+        const QList<QKeySequence> activeShortcut = actionShortcuts.value(action);
         bool isConfigurationAction = action->property("isConfigurationAction").toBool();
         uint activeSetterFlags = setterFlags;
 
@@ -323,7 +325,7 @@ void KGlobalAccelPrivate::updateGlobalShortcut(/*const would be better*/QAction*
         }
 
         // Sets the shortcut, returns the active/real keys
-        const QList<int> result = iface()->setShortcut(
+        const auto result = iface()->setShortcut(
                                       actionId,
                                       intListFromShortcut(activeShortcut),
                                       activeSetterFlags);
@@ -356,6 +358,7 @@ void KGlobalAccelPrivate::updateGlobalShortcut(/*const would be better*/QAction*
     }
 
     if (actionFlags & DefaultShortcut) {
+        const QList<QKeySequence> defaultShortcut = actionDefaultShortcuts.value(action);
         iface()->setShortcut(actionId, intListFromShortcut(defaultShortcut),
                           setterFlags | IsDefault);
     }
@@ -486,7 +489,7 @@ void KGlobalAccelPrivate::_k_serviceOwnerChanged(const QString &name, const QStr
     Q_UNUSED(oldOwner);
     if (name == QLatin1String("org.kde.kglobalaccel") && !newOwner.isEmpty()) {
         // kglobalaccel was restarted
-        qDebug() << "detected kglobalaccel restarting, re-registering all shortcut keys";
+        qCDebug(KGLOBALACCEL_LOG) << "detected kglobalaccel restarting, re-registering all shortcut keys";
         reRegisterAll();
     }
 }
@@ -714,12 +717,28 @@ bool KGlobalAccel::eventFilter(QObject *watched, QEvent *event)
 bool KGlobalAccel::setGlobalShortcut(QAction *action, const QList<QKeySequence> &shortcut)
 {
     KGlobalAccel *g = KGlobalAccel::self();
-    return g->setShortcut(action, shortcut) && g->setDefaultShortcut(action, shortcut);
+    return g->d->setShortcutWithDefault(action, shortcut, Autoloading);
 }
 
 bool KGlobalAccel::setGlobalShortcut(QAction *action, const QKeySequence &shortcut)
 {
     return KGlobalAccel::setGlobalShortcut(action, QList<QKeySequence>() << shortcut);
+}
+
+bool KGlobalAccelPrivate::setShortcutWithDefault(QAction* action, const QList<QKeySequence>& shortcut, KGlobalAccel::GlobalShortcutLoading loadFlag)
+{
+    if (checkGarbageKeycode(shortcut)) {
+        return false;
+    }
+
+    if (!doRegister(action)) {
+        return false;
+    }
+
+    actionDefaultShortcuts.insert(action, shortcut);
+    actionShortcuts.insert(action, shortcut);
+    updateGlobalShortcut(action, KGlobalAccelPrivate::DefaultShortcut | KGlobalAccelPrivate::ActiveShortcut, loadFlag);
+    return true;
 }
 
 #include "moc_kglobalaccel.cpp"
