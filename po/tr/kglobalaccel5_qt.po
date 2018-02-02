@@ -33,12 +33,12 @@ msgstr ""
 "X-Generator: Lokalize 1.4\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:553
+#: kglobalaccel.cpp:556
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Genel Kısayollarla Çakışma"
 
-#: kglobalaccel.cpp:554
+#: kglobalaccel.cpp:557
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -49,25 +49,25 @@ msgstr ""
 "'%1' kısayolu \"%3\" içerisindeki %2 eylemi için ayrılmış.\n"
 "Bu kısayolu yeni eylem için yeniden atamak ister misiniz?"
 
-#: kglobalaccel.cpp:563 kglobalaccel.cpp:607
+#: kglobalaccel.cpp:566 kglobalaccel.cpp:610
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Yeniden Ata"
 
-#: kglobalaccel.cpp:585
+#: kglobalaccel.cpp:588
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 "'%1' tuş kombinasyonu %2 uygulaması tarafından %3 eylemi için kaydedildi:"
 
-#: kglobalaccel.cpp:592
+#: kglobalaccel.cpp:595
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "'%2' eylemi için '%1' içeriği\n"
 
-#: kglobalaccel.cpp:596
+#: kglobalaccel.cpp:599
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -77,7 +77,7 @@ msgstr ""
 "'%1' tuş kombinasyonu %2 uygulaması tarafından kaydedildi.\n"
 "%3"
 
-#: kglobalaccel.cpp:602
+#: kglobalaccel.cpp:605
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Kaydedilmiş Genel Kısayollarda Çakışma"
