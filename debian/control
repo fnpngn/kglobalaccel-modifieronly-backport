@@ -6,24 +6,24 @@ Uploaders: Maximiliano Curia <maxy@debian.org>
 Build-Depends: cmake (>= 3.0~),
                debhelper (>= 11~),
                doxygen,
-               extra-cmake-modules (>= 5.44.0~),
+               extra-cmake-modules (>= 5.45.0~),
                graphviz,
-               libkf5config-dev (>= 5.44.0~),
-               libkf5coreaddons-dev (>= 5.44.0~),
-               libkf5crash-dev (>= 5.44.0~),
-               libkf5dbusaddons-dev (>= 5.44.0~),
+               libkf5config-dev (>= 5.45.0~),
+               libkf5coreaddons-dev (>= 5.45.0~),
+               libkf5crash-dev (>= 5.45.0~),
+               libkf5dbusaddons-dev (>= 5.45.0~),
                libkf5i18n-dev (>= 5.10.0~),
                libkf5service-dev (>= 5.28.0~),
-               libkf5windowsystem-dev (>= 5.44.0~),
+               libkf5windowsystem-dev (>= 5.45.0~),
                libqt5sql5-sqlite,
-               libqt5x11extras5-dev (>= 5.7.0~),
+               libqt5x11extras5-dev (>= 5.8.0~),
                libx11-dev,
                libxcb-keysyms1-dev,
                libxcb-xtest0-dev,
                libxcb1-dev,
                pkg-config,
                pkg-kde-tools (>= 0.15.15ubuntu1~),
-               qtbase5-dev (>= 5.7.0~),
+               qtbase5-dev (>= 5.8.0~),
                qttools5-dev (>= 5.4),
                qttools5-dev-tools (>= 5.4),
 Standards-Version: 4.1.3
@@ -65,11 +65,11 @@ Section: libdevel
 Architecture: any
 Depends: libkf5globalaccel5 (= ${binary:Version}),
          libkf5globalaccelprivate5 (= ${binary:Version}),
-         qtbase5-dev (>= 5.7.0~),
+         qtbase5-dev (>= 5.8.0~),
          ${misc:Depends},
 Breaks: libkf5globalaccel5 (<= 4.100.0-0ubuntu1~ubuntu14.10~ppa3),
-        libkf5khtml-dev (<< 5.44),
-        libkf5xmlgui-dev (<< 5.44),
+        libkf5khtml-dev (<< 5.45),
+        libkf5xmlgui-dev (<< 5.45),
 Replaces: libkf5globalaccel5 (<= 4.100.0-0ubuntu1~ubuntu14.10~ppa3)
 Recommends: libkf5globalaccel-doc (= ${source:Version})
 Description: development files for kglobalaccel
@@ -105,11 +105,11 @@ Description: Configurable global shortcut support.
  independent of the focused window. Unlike regular shortcuts,
  the application's window does not need focus for them to be
  activated.
-Breaks: libkf5kdelibs4support5 (<< 5.44),
-        libkf5khtml5 (<< 5.44),
-        libkf5plasma5 (<< 5.44),
-        libkf5xmlgui5 (<< 5.44),
-        qml-module-org-kde-kquickcontrols (<< 5.44),
+Breaks: libkf5kdelibs4support5 (<< 5.45),
+        libkf5khtml5 (<< 5.45),
+        libkf5plasma5 (<< 5.45),
+        libkf5xmlgui5 (<< 5.45),
+        qml-module-org-kde-kquickcontrols (<< 5.45),
 
 Package: libkf5globalaccelprivate5
 Architecture: any
