@@ -1,3 +1,14 @@
+kglobalaccel (5.47.0-1) unstable; urgency=medium
+
+  * New revision
+  * Avoid adding the injected libkf5globalaccel-bin dependency (Closes: 899111)
+  * New upstream release (5.47.0).
+  * Update build-deps and deps with the info from cmake
+  * Bump group breaks (5.47)
+  * Release to unstable
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 15 Jun 2018 12:09:12 +0200
+
 kglobalaccel (5.46.0-1) unstable; urgency=medium
 
   * Inject libkf5globalaccel-bin runtime dependency
