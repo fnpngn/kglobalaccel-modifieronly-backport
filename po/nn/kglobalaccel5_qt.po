@@ -39,25 +39,25 @@ msgstr ""
 "Tastekombinasjonen «%1» er alt i bruk for den globale handlinga «%2» i %3.\n"
 "Vil du bruka han til den nye handlinga i staden?"
 
-#: kglobalaccel.cpp:566 kglobalaccel.cpp:610
+#: kglobalaccel.cpp:567 kglobalaccel.cpp:606
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Tilordna på nytt"
 
-#: kglobalaccel.cpp:588
+#: kglobalaccel.cpp:589
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 "Tastekombinasjonen «%1» er alt i bruk av programmet %2 til handlinga %3:"
 
-#: kglobalaccel.cpp:595
+#: kglobalaccel.cpp:594
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "I samanhengen «%1» for handlinga «%2»\n"
 
-#: kglobalaccel.cpp:599
+#: kglobalaccel.cpp:597
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -67,7 +67,7 @@ msgstr ""
 "Tastekombinasjonen «%1» er registrert av programmet %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:605
+#: kglobalaccel.cpp:601
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konflikt med registrert global snarveg"

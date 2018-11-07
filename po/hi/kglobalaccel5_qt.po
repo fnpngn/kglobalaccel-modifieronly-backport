@@ -43,27 +43,27 @@ msgstr ""
 "कुंजी '%1' संयोजन पहले से ही \"%2\" वैश्विक क्रिया के लिए %3 में सम्बद्ध है.\n"
 "क्या आप इसे मौज़ूदा क्रिया से फिर से  सम्बद्ध करना चाहते हैं?"
 
-#: kglobalaccel.cpp:566 kglobalaccel.cpp:610
+#: kglobalaccel.cpp:567 kglobalaccel.cpp:606
 #, fuzzy
 #| msgid "Reassign"
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "फिर से आबंटित करें"
 
-#: kglobalaccel.cpp:588
+#: kglobalaccel.cpp:589
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 
-#: kglobalaccel.cpp:595
+#: kglobalaccel.cpp:594
 #, fuzzy, qt-format
 #| msgid "Shortcut '%1' for action '%2'\n"
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "क्रिया '%2' के लिए शॉर्टकट्स '%1'\n"
 
-#: kglobalaccel.cpp:599
+#: kglobalaccel.cpp:597
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -71,7 +71,7 @@ msgid ""
 "%3"
 msgstr ""
 
-#: kglobalaccel.cpp:605
+#: kglobalaccel.cpp:601
 #, fuzzy
 #| msgid "Conflict With Registered Global Shortcut"
 msgctxt "KGlobalAccel|"
