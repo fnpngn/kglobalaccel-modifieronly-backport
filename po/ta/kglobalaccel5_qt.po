@@ -42,14 +42,14 @@ msgstr ""
 "'%1' விசைக் கூட்டு ஏற்கனவே %2 பொது காரியத்திற்காக \"%3\" ல்  பணிக்கப் பட்டுள்ளது .\n"
 " அதிலிருந்து தற்போதையதற்கு மாற்ற விழைகிறீர்களா?"
 
-#: kglobalaccel.cpp:566 kglobalaccel.cpp:610
+#: kglobalaccel.cpp:567 kglobalaccel.cpp:606
 #, fuzzy
 #| msgid "Reassign"
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "மீளமர்த்துக"
 
-#: kglobalaccel.cpp:588
+#: kglobalaccel.cpp:589
 #, fuzzy, qt-format
 #| msgid ""
 #| "The '%1' key combination is registered by application %2 for action %3:"
@@ -57,14 +57,14 @@ msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "'%1' விசைக் கூட்டானது %2 பயன்பாட்டால் %3 செயலுக்காக பதிவு பெற்றுள்ளது: "
 
-#: kglobalaccel.cpp:595
+#: kglobalaccel.cpp:594
 #, fuzzy, qt-format
 #| msgid "In context '%1' for action '%2'\n"
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "'%2' செயலுக்காக '%1' படி\n"
 
-#: kglobalaccel.cpp:599
+#: kglobalaccel.cpp:597
 #, fuzzy, qt-format
 #| msgid ""
 #| "The '%1' key combination is registered by application %2.\n"
@@ -77,7 +77,7 @@ msgstr ""
 "'%1' விசைக்கூட்டு பயன்பாடு %2 ஆல் பதிவு செய்யப்பட்டுள்ளது.\n"
 "%3"
 
-#: kglobalaccel.cpp:605
+#: kglobalaccel.cpp:601
 #, fuzzy
 #| msgid "Conflict With Registered Global Shortcut"
 msgctxt "KGlobalAccel|"

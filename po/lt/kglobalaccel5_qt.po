@@ -40,24 +40,24 @@ msgstr ""
 "Klavišų derinys „%1“ jau paskirtas globaliam veiksmui „%2“ %3.\n"
 "Ar norite vis tiek priskirti šį klavišų derinį pasirinktam veiksmui?"
 
-#: kglobalaccel.cpp:566 kglobalaccel.cpp:610
+#: kglobalaccel.cpp:567 kglobalaccel.cpp:606
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Priskirti iš naujo"
 
-#: kglobalaccel.cpp:588
+#: kglobalaccel.cpp:589
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "„%1“ klavišų kombinacija užregistruota programos %2 veiksmui %3:"
 
-#: kglobalaccel.cpp:595
+#: kglobalaccel.cpp:594
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "konteksto „%1“ veiksmui „%2“\n"
 
-#: kglobalaccel.cpp:599
+#: kglobalaccel.cpp:597
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -67,7 +67,7 @@ msgstr ""
 "„%1“ klavišų kombinacija užregistruota programos %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:605
+#: kglobalaccel.cpp:601
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konfliktas su įregistruotu globaliu klavišų deriniu"
