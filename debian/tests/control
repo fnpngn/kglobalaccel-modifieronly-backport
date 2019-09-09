@@ -1,7 +1,7 @@
 Tests: testsuite
-Depends: @, @builddeps@, build-essential, xauth, xvfb
+Depends: build-essential, xauth, xvfb, @, @builddeps@
 Restrictions: build-needed
 
 Tests: acc
-Depends: @, dh-acc, exuberant-ctags
+Depends: dh-acc, exuberant-ctags, @
 Restrictions: allow-stderr
