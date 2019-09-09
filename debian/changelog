@@ -1,3 +1,19 @@
+kglobalaccel (5.61.0-1) experimental; urgency=medium
+
+  [ Maximiliano Curia ]
+  * New revision
+  * Salsa CI automatic initialization by Tuco
+  * New upstream release (5.61.0).
+  * Update build-deps and deps with the info from cmake
+  * Add missing version to maintscript
+  * Ignore reprotest build path variations
+  * Release to experimental
+
+  [ Jonathan Riddell ]
+  * conffile move
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 09 Sep 2019 21:10:31 +0100
+
 kglobalaccel (5.54.0-1) unstable; urgency=medium
 
   * New upstream release (5.52.0).
