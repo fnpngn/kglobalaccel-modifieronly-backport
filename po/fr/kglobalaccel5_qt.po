@@ -36,12 +36,12 @@ msgstr ""
 "X-Text-Markup: qtrich\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:556
+#: kglobalaccel.cpp:554
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Conflit avec les raccourcis globaux"
 
-#: kglobalaccel.cpp:557
+#: kglobalaccel.cpp:555
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -54,12 +54,12 @@ msgstr ""
 "Voulez-vous réaffecter cette combinaison depuis cette action vers l'action "
 "actuelle ?"
 
-#: kglobalaccel.cpp:567 kglobalaccel.cpp:606
+#: kglobalaccel.cpp:565 kglobalaccel.cpp:604
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Réaffecter"
 
-#: kglobalaccel.cpp:589
+#: kglobalaccel.cpp:587
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
@@ -67,13 +67,13 @@ msgstr ""
 "La combinaison de touches « %1 » est enregistrée par l'application %2 pour "
 "l'action %3 :"
 
-#: kglobalaccel.cpp:594
+#: kglobalaccel.cpp:592
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "Dans le contexte « %1 » pour l'action « %2 »\n"
 
-#: kglobalaccel.cpp:597
+#: kglobalaccel.cpp:595
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -83,17 +83,17 @@ msgstr ""
 "La combinaison de touches « %1 » est enregistrée par l'application %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:601
+#: kglobalaccel.cpp:599
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Conflit avec le raccourci global enregistré"
 
-#: runtime/main.cpp:52 runtime/main.cpp:54
+#: runtime/main.cpp:50 runtime/main.cpp:52
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "Service de raccourcis globaux KDE"
 
-#: runtime/main.cpp:57 runtime/main.cpp:58
+#: runtime/main.cpp:55 runtime/main.cpp:56
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Mainteneur"

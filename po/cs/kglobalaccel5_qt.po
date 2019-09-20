@@ -22,12 +22,12 @@ msgstr ""
 "X-Source-Language: en_US\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:556
+#: kglobalaccel.cpp:554
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Konflikt s globální zkratkou"
 
-#: kglobalaccel.cpp:557
+#: kglobalaccel.cpp:555
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -38,24 +38,24 @@ msgstr ""
 "Klávesová kombinace '%1' je již použita pro globální činnost '%2' v %3.\n"
 "Přejete si ji přeřadit současné činnosti?"
 
-#: kglobalaccel.cpp:567 kglobalaccel.cpp:606
+#: kglobalaccel.cpp:565 kglobalaccel.cpp:604
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Změna přiřazení"
 
-#: kglobalaccel.cpp:589
+#: kglobalaccel.cpp:587
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "Kombinace kláves '%1' je registrována aplikací %2 pro činnost %3:"
 
-#: kglobalaccel.cpp:594
+#: kglobalaccel.cpp:592
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "V kontextu '%1' pro činnost '%2'\n"
 
-#: kglobalaccel.cpp:597
+#: kglobalaccel.cpp:595
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -65,17 +65,17 @@ msgstr ""
 "Klávesová kombinace '%1' je registrována aplikací %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:601
+#: kglobalaccel.cpp:599
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konflikt s registrovanou globální zkratkou"
 
-#: runtime/main.cpp:52 runtime/main.cpp:54
+#: runtime/main.cpp:50 runtime/main.cpp:52
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "Služba globálních zkratek KDE"
 
-#: runtime/main.cpp:57 runtime/main.cpp:58
+#: runtime/main.cpp:55 runtime/main.cpp:56
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Správce"
