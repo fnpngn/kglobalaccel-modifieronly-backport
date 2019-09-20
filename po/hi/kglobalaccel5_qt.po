@@ -21,14 +21,14 @@ msgstr ""
 "X-Generator: Lokalize 1.2\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:556
+#: kglobalaccel.cpp:554
 #, fuzzy
 #| msgid "Conflict with Global Shortcut"
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "ग्लोबल शॉर्टकट के परस्पर विरोध में है"
 
-#: kglobalaccel.cpp:557
+#: kglobalaccel.cpp:555
 #, fuzzy, qt-format
 #| msgid ""
 #| "The '%1' key combination has already been allocated to the global action "
@@ -43,27 +43,27 @@ msgstr ""
 "कुंजी '%1' संयोजन पहले से ही \"%2\" वैश्विक क्रिया के लिए %3 में सम्बद्ध है.\n"
 "क्या आप इसे मौज़ूदा क्रिया से फिर से  सम्बद्ध करना चाहते हैं?"
 
-#: kglobalaccel.cpp:567 kglobalaccel.cpp:606
+#: kglobalaccel.cpp:565 kglobalaccel.cpp:604
 #, fuzzy
 #| msgid "Reassign"
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "फिर से आबंटित करें"
 
-#: kglobalaccel.cpp:589
+#: kglobalaccel.cpp:587
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 
-#: kglobalaccel.cpp:594
+#: kglobalaccel.cpp:592
 #, fuzzy, qt-format
 #| msgid "Shortcut '%1' for action '%2'\n"
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "क्रिया '%2' के लिए शॉर्टकट्स '%1'\n"
 
-#: kglobalaccel.cpp:597
+#: kglobalaccel.cpp:595
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -71,19 +71,19 @@ msgid ""
 "%3"
 msgstr ""
 
-#: kglobalaccel.cpp:601
+#: kglobalaccel.cpp:599
 #, fuzzy
 #| msgid "Conflict With Registered Global Shortcut"
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "पंजीकृत ग्लोबल शॉर्टकट से विरोध है"
 
-#: runtime/main.cpp:52 runtime/main.cpp:54
+#: runtime/main.cpp:50 runtime/main.cpp:52
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr ""
 
-#: runtime/main.cpp:57 runtime/main.cpp:58
+#: runtime/main.cpp:55 runtime/main.cpp:56
 #, fuzzy
 #| msgid "Maintainer"
 msgctxt "QObject|"
