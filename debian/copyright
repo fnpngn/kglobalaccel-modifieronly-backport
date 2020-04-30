@@ -25,11 +25,8 @@ Copyright: 2007, Andreas Hartmetz <ahartmetz@gmail.com>
            2001, translate.org.za
 License: LGPL-2+
 
-Files: po/ca/kglobalaccel5.po
-       po/ca/kglobalaccel5_qt.po
-       po/ca@valencia/kglobalaccel5.po
+Files: po/ca/kglobalaccel5_qt.po
        po/ca@valencia/kglobalaccel5_qt.po
-       po/uk/kglobalaccel5.po
        po/uk/kglobalaccel5_qt.po
 Copyright: 2014, This_file_is_part_of_KDE
 License: LGPL-2.1+3+KDEeV
@@ -51,10 +48,6 @@ License: LGPL-2
  along with this library; see the file COPYING.LIB.  If not, write to
  the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
  Boston, MA 02110-1301, USA.
-
-Files: COPYING.LIB
-Copyright: 1991-1999, Free Software Foundation, Inc
-License: LGPL-2.1+
 
 Files: po/bg/kglobalaccel5_qt.po
 Copyright: 2009-2013, Yasen Pramatarov <yasen@lindeas.com>
@@ -89,24 +82,6 @@ License: LGPL-2+
  .
  On Debian systems, the complete text of the GNU Library General
  Public License version 2 can be found in "/usr/share/common-licenses/LGPL-2".
-
-License: LGPL-2.1+
- This library is free software; you can redistribute it and/or
- modify it under the terms of the GNU Lesser General Public
- License as published by the Free Software Foundation; either
- version 2.1 of the License, or (at your option) any later version.
- .
- This library is distributed in the hope that it will be useful,
- but WITHOUT ANY WARRANTY; without even the implied warranty of
- MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
- Lesser General Public License for more details.
- .
- You should have received a copy of the GNU Lesser General Public
- License along with this library; if not, write to the Free Software
- Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
- .
- On Debian systems, the complete text of the GNU Lesser General Public License
- version 2.1 can be found in `/usr/share/common-licenses/LGPL-2.1'.
 
 License: LGPL-2.1+3+KDEeV
  This file is distributed under the license LGPL version 2.1 or

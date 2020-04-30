@@ -1,5 +1,6 @@
 # SymbolsHelper-Confirmed: 5.11.0+git amd64
 libKF5GlobalAccelPrivate.so.5 libkf5globalaccelprivate5 #MINVER#
+* Build-Depends-Package: libkf5globalaccel-dev
  _ZN13KGlobalAccelD10doRegisterERK11QStringList@Base 5.11.0+git
  _ZN13KGlobalAccelD10unRegisterERK11QStringList@Base 5.11.0+git
  _ZN13KGlobalAccelD10unregisterERK7QStringS2_@Base 5.11.0+git

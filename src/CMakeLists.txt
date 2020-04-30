@@ -5,7 +5,13 @@ set(kglobalaccel_SRCS
   kglobalshortcutinfo.cpp
   kglobalshortcutinfo_dbus.cpp
 )
-ecm_qt_declare_logging_category(kglobalaccel_SRCS HEADER kglobalaccel_debug.h IDENTIFIER KGLOBALACCEL_LOG CATEGORY_NAME kf5.kglobalaccel)
+ecm_qt_declare_logging_category(kglobalaccel_SRCS
+    HEADER kglobalaccel_debug.h
+    IDENTIFIER KGLOBALACCEL_LOG
+    CATEGORY_NAME kf5.kglobalaccel
+    DESCRIPTION "KGlobalAccel"
+    EXPORT KGLOBALACCEL
+)
 
 ecm_create_qm_loader(kglobalaccel_SRCS kglobalaccel5_qt)
 
@@ -20,8 +26,15 @@ qt5_add_dbus_interface(kglobalaccel_SRCS ${kglobalaccel_component_xml} kglobalac
 install(FILES ${kglobalaccel_component_xml} DESTINATION ${KDE_INSTALL_DBUSINTERFACEDIR} RENAME kf5_org.kde.kglobalaccel.Component.xml)
 
 add_library(KF5GlobalAccel ${kglobalaccel_SRCS})
-generate_export_header(KF5GlobalAccel BASE_NAME KGlobalAccel)
 add_library(KF5::GlobalAccel ALIAS KF5GlobalAccel)
+ecm_generate_export_header(KF5GlobalAccel
+    BASE_NAME KGlobalAccel
+    GROUP_BASE_NAME KF
+    VERSION ${KF5_VERSION}
+    DEPRECATED_BASE_VERSION 0
+    DEPRECATION_VERSIONS 4.2 4.4 5.9
+    EXCLUDE_DEPRECATED_BEFORE_AND_AT ${EXCLUDE_DEPRECATED_BEFORE_AND_AT}
+)
 
 target_include_directories(KF5GlobalAccel INTERFACE "$<INSTALL_INTERFACE:${KDE_INSTALL_INCLUDEDIR_KF5}/KGlobalAccel>")
 
@@ -72,10 +85,13 @@ if(BUILD_QCH)
         LINK_QCHS
             Qt5Widgets_QCH
             Qt5DBus_QCH
+        INCLUDE_DIRS
+            ${CMAKE_CURRENT_BINARY_DIR}
         BLANK_MACROS
             KGLOBALACCEL_EXPORT
             KGLOBALACCEL_DEPRECATED
             KGLOBALACCEL_DEPRECATED_EXPORT
+            "KGLOBALACCEL_DEPRECATED_VERSION(x, y, t)"
         TAGFILE_INSTALL_DESTINATION ${KDE_INSTALL_QTQCHDIR}
         QCH_INSTALL_DESTINATION ${KDE_INSTALL_QTQCHDIR}
         COMPONENT Devel
@@ -87,3 +103,9 @@ ecm_generate_pri_file(BASE_NAME KGlobalAccel LIB_NAME KF5GlobalAccel DEPS "dbus 
 install(FILES ${PRI_FILENAME} DESTINATION ${ECM_MKSPECS_INSTALL_DIR})
 
 add_subdirectory(runtime)
+
+ecm_qt_install_logging_categories(
+    EXPORT KGLOBALACCEL
+    FILE kglobalaccel.categories
+    DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR}
+)
