@@ -19,12 +19,12 @@ msgstr ""
 "X-Generator: Lokalize 2.0\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:554
+#: kglobalaccel.cpp:542
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "전역 단축키와 충돌"
 
-#: kglobalaccel.cpp:555
+#: kglobalaccel.cpp:543
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -35,24 +35,24 @@ msgstr ""
 "단축키 '%1'이(가) 이미 %3의 전역 동작 \"%2\"에 할당되어 있습니다.\n"
 "이 전역 동작에 할당된 단축키를 삭제하고 현재 동작에 할당하시겠습니까?"
 
-#: kglobalaccel.cpp:565 kglobalaccel.cpp:604
+#: kglobalaccel.cpp:553 kglobalaccel.cpp:592
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "재할당"
 
-#: kglobalaccel.cpp:587
+#: kglobalaccel.cpp:575
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "단축키 '%1'이(가) 프로그램 %2의 동작 %3에 할당되어 있습니다:"
 
-#: kglobalaccel.cpp:592
+#: kglobalaccel.cpp:580
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "동작 '%2'의 상황 '%1'\n"
 
-#: kglobalaccel.cpp:595
+#: kglobalaccel.cpp:583
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -62,17 +62,17 @@ msgstr ""
 "%2 프로그램에서 단축키 '%1'을(를) 등록했습니다.\n"
 "%3"
 
-#: kglobalaccel.cpp:599
+#: kglobalaccel.cpp:587
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "등록된 전역 단축키와 충돌"
 
-#: runtime/main.cpp:50 runtime/main.cpp:52
+#: runtime/main.cpp:38 runtime/main.cpp:40
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE 전역 단축키 서비스"
 
-#: runtime/main.cpp:55 runtime/main.cpp:56
+#: runtime/main.cpp:43 runtime/main.cpp:44
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "관리자"
