@@ -6,13 +6,13 @@ Uploaders: Maximiliano Curia <maxy@debian.org>
 Build-Depends: cmake (>= 3.5~),
                debhelper-compat (= 13),
                doxygen,
-               extra-cmake-modules (>= 5.70.0~),
+               extra-cmake-modules (>= 5.74.0~),
                graphviz,
-               libkf5config-dev (>= 5.70.0~),
-               libkf5coreaddons-dev (>= 5.70.0~),
-               libkf5crash-dev (>= 5.70.0~),
-               libkf5dbusaddons-dev (>= 5.70.0~),
-               libkf5windowsystem-dev (>= 5.70.0~),
+               libkf5config-dev (>= 5.74.0~),
+               libkf5coreaddons-dev (>= 5.74.0~),
+               libkf5crash-dev (>= 5.74.0~),
+               libkf5dbusaddons-dev (>= 5.74.0~),
+               libkf5windowsystem-dev (>= 5.74.0~),
                libqt5sql5-sqlite,
                libqt5x11extras5-dev (>= 5.12.0~),
                libx11-dev,
@@ -24,9 +24,9 @@ Build-Depends: cmake (>= 3.5~),
                pkg-kde-tools (>= 0.15.15ubuntu1~),
                qtbase5-dev (>= 5.12.0~),
                qttools5-dev,
-               qttools5-dev-tools
+               qttools5-dev-tools,
 Standards-Version: 4.5.0
-Homepage: https://projects.kde.org/projects/frameworks/kglobalaccel
+Homepage: https://invent.kde.org/frameworks/kglobalaccel
 Vcs-Browser: https://salsa.debian.org/qt-kde-team/kde/kglobalaccel
 Vcs-Git: https://salsa.debian.org/qt-kde-team/kde/kglobalaccel.git
 Rules-Requires-Root: no
@@ -35,13 +35,13 @@ Package: libkf5globalaccel-bin
 Architecture: any
 Depends: libkf5globalaccel-data (= ${source:Version}),
          ${misc:Depends},
-         ${shlibs:Depends}
+         ${shlibs:Depends},
 Breaks: libkf5kdelibs4support5 (<< 5.54),
         libkf5khtml5 (<< 5.54),
         libkf5plasma5 (<< 5.54),
         libkf5xmlgui5 (<< 5.54),
         plasma-workspace (<= 4:5.2.0-1),
-        qml-module-org-kde-kquickcontrols (<< 5.54)
+        qml-module-org-kde-kquickcontrols (<< 5.54),
 Replaces: plasma-workspace (<= 4:5.2.0-1)
 Description: Configurable global shortcut support.
  KGlobalAccel allows you to have global accelerators that are
@@ -71,10 +71,10 @@ Architecture: any
 Depends: libkf5globalaccel5 (= ${binary:Version}),
          libkf5globalaccelprivate5 (= ${binary:Version}),
          qtbase5-dev (>= 5.12.0~),
-         ${misc:Depends}
+         ${misc:Depends},
 Breaks: libkf5globalaccel5 (<= 4.100.0-0ubuntu1~ubuntu14.10~ppa3),
         libkf5khtml-dev (<< 5.54),
-        libkf5xmlgui-dev (<< 5.54)
+        libkf5xmlgui-dev (<< 5.54),
 Replaces: libkf5globalaccel5 (<= 4.100.0-0ubuntu1~ubuntu14.10~ppa3)
 Recommends: libkf5globalaccel-doc (= ${source:Version})
 Description: development files for kglobalaccel
@@ -103,7 +103,7 @@ Architecture: any
 Multi-Arch: same
 Depends: libkf5globalaccel-data (= ${source:Version}),
          ${misc:Depends},
-         ${shlibs:Depends}
+         ${shlibs:Depends},
 Recommends: libkf5globalaccel-bin (= ${binary:Version})
 Description: Configurable global shortcut support.
  KGlobalAccel allows you to have global accelerators that are
@@ -114,7 +114,7 @@ Breaks: libkf5kdelibs4support5 (<< 5.54),
         libkf5khtml5 (<< 5.54),
         libkf5plasma5 (<< 5.54),
         libkf5xmlgui5 (<< 5.54),
-        qml-module-org-kde-kquickcontrols (<< 5.54)
+        qml-module-org-kde-kquickcontrols (<< 5.54),
 
 Package: libkf5globalaccelprivate5
 Architecture: any

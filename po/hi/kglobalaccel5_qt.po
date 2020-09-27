@@ -4,13 +4,13 @@
 #
 # Ravishankar Shrivastava <raviratlami@yahoo.com>, 2007.
 # Ravishankar Shrivastava <raviratlami@aol.in>, 2008.
-# G Karunakar <karunakar@indlinux.org>, 2009, 2010, 2012.
+# G Karunakar <karunakar@indlinux.org>, 2009, 2010, 2012, 2020.
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2012-06-25 15:27+0530\n"
+"PO-Revision-Date: 2020-08-20 01:48+0530\n"
 "Last-Translator: G Karunakar <karunakar@indlinux.org>\n"
 "Language-Team: Hindi <kde-i18n-doc@kde.org>\n"
 "Language: hi\n"
@@ -18,22 +18,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
-"X-Generator: Lokalize 1.2\n"
+"X-Generator: Lokalize 2.0\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:554
-#, fuzzy
-#| msgid "Conflict with Global Shortcut"
+#: kglobalaccel.cpp:542
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "ग्लोबल शॉर्टकट के परस्पर विरोध में है"
 
-#: kglobalaccel.cpp:555
-#, fuzzy, qt-format
-#| msgid ""
-#| "The '%1' key combination has already been allocated to the global action "
-#| "\"%2\" in %3.\n"
-#| "Do you want to reassign it from that action to the current one?"
+#: kglobalaccel.cpp:543
+#, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
 "The '%1' key combination has already been allocated to the global action "
@@ -43,27 +37,24 @@ msgstr ""
 "कुंजी '%1' संयोजन पहले से ही \"%2\" वैश्विक क्रिया के लिए %3 में सम्बद्ध है.\n"
 "क्या आप इसे मौज़ूदा क्रिया से फिर से  सम्बद्ध करना चाहते हैं?"
 
-#: kglobalaccel.cpp:565 kglobalaccel.cpp:604
-#, fuzzy
-#| msgid "Reassign"
+#: kglobalaccel.cpp:553 kglobalaccel.cpp:592
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "फिर से आबंटित करें"
 
-#: kglobalaccel.cpp:587
+#: kglobalaccel.cpp:575
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 
-#: kglobalaccel.cpp:592
-#, fuzzy, qt-format
-#| msgid "Shortcut '%1' for action '%2'\n"
+#: kglobalaccel.cpp:580
+#, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
-msgstr "क्रिया '%2' के लिए शॉर्टकट्स '%1'\n"
+msgstr "क्रिया '%2' के लिए  सन्दर्भ '%1'\n"
 
-#: kglobalaccel.cpp:595
+#: kglobalaccel.cpp:583
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -71,21 +62,17 @@ msgid ""
 "%3"
 msgstr ""
 
-#: kglobalaccel.cpp:599
-#, fuzzy
-#| msgid "Conflict With Registered Global Shortcut"
+#: kglobalaccel.cpp:587
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "पंजीकृत ग्लोबल शॉर्टकट से विरोध है"
 
-#: runtime/main.cpp:50 runtime/main.cpp:52
+#: runtime/main.cpp:38 runtime/main.cpp:40
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
-msgstr ""
+msgstr "केडीई वैश्विक शॉर्टकट्स सेवा"
 
-#: runtime/main.cpp:55 runtime/main.cpp:56
-#, fuzzy
-#| msgid "Maintainer"
+#: runtime/main.cpp:43 runtime/main.cpp:44
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "अनुरक्षक"

@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: kglobalaccel
-Source: git://anongit.kde.org/kglobalaccel
+Source: https://invent.kde.org/frameworks/kglobalaccel
 Upstream-Contact: kde-frameworks-devel@kde.org
 
 Files: *
