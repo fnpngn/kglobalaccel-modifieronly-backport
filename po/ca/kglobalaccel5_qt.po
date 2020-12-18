@@ -11,7 +11,7 @@
 # Orestes Mas <orestes@tsc.upc.edu>, 2010.
 msgid ""
 msgstr ""
-"Project-Id-Version: kglobalaccel5_qt\n"
+"Project-Id-Version: kglobalaccel\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
 "PO-Revision-Date: 2020-07-18 11:20+0200\n"
