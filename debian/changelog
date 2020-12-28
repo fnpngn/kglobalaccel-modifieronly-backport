@@ -1,3 +1,15 @@
+kglobalaccel (5.77.0-3) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Update renamed lintian tag names in lintian overrides.
+  * Delete not needed Breaks/Confilcts.
+  * Mark libkf5globalaccel-dev as Multi-Arch: same.
+  * Add upstream patch to not restart KGobalAccel while shutting down.
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 28 Dec 2020 14:32:53 +0100
+
 kglobalaccel (5.77.0-2) unstable; urgency=medium
 
   * Release to unstable.
