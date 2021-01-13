@@ -25,12 +25,12 @@ msgstr ""
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: kglobalaccel.cpp:542
+#: kglobalaccel.cpp:564
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Konflikt mit globalem Tastenkürzel"
 
-#: kglobalaccel.cpp:543
+#: kglobalaccel.cpp:565
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -42,12 +42,12 @@ msgstr ""
 "zugeordnet.\n"
 "Möchten Sie die neue Zuordnung vornehmen?"
 
-#: kglobalaccel.cpp:553 kglobalaccel.cpp:592
+#: kglobalaccel.cpp:575 kglobalaccel.cpp:614
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Neu zuordnen"
 
-#: kglobalaccel.cpp:575
+#: kglobalaccel.cpp:597
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
@@ -55,13 +55,13 @@ msgstr ""
 "Der Kurzbefehl „%1“ wird bereits von der Anwendung „%2“ für die Aktion „%3“ "
 "verwendet:"
 
-#: kglobalaccel.cpp:580
+#: kglobalaccel.cpp:602
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "Im Zusammenhang „%1“ für die Aktion „%2“\n"
 
-#: kglobalaccel.cpp:583
+#: kglobalaccel.cpp:605
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -71,7 +71,7 @@ msgstr ""
 "Der Kurzbefehl „%1“ wird bereits von der Anwendung „%2“ verwendet.\n"
 "%3"
 
-#: kglobalaccel.cpp:587
+#: kglobalaccel.cpp:609
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konflikt mit registriertem globalem Kurzbefehl"
