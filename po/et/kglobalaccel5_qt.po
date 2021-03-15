@@ -21,12 +21,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:564
+#: kglobalaccel.cpp:534
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Konflikt globaalse kiirklahviga"
 
-#: kglobalaccel.cpp:565
+#: kglobalaccel.cpp:535
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -38,24 +38,24 @@ msgstr ""
 "\"%2\" (%3).\n"
 "Kas soovid selle tõesti asendada praegu valitud toiminguga?"
 
-#: kglobalaccel.cpp:575 kglobalaccel.cpp:614
+#: kglobalaccel.cpp:543 kglobalaccel.cpp:576
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Asenda"
 
-#: kglobalaccel.cpp:597
+#: kglobalaccel.cpp:562
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "Klahvikombinatsiooni '%1' kasutab rakendus %2 toiminguks %3:"
 
-#: kglobalaccel.cpp:602
+#: kglobalaccel.cpp:566
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "Kontekstis '%1' toiminguks '%2'\n"
 
-#: kglobalaccel.cpp:605
+#: kglobalaccel.cpp:568
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -65,17 +65,17 @@ msgstr ""
 "Klahvikombinatsiooni '%1' kasutab rakendus %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:609
+#: kglobalaccel.cpp:571
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konflikt registreeritud globaalse kiirklahviga"
 
-#: runtime/main.cpp:38 runtime/main.cpp:40
+#: runtime/main.cpp:37 runtime/main.cpp:39
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE globaalsete kiirklahvide teenus"
 
-#: runtime/main.cpp:43 runtime/main.cpp:44
+#: runtime/main.cpp:42 runtime/main.cpp:43
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Hooldaja"

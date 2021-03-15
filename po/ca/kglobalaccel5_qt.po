@@ -26,12 +26,12 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:564
+#: kglobalaccel.cpp:534
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Conflicte amb una drecera global"
 
-#: kglobalaccel.cpp:565
+#: kglobalaccel.cpp:535
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -42,12 +42,12 @@ msgstr ""
 "La combinació de tecles «%1» ja s'ha assignat a l'acció global «%2» en %3.\n"
 "Voleu reassignar-la des d'aquesta acció a l'acció actual?"
 
-#: kglobalaccel.cpp:575 kglobalaccel.cpp:614
+#: kglobalaccel.cpp:543 kglobalaccel.cpp:576
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Reassigna"
 
-#: kglobalaccel.cpp:597
+#: kglobalaccel.cpp:562
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
@@ -55,13 +55,13 @@ msgstr ""
 "La combinació de tecles «%1» està registrada per l'aplicació %2 per a "
 "l'acció %3:"
 
-#: kglobalaccel.cpp:602
+#: kglobalaccel.cpp:566
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "En el context «%1» per a l'acció «%2»\n"
 
-#: kglobalaccel.cpp:605
+#: kglobalaccel.cpp:568
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -71,17 +71,17 @@ msgstr ""
 "La combinació de tecles «%1» està registrada per l'aplicació %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:609
+#: kglobalaccel.cpp:571
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Conflicte amb una drecera global registrada"
 
-#: runtime/main.cpp:38 runtime/main.cpp:40
+#: runtime/main.cpp:37 runtime/main.cpp:39
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "Servei de dreceres globals del KDE"
 
-#: runtime/main.cpp:43 runtime/main.cpp:44
+#: runtime/main.cpp:42 runtime/main.cpp:43
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Mantenidor"
