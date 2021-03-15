@@ -19,14 +19,14 @@ msgstr ""
 "X-Generator: KBabel 1.11.4\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:564
+#: kglobalaccel.cpp:534
 #, fuzzy
 #| msgid "Conflict with Global Shortcut"
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Alemiy Qısqa-yolnen Çatışma"
 
-#: kglobalaccel.cpp:565
+#: kglobalaccel.cpp:535
 #, fuzzy, qt-format
 #| msgid ""
 #| "The '%1' rocker gesture has already been allocated to the \"%2\" action.\n"
@@ -40,27 +40,27 @@ msgstr ""
 "'%1' sallanğıç iması artıq \"%2\" ameline tahsis etildi.\n"
 "Onı o amelden ağımdakisine kene-tayinlemege isteysiñizmi?"
 
-#: kglobalaccel.cpp:575 kglobalaccel.cpp:614
+#: kglobalaccel.cpp:543 kglobalaccel.cpp:576
 #, fuzzy
 #| msgid "Reassign"
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Kene-tayinle"
 
-#: kglobalaccel.cpp:597
+#: kglobalaccel.cpp:562
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 
-#: kglobalaccel.cpp:602
+#: kglobalaccel.cpp:566
 #, fuzzy, qt-format
 #| msgid "Shortcut(s) '%1' for action '%2'\n"
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "'%2' ameli içün '%1' qısqa-yolları\n"
 
-#: kglobalaccel.cpp:605
+#: kglobalaccel.cpp:568
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -68,19 +68,19 @@ msgid ""
 "%3"
 msgstr ""
 
-#: kglobalaccel.cpp:609
+#: kglobalaccel.cpp:571
 #, fuzzy
 #| msgid "Conflict With Registered Global Shortcut"
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Qayd Etilgen Alemiy Qısqa-yolnen Çatışma"
 
-#: runtime/main.cpp:38 runtime/main.cpp:40
+#: runtime/main.cpp:37 runtime/main.cpp:39
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr ""
 
-#: runtime/main.cpp:43 runtime/main.cpp:44
+#: runtime/main.cpp:42 runtime/main.cpp:43
 #, fuzzy
 msgctxt "QObject|"
 msgid "Maintainer"

@@ -9,10 +9,10 @@
 
 #include <kglobalaccel_export.h>
 
+#include <QDBusArgument>
+#include <QKeySequence>
 #include <QList>
 #include <QObject>
-#include <QKeySequence>
-#include <QDBusArgument>
 
 class KGlobalShortcutInfoPrivate;
 
@@ -25,6 +25,7 @@ class KGLOBALACCEL_EXPORT KGlobalShortcutInfo : public QObject
 
     Q_CLASSINFO("D-Bus Interface", "org.kde.kglobalaccel.KShortcutInfo")
 
+    /* clang-format off */
     Q_SCRIPTABLE Q_PROPERTY(QString uniqueName READ uniqueName)
     Q_SCRIPTABLE Q_PROPERTY(QString friendlyName READ friendlyName)
 
@@ -38,14 +39,14 @@ class KGLOBALACCEL_EXPORT KGlobalShortcutInfo : public QObject
     Q_SCRIPTABLE Q_PROPERTY(QList<QKeySequence> defaultKeys READ keys)
 
 public:
-
     KGlobalShortcutInfo();
+    /* clang-format on */
 
     KGlobalShortcutInfo(const KGlobalShortcutInfo &rhs);
 
     ~KGlobalShortcutInfo();
 
-    KGlobalShortcutInfo &operator= (const KGlobalShortcutInfo &rhs);
+    KGlobalShortcutInfo &operator=(const KGlobalShortcutInfo &rhs);
 
     QString contextFriendlyName() const;
 
@@ -64,24 +65,17 @@ public:
     QString uniqueName() const;
 
 private:
-
     friend class GlobalShortcut;
 
-    friend KGLOBALACCEL_EXPORT const QDBusArgument &operator>> (
-        const QDBusArgument &argument,
-        KGlobalShortcutInfo &shortcut);
+    friend KGLOBALACCEL_EXPORT const QDBusArgument &operator>>(const QDBusArgument &argument, KGlobalShortcutInfo &shortcut);
 
     //! Implementation details
     KGlobalShortcutInfoPrivate *d;
 };
 
-KGLOBALACCEL_EXPORT QDBusArgument &operator<< (
-    QDBusArgument &argument,
-    const KGlobalShortcutInfo &shortcut);
+KGLOBALACCEL_EXPORT QDBusArgument &operator<<(QDBusArgument &argument, const KGlobalShortcutInfo &shortcut);
 
-KGLOBALACCEL_EXPORT const QDBusArgument &operator>> (
-    const QDBusArgument &argument,
-    KGlobalShortcutInfo &shortcut);
+KGLOBALACCEL_EXPORT const QDBusArgument &operator>>(const QDBusArgument &argument, KGlobalShortcutInfo &shortcut);
 
 Q_DECLARE_METATYPE(KGlobalShortcutInfo)
 
