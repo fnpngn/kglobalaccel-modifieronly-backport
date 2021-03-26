@@ -1,3 +1,10 @@
+kglobalaccel (5.80.0-2) experimental; urgency=medium
+
+  * Cherry pick upstream fix for kglobalaccel possibly running under an
+    incorrect uid, thus starting programs as different user.
+
+ -- Norbert Preining <norbert@preining.info>  Sat, 27 Mar 2021 07:24:34 +0900
+
 kglobalaccel (5.80.0-1) experimental; urgency=medium
 
   [ Norbert Preining ]
