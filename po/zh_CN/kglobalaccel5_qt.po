@@ -13,7 +13,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
-"PO-Revision-Date: 2021-03-02 16:17\n"
+"PO-Revision-Date: 2021-03-27 17:29\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
@@ -75,12 +75,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "与已注册的全局快捷键冲突"
 
-#: runtime/main.cpp:37 runtime/main.cpp:39
+#: runtime/main.cpp:41 runtime/main.cpp:43
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE 全局快捷键服务"
 
-#: runtime/main.cpp:42 runtime/main.cpp:43
+#: runtime/main.cpp:46 runtime/main.cpp:47
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "项目负责人"

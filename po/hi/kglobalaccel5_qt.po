@@ -67,12 +67,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "पंजीकृत ग्लोबल शॉर्टकट से विरोध है"
 
-#: runtime/main.cpp:37 runtime/main.cpp:39
+#: runtime/main.cpp:41 runtime/main.cpp:43
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "केडीई वैश्विक शॉर्टकट्स सेवा"
 
-#: runtime/main.cpp:42 runtime/main.cpp:43
+#: runtime/main.cpp:46 runtime/main.cpp:47
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "अनुरक्षक"

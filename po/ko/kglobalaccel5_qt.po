@@ -67,12 +67,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "등록된 전역 단축키와 충돌"
 
-#: runtime/main.cpp:37 runtime/main.cpp:39
+#: runtime/main.cpp:41 runtime/main.cpp:43
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE 전역 단축키 서비스"
 
-#: runtime/main.cpp:42 runtime/main.cpp:43
+#: runtime/main.cpp:46 runtime/main.cpp:47
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "관리자"
