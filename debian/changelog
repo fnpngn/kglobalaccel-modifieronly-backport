@@ -1,3 +1,12 @@
+kglobalaccel (5.81.0-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream version (5.81.0)
+  * Bump inter-frameworks dependencies.
+  * Drop cherry-picked upstream patch.
+
+ -- Norbert Preining <norbert@preining.info>  Mon, 12 Apr 2021 10:35:22 +0900
+
 kglobalaccel (5.80.0-2) experimental; urgency=medium
 
   * Cherry pick upstream fix for kglobalaccel possibly running under an
