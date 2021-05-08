@@ -24,12 +24,12 @@ msgstr ""
 "X-Generator: Poedit 2.2.1\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:534
+#: kglobalaccel.cpp:588
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Konfliktas su visuotiniais sparčiaisiais klavišais"
 
-#: kglobalaccel.cpp:535
+#: kglobalaccel.cpp:589
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -41,24 +41,24 @@ msgstr ""
 "yra %3.\n"
 "Ar norite iš naujo priskirti šią klavišų kombinaciją pasirinktam veiksmui?"
 
-#: kglobalaccel.cpp:543 kglobalaccel.cpp:576
+#: kglobalaccel.cpp:597 kglobalaccel.cpp:634
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Priskirti iš naujo"
 
-#: kglobalaccel.cpp:562
+#: kglobalaccel.cpp:620
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "Klavišų kombinacija „%1“ yra įregistruota programos %2 veiksmui %3:"
 
-#: kglobalaccel.cpp:566
+#: kglobalaccel.cpp:624
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "„%1“ kontekste, veiksmui „%2“\n"
 
-#: kglobalaccel.cpp:568
+#: kglobalaccel.cpp:626
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -68,7 +68,7 @@ msgstr ""
 "Klavišų kombinacija „%1“ yra įregistruota programos %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:571
+#: kglobalaccel.cpp:629
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konfliktas su įregistruotu visuotiniu sparčiuoju klavišu"

@@ -2,19 +2,18 @@ Source: kglobalaccel
 Section: libs
 Priority: optional
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Uploaders: Maximiliano Curia <maxy@debian.org>,
-           Norbert Preining <norbert@preining.info>
+Uploaders: Norbert Preining <norbert@preining.info>,
 Build-Depends: cmake (>= 3.5~),
                debhelper-compat (= 13),
                doxygen,
-               extra-cmake-modules (>= 5.81.0~),
-               libkf5config-dev (>= 5.81.0~),
-               libkf5coreaddons-dev (>= 5.81.0~),
-               libkf5crash-dev (>= 5.81.0~),
-               libkf5dbusaddons-dev (>= 5.81.0~),
-               libkf5windowsystem-dev (>= 5.81.0~),
+               extra-cmake-modules (>= 5.82.0~),
+               libkf5config-dev (>= 5.82.0~),
+               libkf5coreaddons-dev (>= 5.82.0~),
+               libkf5crash-dev (>= 5.82.0~),
+               libkf5dbusaddons-dev (>= 5.82.0~),
+               libkf5windowsystem-dev (>= 5.82.0~),
                libqt5sql5-sqlite,
-               libqt5x11extras5-dev (>= 5.14.0~),
+               libqt5x11extras5-dev (>= 5.15.0~),
                libx11-dev,
                libxcb-keysyms1-dev,
                libxcb-xkb-dev,
@@ -22,9 +21,9 @@ Build-Depends: cmake (>= 3.5~),
                libxcb1-dev,
                pkg-config,
                pkg-kde-tools (>= 0.15.15ubuntu1~),
-               qtbase5-dev (>= 5.14.0~),
+               qtbase5-dev (>= 5.15.0~),
                qttools5-dev,
-               qttools5-dev-tools
+               qttools5-dev-tools,
 Standards-Version: 4.5.1
 Homepage: https://invent.kde.org/frameworks/kglobalaccel
 Vcs-Browser: https://salsa.debian.org/qt-kde-team/kde/kglobalaccel
@@ -35,7 +34,7 @@ Package: libkf5globalaccel-bin
 Architecture: any
 Depends: libkf5globalaccel-data (= ${source:Version}),
          ${misc:Depends},
-         ${shlibs:Depends}
+         ${shlibs:Depends},
 Description: Configurable global shortcut support.
  KGlobalAccel allows you to have global accelerators that are
  independent of the focused window. Unlike regular shortcuts,
@@ -62,8 +61,8 @@ Architecture: any
 Multi-Arch: same
 Depends: libkf5globalaccel5 (= ${binary:Version}),
          libkf5globalaccelprivate5 (= ${binary:Version}),
-         qtbase5-dev (>= 5.14.0~),
-         ${misc:Depends}
+         qtbase5-dev (>= 5.15.0~),
+         ${misc:Depends},
 Recommends: libkf5globalaccel-doc (= ${source:Version})
 Description: development files for kglobalaccel
  KGlobalAccel allows you to have global accelerators that are
@@ -91,7 +90,7 @@ Architecture: any
 Multi-Arch: same
 Depends: libkf5globalaccel-data (= ${source:Version}),
          ${misc:Depends},
-         ${shlibs:Depends}
+         ${shlibs:Depends},
 Recommends: libkf5globalaccel-bin (= ${binary:Version})
 Description: Configurable global shortcut support.
  KGlobalAccel allows you to have global accelerators that are

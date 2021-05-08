@@ -13,12 +13,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 19.12.3\n"
 
-#: kglobalaccel.cpp:534
+#: kglobalaccel.cpp:588
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Qlobal Qısayollarla Ziddiyyət"
 
-#: kglobalaccel.cpp:535
+#: kglobalaccel.cpp:589
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -30,25 +30,25 @@ msgstr ""
 "\"%2\".\n"
 "Bu birləşməni hazırlı hərəkətə təyin etmək istəyirsiniz?"
 
-#: kglobalaccel.cpp:543 kglobalaccel.cpp:576
+#: kglobalaccel.cpp:597 kglobalaccel.cpp:634
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Yeni təyinat"
 
-#: kglobalaccel.cpp:562
+#: kglobalaccel.cpp:620
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 "'%1' düymə kombinasiyası %2 tətbiqi tərəfindən %3 əməli üçün təyin edilib:"
 
-#: kglobalaccel.cpp:566
+#: kglobalaccel.cpp:624
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "'%1' konteksti %2 əməli üçün\n"
 
-#: kglobalaccel.cpp:568
+#: kglobalaccel.cpp:626
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -58,7 +58,7 @@ msgstr ""
 "'%1' düymə birləşməsi %2 tətbiqi tərəfindən qeydə alınıb.\n"
 "%3"
 
-#: kglobalaccel.cpp:571
+#: kglobalaccel.cpp:629
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Qeydə Alınan Qlobal Qısayollarla Ziddiyyət"
