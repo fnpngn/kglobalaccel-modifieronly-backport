@@ -20,12 +20,12 @@ msgstr ""
 "X-Generator: Lokalize 19.12.3\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:588
+#: kglobalaccel.cpp:543
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Conflict cu un accelerator global"
 
-#: kglobalaccel.cpp:589
+#: kglobalaccel.cpp:544
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -36,25 +36,25 @@ msgstr ""
 "Combinația de taste „%1” a fost deja alocată acțiunii globale „%2” în %3.\n"
 "Doriți să o reatribuiți de la acea acțiune la cea actuală?"
 
-#: kglobalaccel.cpp:597 kglobalaccel.cpp:634
+#: kglobalaccel.cpp:552 kglobalaccel.cpp:585
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Reatribuie"
 
-#: kglobalaccel.cpp:620
+#: kglobalaccel.cpp:571
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 "Combinația de taste „%1” e înregistrată de aplicația %2 pentru acțiunea %3:"
 
-#: kglobalaccel.cpp:624
+#: kglobalaccel.cpp:575
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "În contextul „%1” pentru acțiunea „%2”\n"
 
-#: kglobalaccel.cpp:626
+#: kglobalaccel.cpp:577
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -64,7 +64,7 @@ msgstr ""
 "Combinația de taste „%1” e înregistrată de aplicația %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:629
+#: kglobalaccel.cpp:580
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Conflict cu o scurtătură globală înregistrată"
