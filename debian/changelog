@@ -1,3 +1,10 @@
+kglobalaccel (5.83.0-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (5.83.0).
+
+ -- Norbert Preining <norbert@preining.info>  Sun, 13 Jun 2021 09:18:35 +0900
+
 kglobalaccel (5.82.0-1) experimental; urgency=medium
 
   [ Norbert Preining ]
