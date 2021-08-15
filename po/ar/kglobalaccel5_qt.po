@@ -16,12 +16,12 @@ msgstr ""
 "X-Generator: Lokalize 2.0\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:543
+#: kglobalaccel.cpp:536
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "تضارب مع اختصار عمومي"
 
-#: kglobalaccel.cpp:544
+#: kglobalaccel.cpp:537
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -32,24 +32,24 @@ msgstr ""
 "تجميعة المفاتيح ”%1“ محجوزة بالفعل للإجراء العمومي ”%2“ في %3.\n"
 "أتريد إعادة تعيينها من ذاك الإجراء إلى هذا؟"
 
-#: kglobalaccel.cpp:552 kglobalaccel.cpp:585
+#: kglobalaccel.cpp:545 kglobalaccel.cpp:578
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "أعد التعيين"
 
-#: kglobalaccel.cpp:571
+#: kglobalaccel.cpp:564
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "تجميعة المفاتيح ”%1“ مسجّلة للتطبيق %2 للإجراء ”%3“:"
 
-#: kglobalaccel.cpp:575
+#: kglobalaccel.cpp:568
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "في سياق ”%1“ للإجراء ”%2“\n"
 
-#: kglobalaccel.cpp:577
+#: kglobalaccel.cpp:570
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -59,7 +59,7 @@ msgstr ""
 "تجميعة المفاتيح ”%1“ مسجّلة للتطبيق %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:580
+#: kglobalaccel.cpp:573
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "تضارب مع اختصار عمومي مسجّل"
