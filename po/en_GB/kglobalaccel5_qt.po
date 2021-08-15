@@ -19,12 +19,12 @@ msgstr ""
 "X-Qt-Contexts: true\n"
 "X-Generator: Lokalize 1.5\n"
 
-#: kglobalaccel.cpp:543
+#: kglobalaccel.cpp:536
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Conflict with Global Shortcut"
 
-#: kglobalaccel.cpp:544
+#: kglobalaccel.cpp:537
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -36,25 +36,25 @@ msgstr ""
 "\"%2\" in %3.\n"
 "Do you want to reassign it from that action to the current one?"
 
-#: kglobalaccel.cpp:552 kglobalaccel.cpp:585
+#: kglobalaccel.cpp:545 kglobalaccel.cpp:578
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Reassign"
 
-#: kglobalaccel.cpp:571
+#: kglobalaccel.cpp:564
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 "The '%1' key combination is registered by application %2 for action %3:"
 
-#: kglobalaccel.cpp:575
+#: kglobalaccel.cpp:568
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "In context '%1' for action '%2'\n"
 
-#: kglobalaccel.cpp:577
+#: kglobalaccel.cpp:570
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -64,7 +64,7 @@ msgstr ""
 "The '%1' key combination is registered by application %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:580
+#: kglobalaccel.cpp:573
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Conflict With Registered Global Shortcut"
