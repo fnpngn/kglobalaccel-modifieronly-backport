@@ -1,9 +1,21 @@
+kglobalaccel (5.85.0-2) unstable; urgency=medium
+
+  * Release to unstable.
+
+ -- Norbert Preining <norbert@preining.info>  Sat, 28 Aug 2021 23:42:46 +0900
+
 kglobalaccel (5.85.0-1) experimental; urgency=medium
 
   [ Norbert Preining ]
   * New upstream release (5.85.0).
 
  -- Norbert Preining <norbert@preining.info>  Mon, 16 Aug 2021 00:03:06 +0900
+
+kglobalaccel (5.83.0-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Norbert Preining <norbert@preining.info>  Mon, 16 Aug 2021 11:53:03 +0900
 
 kglobalaccel (5.83.0-1) experimental; urgency=medium
 
@@ -52,6 +64,15 @@ kglobalaccel (5.79.0-1) experimental; urgency=medium
   * New upstream release (5.79.0).
 
  -- Norbert Preining <norbert@preining.info>  Tue, 16 Feb 2021 06:45:27 +0900
+
+kglobalaccel (5.78.0-3) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * Remove graphviz from build depends.
+  * Cherry pick upstream fix for kglobalaccel possibly running under an
+    incorrect uid, thus starting programs as different user.
+
+ -- Norbert Preining <norbert@preining.info>  Sat, 27 Mar 2021 07:26:39 +0900
 
 kglobalaccel (5.78.0-2) unstable; urgency=medium
 
