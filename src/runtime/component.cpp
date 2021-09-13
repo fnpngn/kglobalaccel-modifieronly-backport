@@ -98,7 +98,7 @@ bool Component::activateGlobalShortcutContext(const QString &uniqueName)
 
 void Component::activateShortcuts()
 {
-    for (GlobalShortcut *shortcut : qAsConst(_current->_actions)) {
+    for (GlobalShortcut *shortcut : std::as_const(_current->_actions)) {
         shortcut->setActive();
     }
 }
@@ -165,9 +165,10 @@ QDBusObjectPath Component::dbusPath() const
     // Clean up for dbus usage: any non-alphanumeric char should be turned into '_'
     const int len = dbusPath.length();
     for (int i = 0; i < len; ++i) {
-        if (!dbusPath[i].isLetterOrNumber() || dbusPath[i].unicode() >= 0x7F)
+        if (!dbusPath[i].isLetterOrNumber() || dbusPath[i].unicode() >= 0x7F) {
             // DBus path can only contain ASCII characters
             dbusPath[i] = QLatin1Char('_');
+        }
     }
     // QDBusObjectPath could be a little bit easier to handle :-)
     return QDBusObjectPath(_registry->dbusPath().path() + "component/" + dbusPath);
@@ -175,7 +176,7 @@ QDBusObjectPath Component::dbusPath() const
 
 void Component::deactivateShortcuts(bool temporarily)
 {
-    for (GlobalShortcut *shortcut : qAsConst(_current->_actions)) {
+    for (GlobalShortcut *shortcut : std::as_const(_current->_actions)) {
         if (temporarily //
             && uniqueName() == QLatin1String("kwin") //
             && shortcut->uniqueName() == QLatin1String("Block Global Shortcuts")) {
@@ -213,14 +214,16 @@ void Component::emitGlobalShortcutPressed(const GlobalShortcut &shortcut)
 void Component::invokeShortcut(const QString &shortcutName, const QString &context)
 {
     GlobalShortcut *shortcut = getShortcutByName(shortcutName, context);
-    if (shortcut)
+    if (shortcut) {
         emitGlobalShortcutPressed(*shortcut);
+    }
 }
 
 QString Component::friendlyName() const
 {
-    if (_friendlyName.isEmpty())
+    if (_friendlyName.isEmpty()) {
         return _uniqueName;
+    }
     return _friendlyName;
 }
 
@@ -232,10 +235,11 @@ GlobalShortcut *Component::getShortcutByKey(int key) const
 QList<GlobalShortcut *> Component::getShortcutsByKey(int key) const
 {
     QList<GlobalShortcut *> rc;
-    for (GlobalShortcutContext *context : qAsConst(_contexts)) {
+    for (GlobalShortcutContext *context : std::as_const(_contexts)) {
         GlobalShortcut *sc = context->getShortcutByKey(key);
-        if (sc)
+        if (sc) {
             rc.append(sc);
+        }
     }
     return rc;
 }
@@ -258,9 +262,10 @@ bool Component::isActive() const
 {
     // The component is active if at least one of it's global shortcuts is
     // present.
-    for (GlobalShortcut *shortcut : qAsConst(_current->_actions)) {
-        if (shortcut->isPresent())
+    for (GlobalShortcut *shortcut : std::as_const(_current->_actions)) {
+        if (shortcut->isPresent()) {
             return true;
+        }
     }
     return false;
 }
@@ -274,14 +279,16 @@ bool Component::isShortcutAvailable(int key, const QString &component, const QSt
     if (component == uniqueName()) {
         const auto actions = shortcutContext(context)->_actions;
         for (GlobalShortcut *sc : actions) {
-            if (sc->keys().contains(key))
+            if (sc->keys().contains(key)) {
                 return false;
+            }
         }
     } else {
-        for (GlobalShortcutContext *ctx : qAsConst(_contexts)) {
-            for (GlobalShortcut *sc : qAsConst(ctx->_actions)) {
-                if (sc->keys().contains(key))
+        for (GlobalShortcutContext *ctx : std::as_const(_contexts)) {
+            for (GlobalShortcut *sc : std::as_const(ctx->_actions)) {
+                if (sc->keys().contains(key)) {
                     return false;
+                }
             }
         }
     }
@@ -362,7 +369,7 @@ QString Component::uniqueName() const
 void Component::unregisterShortcut(const QString &uniqueName)
 {
     // Now wrote all contexts
-    for (GlobalShortcutContext *context : qAsConst(_contexts)) {
+    for (GlobalShortcutContext *context : std::as_const(_contexts)) {
         if (context->_actions.value(uniqueName)) {
             delete context->takeShortcut(context->_actions.value(uniqueName));
         }
@@ -376,7 +383,7 @@ void Component::writeSettings(KConfigGroup &configGroup) const
     configGroup.deleteGroup();
 
     // Now write all contexts
-    for (GlobalShortcutContext *context : qAsConst(_contexts)) {
+    for (GlobalShortcutContext *context : std::as_const(_contexts)) {
         KConfigGroup contextGroup;
 
         if (context->uniqueName() == QLatin1String("default")) {
@@ -391,7 +398,7 @@ void Component::writeSettings(KConfigGroup &configGroup) const
 
         // qCDebug(KGLOBALACCELD) << "writing group " << _uniqueName << ":" << context->uniqueName();
 
-        for (const GlobalShortcut *shortcut : qAsConst(context->_actions)) {
+        for (const GlobalShortcut *shortcut : std::as_const(context->_actions)) {
             // qCDebug(KGLOBALACCELD) << "writing" << shortcut->uniqueName();
 
             // We do not write fresh shortcuts.

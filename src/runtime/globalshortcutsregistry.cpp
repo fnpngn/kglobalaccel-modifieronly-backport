@@ -115,7 +115,7 @@ KdeDGlobalAccel::Component *GlobalShortcutsRegistry::addComponent(KdeDGlobalAcce
 
 void GlobalShortcutsRegistry::activateShortcuts()
 {
-    for (KdeDGlobalAccel::Component *component : qAsConst(_components)) {
+    for (KdeDGlobalAccel::Component *component : std::as_const(_components)) {
         component->activateShortcuts();
     }
 }
@@ -127,7 +127,7 @@ QList<KdeDGlobalAccel::Component *> GlobalShortcutsRegistry::allMainComponents()
 
 void GlobalShortcutsRegistry::clear()
 {
-    for (KdeDGlobalAccel::Component *component : qAsConst(_components)) {
+    for (KdeDGlobalAccel::Component *component : std::as_const(_components)) {
         delete component;
     }
     _components.clear();
@@ -143,7 +143,7 @@ QDBusObjectPath GlobalShortcutsRegistry::dbusPath() const
 
 void GlobalShortcutsRegistry::deactivateShortcuts(bool temporarily)
 {
-    for (KdeDGlobalAccel::Component *component : qAsConst(_components)) {
+    for (KdeDGlobalAccel::Component *component : std::as_const(_components)) {
         component->deactivateShortcuts(temporarily);
     }
 }
@@ -160,10 +160,11 @@ KdeDGlobalAccel::Component *GlobalShortcutsRegistry::getComponent(const QString 
 
 GlobalShortcut *GlobalShortcutsRegistry::getShortcutByKey(int key) const
 {
-    for (KdeDGlobalAccel::Component *component : qAsConst(_components)) {
+    for (KdeDGlobalAccel::Component *component : std::as_const(_components)) {
         GlobalShortcut *rc = component->getShortcutByKey(key);
-        if (rc)
+        if (rc) {
             return rc;
+        }
     }
     return nullptr;
 }
@@ -172,19 +173,21 @@ QList<GlobalShortcut *> GlobalShortcutsRegistry::getShortcutsByKey(int key) cons
 {
     QList<GlobalShortcut *> rc;
 
-    for (KdeDGlobalAccel::Component *component : qAsConst(_components)) {
+    for (KdeDGlobalAccel::Component *component : std::as_const(_components)) {
         rc = component->getShortcutsByKey(key);
-        if (!rc.isEmpty())
+        if (!rc.isEmpty()) {
             return rc;
+        }
     }
     return rc;
 }
 
 bool GlobalShortcutsRegistry::isShortcutAvailable(int shortcut, const QString &componentName, const QString &contextName) const
 {
-    for (KdeDGlobalAccel::Component *component : qAsConst(_components)) {
-        if (!component->isShortcutAvailable(shortcut, componentName, contextName))
+    for (KdeDGlobalAccel::Component *component : std::as_const(_components)) {
+        if (!component->isShortcutAvailable(shortcut, componentName, contextName)) {
             return false;
+        }
     }
     return true;
 }
@@ -271,8 +274,9 @@ void GlobalShortcutsRegistry::loadSettings()
         const auto groupList = configGroup.groupList();
         for (const QString &context : groupList) {
             // Skip the friendly name group
-            if (context == QLatin1String("Friendly Name"))
+            if (context == QLatin1String("Friendly Name")) {
                 continue;
+            }
 
             KConfigGroup contextGroup(&configGroup, context);
             QString contextFriendlyName = contextGroup.readEntry("_k_friendly_name");

@@ -91,8 +91,8 @@ void KGlobalAccelPrivate::cleanup()
     m_watcher = nullptr;
 }
 
-KGlobalAccelPrivate::KGlobalAccelPrivate(KGlobalAccel *q)
-    : q(q)
+KGlobalAccelPrivate::KGlobalAccelPrivate(KGlobalAccel *qq)
+    : q(qq)
 {
     m_watcher = new QDBusServiceWatcher(serviceName(), QDBusConnection::sessionBus(), QDBusServiceWatcher::WatchForOwnerChange, q);
     q->connect(m_watcher, &QDBusServiceWatcher::serviceOwnerChanged, q, [this](const QString &serviceName, const QString &oldOwner, const QString &newOwner) {
@@ -591,10 +591,11 @@ void KGlobalAccel::stealShortcutSystemwide(const QKeySequence &seq)
     }
     QList<int> sc = self()->d->iface()->shortcut(actionId);
 
-    for (int i = 0; i < sc.count(); i++)
+    for (int i = 0; i < sc.count(); i++) {
         if (sc[i] == seq[0]) {
             sc[i] = 0;
         }
+    }
 
     self()->d->iface()->setForeignShortcut(actionId, sc);
 }
