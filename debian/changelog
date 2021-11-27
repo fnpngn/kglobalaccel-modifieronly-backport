@@ -1,3 +1,14 @@
+kglobalaccel (5.88.0-1ubuntu1) jammy; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - libkf5globalaccel-bin B/R libkf5globalaccel-data (<< 5.77.0-3~)
+    - Disable testsuite.
+    - Add 0001-Revert-systemd-dbus-activation.patch
+      Work around KDE Bug 429415, thanks to Fabian Vogt from OpenSuse.
+    - Update lintian overrides.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 27 Nov 2021 13:28:20 +0000
+
 kglobalaccel (5.88.0-1) unstable; urgency=medium
 
   [ Norbert Preining ]
@@ -7,6 +18,19 @@ kglobalaccel (5.88.0-1) unstable; urgency=medium
 
  -- Norbert Preining <norbert@preining.info>  Wed, 17 Nov 2021 06:07:39 +0900
 
+kglobalaccel (5.88.0-0ubuntu1) jammy; urgency=medium
+
+  * New upstream release (5.88.0)
+  * Update lintian.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 13 Nov 2021 18:18:28 +0000
+
+kglobalaccel (5.87.0-0ubuntu1) jammy; urgency=medium
+
+  * New upstream release (5.87.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Thu, 11 Nov 2021 11:05:36 +0000
+
 kglobalaccel (5.86.0-1) unstable; urgency=medium
 
   [ Norbert Preining ]
@@ -14,6 +38,12 @@ kglobalaccel (5.86.0-1) unstable; urgency=medium
   * Bump Standards-Version to 4.6.0, no change required.
 
  -- Norbert Preining <norbert@preining.info>  Mon, 13 Sep 2021 10:54:49 +0900
+
+kglobalaccel (5.86.0-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (5.86.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Mon, 13 Sep 2021 12:47:47 +0100
 
 kglobalaccel (5.85.0-2) unstable; urgency=medium
 
@@ -28,6 +58,18 @@ kglobalaccel (5.85.0-1) experimental; urgency=medium
 
  -- Norbert Preining <norbert@preining.info>  Mon, 16 Aug 2021 00:03:06 +0900
 
+kglobalaccel (5.85.0-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (5.85.0)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 13 Aug 2021 11:26:47 +0100
+
+kglobalaccel (5.84.0-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (5.84.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sun, 11 Jul 2021 08:59:58 +0100
+
 kglobalaccel (5.83.0-2) unstable; urgency=medium
 
   * Upload to unstable.
@@ -41,6 +83,12 @@ kglobalaccel (5.83.0-1) experimental; urgency=medium
 
  -- Norbert Preining <norbert@preining.info>  Sun, 13 Jun 2021 09:18:35 +0900
 
+kglobalaccel (5.83.0-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (5.83.0)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jun 2021 12:16:54 +0100
+
 kglobalaccel (5.82.0-1) experimental; urgency=medium
 
   [ Norbert Preining ]
@@ -50,6 +98,14 @@ kglobalaccel (5.82.0-1) experimental; urgency=medium
 
  -- Norbert Preining <norbert@preining.info>  Sat, 08 May 2021 21:56:24 +0900
 
+kglobalaccel (5.82.0-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (5.82.0)
+  * Comment out 0001-Revert-systemd-dbus-activation.patch
+  * Update installed files
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sat, 08 May 2021 11:56:22 +0100
+
 kglobalaccel (5.81.0-1) experimental; urgency=medium
 
   [ Norbert Preining ]
@@ -58,6 +114,24 @@ kglobalaccel (5.81.0-1) experimental; urgency=medium
   * Drop cherry-picked upstream patch.
 
  -- Norbert Preining <norbert@preining.info>  Mon, 12 Apr 2021 10:35:22 +0900
+
+kglobalaccel (5.81.0-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (5.81.0)
+  * Drop upstream-bbec7433-dont-run-kglobalaccel-with-wrong-uid.patch
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 28 Apr 2021 10:29:05 +0100
+
+kglobalaccel (5.80.0-2ubuntu1) hirsute; urgency=medium
+
+  * Merge from debian experimental. Remaining changes:
+    - Kubuntu Vcs fields.
+    - libkf5globalaccel-bin B/R libkf5globalaccel-data (<< 5.77.0-3~)
+    - Disable testsuite.
+    - Add 0001-Revert-systemd-dbus-activation.patch
+      Work around KDE Bug 429415, thanks to Fabian Vogt from OpenSuse.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 27 Mar 2021 14:08:22 +0000
 
 kglobalaccel (5.80.0-2) experimental; urgency=medium
 
@@ -74,6 +148,12 @@ kglobalaccel (5.80.0-1) experimental; urgency=medium
 
  -- Norbert Preining <norbert@preining.info>  Mon, 15 Mar 2021 15:10:33 +0900
 
+kglobalaccel (5.80.0-0ubuntu1) hirsute; urgency=medium
+
+  * New upstream release (5.80.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Thu, 18 Mar 2021 11:07:38 +0000
+
 kglobalaccel (5.79.0-1) experimental; urgency=medium
 
   [ Norbert Preining ]
@@ -81,6 +161,12 @@ kglobalaccel (5.79.0-1) experimental; urgency=medium
   * New upstream release (5.79.0).
 
  -- Norbert Preining <norbert@preining.info>  Tue, 16 Feb 2021 06:45:27 +0900
+
+kglobalaccel (5.79.0-0ubuntu1) hirsute; urgency=medium
+
+  * New upstream release (5.79.0)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 13 Feb 2021 12:21:33 +0000
 
 kglobalaccel (5.78.0-3) unstable; urgency=medium
 
@@ -90,6 +176,17 @@ kglobalaccel (5.78.0-3) unstable; urgency=medium
     incorrect uid, thus starting programs as different user.
 
  -- Norbert Preining <norbert@preining.info>  Sat, 27 Mar 2021 07:26:39 +0900
+
+kglobalaccel (5.78.0-2ubuntu1) hirsute; urgency=medium
+
+  * Merge from debian unstable. Remaining changes:
+    - Kubuntu Vcs fields.
+    - libkf5globalaccel-bin B/R libkf5globalaccel-data (<< 5.77.0-3~)
+    - Disable testsuite.
+    - Add 0001-Revert-systemd-dbus-activation.patch
+      Work around KDE Bug 429415, thanks to Fabian Vogt from OpenSuse.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 31 Jan 2021 11:15:02 +0000
 
 kglobalaccel (5.78.0-2) unstable; urgency=medium
 
@@ -105,6 +202,30 @@ kglobalaccel (5.78.0-1) experimental; urgency=medium
   * Drop upstream included patch.
 
  -- Norbert Preining <norbert@preining.info>  Wed, 13 Jan 2021 10:32:42 +0900
+
+kglobalaccel (5.78.0-0ubuntu2) hirsute; urgency=medium
+
+  * Add 0001-Revert-systemd-dbus-activation.patch
+    Work around KDE Bug 429415, thanks to Fabian Vogt from OpenSuse.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 13 Jan 2021 10:39:04 +0000
+
+kglobalaccel (5.78.0-0ubuntu1) hirsute; urgency=medium
+
+  * New upstream release (5.78.0)
+  * Drop upstream-Avoid-autostarting-kglobalaccel-when-shutting-
+    down.patch, included in this release.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 09 Jan 2021 09:56:06 +0000
+
+kglobalaccel (5.77.0-3ubuntu1) hirsute; urgency=medium
+
+  * Merge from debian unstable. Remaining changes:
+    - Kubuntu Vcs fields.
+    - libkf5globalaccel-bin B/R libkf5globalaccel-data (<< 5.77.0-3~)
+    - Disable testsuite.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 06 Jan 2021 14:25:56 +0000
 
 kglobalaccel (5.77.0-3) unstable; urgency=medium
 
@@ -136,6 +257,22 @@ kglobalaccel (5.77.0-1) experimental; urgency=medium
 
  -- Norbert Preining <norbert@preining.info>  Fri, 18 Dec 2020 10:03:53 +0900
 
+kglobalaccel (5.77.0-0ubuntu1) hirsute; urgency=medium
+
+  * New upstream release (5.77.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sun, 13 Dec 2020 20:10:03 +0000
+
+kglobalaccel (5.76.0-0ubuntu1) hirsute; urgency=medium
+
+  * New upstream release (5.75.0)
+  * New upstream release (5.76.0)
+  * Update installed files
+  * Remove debian broken Breaks after merge
+  * Remove postinst-must-call-ldconfig obsolete lintian override
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sat, 14 Nov 2020 13:22:28 +0000
+
 kglobalaccel (5.74.0-2) unstable; urgency=medium
 
   * Team upload to unstable.
@@ -157,6 +294,46 @@ kglobalaccel (5.74.0-1) experimental; urgency=medium
 
  -- Sandro Knauß <hefee@debian.org>  Sun, 27 Sep 2020 17:45:36 +0200
 
+kglobalaccel (5.74.0-0ubuntu1) groovy; urgency=medium
+
+  * New upstream release (5.74.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sun, 13 Sep 2020 10:58:56 +0100
+
+kglobalaccel (5.73.0-0ubuntu1) groovy; urgency=medium
+
+  * New upstream release (5.73.0)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 08 Aug 2020 10:57:48 +0100
+
+kglobalaccel (5.72.0-0ubuntu2) groovy; urgency=medium
+
+  * Disable build-needed testsuite.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 03 Aug 2020 15:12:10 +0100
+
+kglobalaccel (5.72.0-0ubuntu1) groovy; urgency=medium
+
+  * New upstream release (5.72.0)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 06 Jul 2020 20:32:25 +0100
+
+kglobalaccel (5.71.0-0ubuntu1) groovy; urgency=medium
+
+  * New upstream release (5.71.0)
+  * Add lintian override. libkf5globalaccel5: symbols-declares-
+    dependency-on-other-package libkf5globalaccel-bin
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 14 Jun 2020 12:06:05 +0100
+
+kglobalaccel (5.70.0-1ubuntu1) groovy; urgency=medium
+
+  * Merge from debian unstable. Remaining changes:
+    - Kubuntu Vcs fields.
+    - debhelper-compat = 12 for backports.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 07 Jun 2020 17:48:04 +0100
+
 kglobalaccel (5.70.0-1) unstable; urgency=medium
 
   * Team upload.
@@ -171,6 +348,16 @@ kglobalaccel (5.70.0-1) unstable; urgency=medium
     (already present in machine-readable debian/copyright).
 
  -- Sandro Knauß <hefee@debian.org>  Tue, 26 May 2020 23:57:16 +0200
+
+kglobalaccel (5.70.0-0ubuntu1) groovy; urgency=medium
+
+  [ José Manuel Santamaría Lema ]
+  * New upstream release (5.69.0)
+
+  [ Rik Mills ]
+  * New upstream release (5.70.0)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 09 May 2020 12:31:41 +0100
 
 kglobalaccel (5.69.0-1) experimental; urgency=medium
 
@@ -192,6 +379,37 @@ kglobalaccel (5.69.0-1) experimental; urgency=medium
 
  -- Sandro Knauß <hefee@debian.org>  Thu, 30 Apr 2020 17:53:42 +0200
 
+kglobalaccel (5.68.0-0ubuntu1) focal; urgency=medium
+
+  * New upstream release (5.68.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 25 Mar 2020 20:57:15 +0000
+
+kglobalaccel (5.67.0-0ubuntu1) focal; urgency=medium
+
+  * New upstream release (5.67.0)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 08 Feb 2020 09:50:01 +0000
+
+kglobalaccel (5.66.0-0ubuntu1) focal; urgency=medium
+
+  * New upstream release (5.66.0)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2020 13:18:52 +0000
+
+kglobalaccel (5.65.0-0ubuntu1) focal; urgency=medium
+
+  * New upstream release (5.65.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sat, 14 Dec 2019 23:00:07 +0000
+
+kglobalaccel (5.64.0-0ubuntu1) focal; urgency=medium
+
+  * New upstream release (5.63.0)
+  * New upstream release (5.64.0)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 09 Nov 2019 21:24:14 +0000
+
 kglobalaccel (5.62.0-1) unstable; urgency=medium
 
   * Update reprotest args variable
@@ -200,6 +418,12 @@ kglobalaccel (5.62.0-1) unstable; urgency=medium
   * Release to unstable
 
  -- Maximiliano Curia <maxy@debian.org>  Fri, 20 Sep 2019 10:13:01 -0700
+
+kglobalaccel (5.62.0-0ubuntu1) eoan; urgency=medium
+
+  * New upstream release (5.62.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Sat, 14 Sep 2019 08:06:38 +0100
 
 kglobalaccel (5.61.0-1) experimental; urgency=medium
 
@@ -217,6 +441,49 @@ kglobalaccel (5.61.0-1) experimental; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Mon, 09 Sep 2019 21:10:31 +0100
 
+kglobalaccel (5.61.0-0ubuntu1) eoan; urgency=medium
+
+  * New upstream release (5.61.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Mon, 12 Aug 2019 10:42:08 +0100
+
+kglobalaccel (5.60.0-0ubuntu1) eoan; urgency=medium
+
+  * Move qdebug categories file to new location.
+  * New upstream release (5.60.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Sat, 20 Jul 2019 08:15:50 +0100
+
+kglobalaccel (5.59.0-0ubuntu1) eoan; urgency=medium
+
+  * New upstream release (5.59.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Wed, 12 Jun 2019 11:19:01 +0100
+
+kglobalaccel (5.58.0-0ubuntu1) eoan; urgency=medium
+
+  * New upstream release (5.58.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Mon, 13 May 2019 15:39:55 +0100
+
+kglobalaccel (5.57.0-0ubuntu1) eoan; urgency=medium
+
+  * New upstream release (5.57.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Mon, 22 Apr 2019 08:37:36 +0100
+
+kglobalaccel (5.56.0-0ubuntu1) disco; urgency=medium
+
+  * New upstream release (5.56.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sat, 09 Mar 2019 16:35:41 +0000
+
+kglobalaccel (5.55.0-0ubuntu1) disco; urgency=medium
+
+  * New upstream release (5.55.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Wed, 13 Feb 2019 08:30:54 +0000
+
 kglobalaccel (5.54.0-1) unstable; urgency=medium
 
   * New upstream release (5.52.0).
@@ -231,6 +498,28 @@ kglobalaccel (5.54.0-1) unstable; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Thu, 17 Jan 2019 19:26:49 -0300
 
+kglobalaccel (5.54.0-0ubuntu1) disco; urgency=medium
+
+  * New upstream release (5.54.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Sun, 13 Jan 2019 12:34:43 +0000
+
+kglobalaccel (5.53.0-0ubuntu1) disco; urgency=medium
+
+  * New upstream release (5.53.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sun, 09 Dec 2018 20:48:28 +0000
+
+kglobalaccel (5.52.0-0ubuntu1) disco; urgency=medium
+
+  [ Rik Mills ]
+  * Additional build dep libxcb-xkb-dev now needed for xcb plugin.
+
+  [ José Manuel Santamaría Lema ]
+  * New upstream release (5.52.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Thu, 22 Nov 2018 14:41:58 +0000
+
 kglobalaccel (5.51.0-1) unstable; urgency=medium
 
   * New upstream release (5.50.0).
@@ -243,6 +532,12 @@ kglobalaccel (5.51.0-1) unstable; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Wed, 07 Nov 2018 17:16:50 +0100
 
+kglobalaccel (5.50.0-0ubuntu1) cosmic; urgency=medium
+
+  * New upstream release (5.50.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Mon, 10 Sep 2018 22:13:05 +0100
+
 kglobalaccel (5.49.0-1) unstable; urgency=medium
 
   * New upstream release (5.48.0).
@@ -253,6 +548,18 @@ kglobalaccel (5.49.0-1) unstable; urgency=medium
   * Release to unstable
 
  -- Maximiliano Curia <maxy@debian.org>  Fri, 17 Aug 2018 16:18:30 +0200
+
+kglobalaccel (5.49.0-0ubuntu1) cosmic; urgency=medium
+
+  [ Rik Mills ]
+  * New upstream release (5.48.0)
+  * New upstream release (5.49.0)
+
+  [ José Manuel Santamaría Lema ]
+  * Move away from dhmk and set compat level to 11 in order to reduce
+    delta with Debian
+
+ -- Rik Mills <rikmills@kubuntu.org>  Tue, 21 Aug 2018 20:29:58 +0100
 
 kglobalaccel (5.47.0-1) unstable; urgency=medium
 
@@ -265,6 +572,29 @@ kglobalaccel (5.47.0-1) unstable; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Fri, 15 Jun 2018 12:09:12 +0200
 
+kglobalaccel (5.47.0-0ubuntu2) cosmic; urgency=medium
+
+  [ Rik Mills ]
+  * Cherry pick pending symbols fix from our staged upload of 5.48
+
+  [ José Manuel Santamaría Lema ]
+  * Mark as optional=gccinternal a leaked symbol for GCC 8 compatibility
+
+ -- Rik Mills <rikmills@kubuntu.org>  Sun, 29 Jul 2018 09:01:07 +0100
+
+kglobalaccel (5.47.0-0ubuntu1) cosmic; urgency=medium
+
+  * New upstream release (5.47.0)
+
+  [ José Manuel Santamaría Lema ]
+  * Merge with debian, notes:
+    - keep using dhmk and debhelper compat level = 9, see:
+      https://phabricator.kde.org/w/kubuntu/black-operations/pyramid/
+  * Move /etc/* files to -data package in compliance with Debian's policy
+    section 8
+
+ -- Rik Mills <rikmills@kubuntu.org>  Thu, 14 Jun 2018 15:48:54 +0100
+
 kglobalaccel (5.46.0-1) unstable; urgency=medium
 
   * Inject libkf5globalaccel-bin runtime dependency
@@ -276,6 +606,13 @@ kglobalaccel (5.46.0-1) unstable; urgency=medium
   * Release to unstable
 
  -- Maximiliano Curia <maxy@debian.org>  Thu, 17 May 2018 22:14:57 +0200
+
+kglobalaccel (5.46.0-0ubuntu1) cosmic; urgency=medium
+
+  * New upstream release (5.45.0)
+  * New upstream release (5.46.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Tue, 15 May 2018 15:56:06 +0100
 
 kglobalaccel (5.45.0-1) unstable; urgency=medium
 
@@ -295,6 +632,12 @@ kglobalaccel (5.44.0-1) sid; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Wed, 21 Mar 2018 14:40:47 +0100
 
+kglobalaccel (5.44.0-0ubuntu1) bionic; urgency=medium
+
+  * New upstream release (5.44.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Mon, 12 Mar 2018 19:57:25 +0000
+
 kglobalaccel (5.43.0-1) experimental; urgency=medium
 
   * Use the salsa canonical urls
@@ -304,6 +647,12 @@ kglobalaccel (5.43.0-1) experimental; urgency=medium
   * Release to experimental
 
  -- Maximiliano Curia <maxy@debian.org>  Mon, 26 Feb 2018 11:43:31 +0100
+
+kglobalaccel (5.43.0-0ubuntu1) bionic; urgency=medium
+
+  * New upstream release (5.43.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Sun, 11 Feb 2018 11:15:03 +0000
 
 kglobalaccel (5.42.0-2) sid; urgency=medium
 
@@ -325,6 +674,12 @@ kglobalaccel (5.42.0-1) experimental; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Fri, 02 Feb 2018 12:05:11 +0100
 
+kglobalaccel (5.42.0-0ubuntu1) bionic; urgency=medium
+
+  * New upstream release (5.42.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Fri, 26 Jan 2018 22:21:13 +0000
+
 kglobalaccel (5.41.0-1) experimental; urgency=medium
 
   * New revision
@@ -335,11 +690,26 @@ kglobalaccel (5.41.0-1) experimental; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Fri, 15 Dec 2017 10:42:36 -0300
 
+kglobalaccel (5.41.0-0ubuntu1) bionic; urgency=low
+
+  * New upstream release (5.41.0)
+  * Update symbols from build logs. 
+  * Added etc/xdg/kglobalaccel.categories to libkf5globalaccel5.install 
+
+ -- Walter Lapchynski <wxl@ubuntu.com>  Sun, 10 Dec 2017 22:05:05 -0600
+
 kglobalaccel (5.41.0-0neon) xenial; urgency=medium
 
   * New release
 
  -- Neon CI <neon@kde.org>  Fri, 08 Dec 2017 14:44:25 +0000
+
+kglobalaccel (5.40.0-0ubuntu1) bionic; urgency=medium
+
+  * New upstream release (5.39.0)
+  * New upstream release (5.40.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Fri, 24 Nov 2017 17:16:12 +0000
 
 kglobalaccel (5.40.0-0neon) xenial; urgency=medium
 
@@ -353,11 +723,24 @@ kglobalaccel (5.39.0-0neon) xenial; urgency=medium
 
  -- Neon CI <neon@kde.org>  Sun, 15 Oct 2017 11:41:57 +0000
 
+kglobalaccel (5.38.1-0ubuntu1) artful; urgency=medium
+
+  * New bugfix release (5.38.1)
+    - Fixes regression breaking many shortcuts; KDE Bug 384597
+
+ -- Rik Mills <rikmills@kubuntu.org>  Thu, 14 Sep 2017 12:20:22 +0100
+
 kglobalaccel (5.38.1-0neon) xenial; urgency=medium
 
   * New release
 
  -- Neon CI <neon@kde.org>  Thu, 14 Sep 2017 12:43:44 +0000
+
+kglobalaccel (5.38.0-0ubuntu1) artful; urgency=low
+
+  * New upstream release (5.38.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Mon, 11 Sep 2017 13:15:21 +0100
 
 kglobalaccel (5.38.0-0neon) xenial; urgency=medium
 
@@ -386,6 +769,12 @@ kglobalaccel (5.37.0-1) experimental; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Wed, 16 Aug 2017 10:43:13 +0200
 
+kglobalaccel (5.37.0-0ubuntu1) artful; urgency=low
+
+  * New upstream release (5.37.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Sat, 12 Aug 2017 18:51:13 +0100
+
 kglobalaccel (5.37.0-0neon) xenial; urgency=medium
 
   * New release
@@ -413,11 +802,23 @@ kglobalaccel (5.36.0-1) experimental; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Sun, 09 Jul 2017 23:42:08 +0200
 
+kglobalaccel (5.36.0-0ubuntu1) artful; urgency=low
+
+  * New upstream release (5.36.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Tue, 11 Jul 2017 23:55:42 +0100
+
 kglobalaccel (5.36.0-0neon) xenial; urgency=medium
 
   * New release
 
  -- Neon CI <neon@kde.org>  Mon, 10 Jul 2017 17:11:27 +0000
+
+kglobalaccel (5.35.0-0ubuntu1) artful; urgency=low
+
+  * New upstream release (5.35.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Mon, 12 Jun 2017 23:01:23 +0100
 
 kglobalaccel (5.35.0-0neon) xenial; urgency=medium
 
@@ -425,11 +826,23 @@ kglobalaccel (5.35.0-0neon) xenial; urgency=medium
 
  -- Neon CI <neon@kde.org>  Sun, 11 Jun 2017 20:36:40 +0000
 
+kglobalaccel (5.34.0-0ubuntu1) artful; urgency=low
+
+  * New upstream release (5.34.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Mon, 15 May 2017 21:29:12 +0100
+
 kglobalaccel (5.34.0-0neon) xenial; urgency=medium
 
   * New release
 
  -- Neon CI <neon@kde.org>  Sun, 14 May 2017 17:35:52 +0000
+
+kglobalaccel (5.33.0-0ubuntu1) artful; urgency=low
+
+  * New upstream release (5.33.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sat, 29 Apr 2017 18:11:20 +0100
 
 kglobalaccel (5.33.0-0neon) xenial; urgency=medium
 
@@ -443,11 +856,23 @@ kglobalaccel (5.32.0-0neon) xenial; urgency=medium
 
  -- Neon CI <neon@kde.org>  Sun, 12 Mar 2017 13:21:43 +0000
 
+kglobalaccel (5.31.0-0ubuntu1) zesty; urgency=low
+
+  * New upstream release (5.31.0)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Tue, 14 Feb 2017 22:53:52 +0000
+
 kglobalaccel (5.31.0-0neon) xenial; urgency=medium
 
   * New release
 
  -- Neon CI <neon@kde.org>  Mon, 13 Feb 2017 14:36:14 +0000
+
+kglobalaccel (5.30.0-0ubuntu1) zesty; urgency=low
+
+  * New upstream release (5.30.0)
+
+ -- Rik Mills <rikmills@kubuntu.org>  Wed, 01 Feb 2017 18:37:49 +0000
 
 kglobalaccel (5.30.0-0neon) xenial; urgency=medium
 
@@ -471,6 +896,24 @@ kglobalaccel (5.28.0-1) unstable; urgency=medium
   * Bump group breaks (5.28)
 
  -- Maximiliano Curia <maxy@debian.org>  Fri, 18 Nov 2016 16:05:13 +0100
+
+kglobalaccel (5.28.0-0ubuntu1) zesty; urgency=low
+
+  [ Rik Mills ]
+  * New upstream release (5.27.0)
+
+  [ José Manuel Santamaría Lema ]
+  * Update Vcs-Git field to use https:// instead of git://
+  * New upstream release (5.28.0)
+
+  [ Simon Quigley ]
+  * Merge from Debian
+
+  [ José Manuel Santamaría Lema ]
+  * Pass '-fno-keep-inline-functions' to gcc for the acc tests in order
+    to make them pass.
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Mon, 05 Dec 2016 20:20:35 +0000
 
 kglobalaccel (5.28.0-0neon) xenial; urgency=medium
 
@@ -505,6 +948,13 @@ kglobalaccel (5.26.0-1) unstable; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Thu, 29 Sep 2016 12:01:00 +0200
 
+kglobalaccel (5.26.0-0ubuntu1) yakkety; urgency=medium
+
+  * Build depend on libkf5service-dev
+  * New upstream release (5.26.0)
+
+ -- Rik Mills <rik.mills88@gmail.com>  Thu, 22 Sep 2016 13:44:40 +0100
+
 kglobalaccel (5.26.0-0neon) xenial; urgency=medium
 
   * New release
@@ -534,6 +984,12 @@ kglobalaccel (5.25.0-0neon) xenial; urgency=medium
 
  -- Neon CI <neon@kde.org>  Sat, 13 Aug 2016 20:15:46 +0000
 
+kglobalaccel (5.24.0-0ubuntu1) yakkety; urgency=medium
+
+  * New upstream release (5.24.0)
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Tue, 26 Jul 2016 08:40:53 +0000
+
 kglobalaccel (5.24.0-0neon) xenial; urgency=medium
 
   * New release
@@ -547,6 +1003,12 @@ kglobalaccel (5.23.0-1) unstable; urgency=medium
 
  -- Maximiliano Curia <maxy@debian.org>  Sun, 19 Jun 2016 11:07:19 +0200
 
+kglobalaccel (5.23.0-0ubuntu1) yakkety; urgency=medium
+
+  * New upstream release (5.23.0)
+
+ -- Clive Johnston <clivejo@kubuntu.org>  Mon, 11 Jul 2016 22:12:06 +0200
+
 kglobalaccel (5.23.0-0neon) xenial; urgency=medium
 
   * New release
@@ -559,6 +1021,21 @@ kglobalaccel (5.22.0-1) unstable; urgency=medium
   * Update build-deps and deps with the info from cmake
 
  -- Maximiliano Curia <maxy@debian.org>  Fri, 20 May 2016 09:09:55 +0200
+
+kglobalaccel (5.22.0-0ubuntu1) yakkety; urgency=medium
+
+  [ Scarlett Clark ]
+  * New upstream release. 
+  * Debian merge: No remaining changes. 
+
+  [ Philip Muškovac ]
+  * Update the Vcs URLs now that the repositories are hosted on
+    Launchpad
+
+  [ Clive Johnston ]
+  * New upstream release
+
+ -- Clive Johnston <clivejo@kubuntu.org>  Tue, 17 May 2016 16:21:07 -0700
 
 kglobalaccel (5.22.0-0neon) xenial; urgency=medium
 
@@ -606,6 +1083,16 @@ kglobalaccel (5.18.0-1) experimental; urgency=medium
   * New upstream release (5.18.0).
 
  -- Maximiliano Curia <maxy@debian.org>  Wed, 27 Jan 2016 13:34:19 +0100
+
+kglobalaccel (5.18.0-0ubuntu1) xenial; urgency=medium
+
+  [ Scarlett Clark ]
+  * New upstream release Xenial
+
+  [ Philip Muškovac ]
+  * New upstream release
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Wed, 06 Jan 2016 15:01:35 +0100
 
 kglobalaccel (5.16.0-1) unstable; urgency=medium
 

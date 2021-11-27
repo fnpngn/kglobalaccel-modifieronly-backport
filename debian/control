@@ -35,6 +35,8 @@ Architecture: any
 Depends: libkf5globalaccel-data (= ${source:Version}),
          ${misc:Depends},
          ${shlibs:Depends},
+Breaks: libkf5globalaccel-data (<< 5.77.0-3~)
+Replaces: libkf5globalaccel-data (<< 5.77.0-3~)
 Description: Configurable global shortcut support.
  KGlobalAccel allows you to have global accelerators that are
  independent of the focused window. Unlike regular shortcuts,
