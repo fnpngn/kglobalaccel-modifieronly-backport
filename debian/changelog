@@ -1,3 +1,9 @@
+kglobalaccel (5.88.0-1ubuntu2) jammy; urgency=medium
+
+  * Add Kubuntu Vcs fields.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 28 Nov 2021 18:11:06 +0000
+
 kglobalaccel (5.88.0-1ubuntu1) jammy; urgency=medium
 
   * Merge from Debian unstable. Remaining changes:
