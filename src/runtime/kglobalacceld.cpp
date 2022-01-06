@@ -168,7 +168,8 @@ KGlobalAccelD::KGlobalAccelD(QObject *parent)
 
 bool KGlobalAccelD::init()
 {
-    qDBusRegisterMetaType<QList<int>>();
+    qDBusRegisterMetaType<QKeySequence>();
+    qDBusRegisterMetaType<QList<QKeySequence>>();
     qDBusRegisterMetaType<QList<QDBusObjectPath>>();
     qDBusRegisterMetaType<QList<QStringList>>();
     qDBusRegisterMetaType<QStringList>();
@@ -259,7 +260,14 @@ QList<QStringList> KGlobalAccelD::allActionsForComponent(const QStringList &acti
     return ret;
 }
 
+#if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(5, 90)
 QStringList KGlobalAccelD::action(int key) const
+{
+    return actionList(key);
+}
+#endif
+
+QStringList KGlobalAccelD::actionList(const QKeySequence &key) const
 {
     GlobalShortcut *shortcut = GlobalShortcutsRegistry::self()->getShortcutByKey(key);
     QStringList ret;
@@ -300,22 +308,52 @@ void KGlobalAccelD::blockGlobalShortcuts(bool block)
     block ? GlobalShortcutsRegistry::self()->deactivateShortcuts(true) : GlobalShortcutsRegistry::self()->activateShortcuts();
 }
 
+#if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(5, 90)
 QList<int> KGlobalAccelD::shortcut(const QStringList &action) const
+{
+    GlobalShortcut *shortcut = d->findAction(action);
+    if (shortcut) {
+        QList<int> ret;
+        for (auto i : shortcut->keys()) {
+            ret << i[0];
+        }
+        return ret;
+    }
+    return QList<int>();
+}
+#endif
+
+QList<QKeySequence> KGlobalAccelD::shortcutKeys(const QStringList &action) const
 {
     GlobalShortcut *shortcut = d->findAction(action);
     if (shortcut) {
         return shortcut->keys();
     }
-    return QList<int>();
+    return QList<QKeySequence>();
 }
 
+#if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(5, 90)
 QList<int> KGlobalAccelD::defaultShortcut(const QStringList &action) const
+{
+    GlobalShortcut *shortcut = d->findAction(action);
+    if (shortcut) {
+        QList<int> ret;
+        for (auto i : shortcut->keys()) {
+            ret << i[0];
+        }
+        return ret;
+    }
+    return QList<int>();
+}
+#endif
+
+QList<QKeySequence> KGlobalAccelD::defaultShortcutKeys(const QStringList &action) const
 {
     GlobalShortcut *shortcut = d->findAction(action);
     if (shortcut) {
         return shortcut->defaultKeys();
     }
-    return QList<int>();
+    return QList<QKeySequence>();
 }
 
 // This method just registers the action. Nothing else. Shortcut has to be set
@@ -365,12 +403,19 @@ QDBusObjectPath KGlobalAccelD::getComponent(const QString &componentUnique) cons
     }
 }
 
+#if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(5, 90)
 QList<KGlobalShortcutInfo> KGlobalAccelD::getGlobalShortcutsByKey(int key) const
+{
+    return globalShortcutsByKey(key, KGlobalAccel::MatchType::Equal);
+}
+#endif
+
+QList<KGlobalShortcutInfo> KGlobalAccelD::globalShortcutsByKey(const QKeySequence &key, KGlobalAccel::MatchType type) const
 {
 #ifdef KDEDGLOBALACCEL_TRACE
     qCDebug(KGLOBALACCELD) << key;
 #endif
-    const QList<GlobalShortcut *> shortcuts = GlobalShortcutsRegistry::self()->getShortcutsByKey(key);
+    const QList<GlobalShortcut *> shortcuts = GlobalShortcutsRegistry::self()->getShortcutsByKey(key, type);
 
     QList<KGlobalShortcutInfo> rc;
     for (const GlobalShortcut *sc : shortcuts) {
@@ -383,7 +428,14 @@ QList<KGlobalShortcutInfo> KGlobalAccelD::getGlobalShortcutsByKey(int key) const
     return rc;
 }
 
+#if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(5, 90)
 bool KGlobalAccelD::isGlobalShortcutAvailable(int shortcut, const QString &component) const
+{
+    return globalShortcutAvailable(shortcut, component);
+}
+#endif
+
+bool KGlobalAccelD::globalShortcutAvailable(const QKeySequence &shortcut, const QString &component) const
 {
     QString realComponent = component;
     QString context;
@@ -435,7 +487,23 @@ void KGlobalAccelD::unRegister(const QStringList &actionId)
 }
 #endif
 
+#if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(5, 90)
 QList<int> KGlobalAccelD::setShortcut(const QStringList &actionId, const QList<int> &keys, uint flags)
+{
+    QList<int> ret;
+    QList<QKeySequence> input;
+    for (auto i : keys) {
+        input << i;
+    }
+    const QList<QKeySequence> list = setShortcutKeys(actionId, input, flags);
+    for (auto i : list) {
+        ret << i[0];
+    }
+    return ret;
+}
+#endif
+
+QList<QKeySequence> KGlobalAccelD::setShortcutKeys(const QStringList &actionId, const QList<QKeySequence> &keys, uint flags)
 {
     // spare the DBus framework some work
     const bool setPresent = (flags & SetPresent);
@@ -444,7 +512,7 @@ QList<int> KGlobalAccelD::setShortcut(const QStringList &actionId, const QList<i
 
     GlobalShortcut *shortcut = d->findAction(actionId);
     if (!shortcut) {
-        return QList<int>();
+        return QList<QKeySequence>();
     }
 
     // default shortcuts cannot clash because they don't do anything
@@ -484,7 +552,18 @@ QList<int> KGlobalAccelD::setShortcut(const QStringList &actionId, const QList<i
     return shortcut->keys();
 }
 
+#if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(5, 90)
 void KGlobalAccelD::setForeignShortcut(const QStringList &actionId, const QList<int> &keys)
+{
+    QList<QKeySequence> input;
+    for (auto i : keys) {
+        input << i;
+    }
+    return setForeignShortcutKeys(actionId, input);
+}
+#endif
+
+void KGlobalAccelD::setForeignShortcutKeys(const QStringList &actionId, const QList<QKeySequence> &keys)
 {
 #ifdef KDEDGLOBALACCEL_TRACE
     qCDebug(KGLOBALACCELD) << actionId;
@@ -495,9 +574,9 @@ void KGlobalAccelD::setForeignShortcut(const QStringList &actionId, const QList<
         return;
     }
 
-    QList<int> newKeys = setShortcut(actionId, keys, NoAutoloading);
+    QList<QKeySequence> newKeys = setShortcutKeys(actionId, keys, NoAutoloading);
 
-    Q_EMIT yourShortcutGotChanged(actionId, newKeys);
+    Q_EMIT yourShortcutsChanged(actionId, newKeys);
 }
 
 void KGlobalAccelD::scheduleWriteSettings() const

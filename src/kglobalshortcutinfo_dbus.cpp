@@ -7,6 +7,37 @@
 #include "kglobalshortcutinfo.h"
 #include "kglobalshortcutinfo_p.h"
 
+QDBusArgument &operator<<(QDBusArgument &argument, const QKeySequence &sequence)
+{
+    argument.beginStructure();
+    argument.beginArray(qMetaTypeId<int>());
+    for (int i = 0; i < maxSequenceLength; i++) {
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+        argument << (i < sequence.count() ? sequence[i].toCombined() : 0);
+#else
+        argument << (i < sequence.count() ? sequence[i] : 0);
+#endif
+    }
+    argument.endArray();
+    argument.endStructure();
+    return argument;
+}
+
+const QDBusArgument &operator>>(const QDBusArgument &argument, QKeySequence &sequence)
+{
+    int s1;
+    int s2;
+    int s3;
+    int s4;
+    argument.beginStructure();
+    argument.beginArray();
+    argument >> s1 >> s2 >> s3 >> s4;
+    sequence = QKeySequence(s1, s2, s3, s4);
+    argument.endArray();
+    argument.endStructure();
+    return argument;
+}
+
 QDBusArgument &operator<<(QDBusArgument &argument, const KGlobalShortcutInfo &shortcut)
 {
     argument.beginStructure();
@@ -22,14 +53,22 @@ QDBusArgument &operator<<(QDBusArgument &argument, const KGlobalShortcutInfo &sh
 
     const QList<QKeySequence> keys = shortcut.keys();
     for (const QKeySequence &key : keys) {
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+        argument << key[0].toCombined();
+#else
         argument << key[0];
+#endif
     }
     argument.endArray();
     argument.beginArray(qMetaTypeId<int>());
 
     const QList<QKeySequence> defaultKeys = shortcut.defaultKeys();
     for (const QKeySequence &key : defaultKeys) {
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+        argument << key[0].toCombined();
+#else
         argument << key[0];
+#endif
     }
     argument.endArray();
     argument.endStructure();
