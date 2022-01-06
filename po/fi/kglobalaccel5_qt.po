@@ -38,12 +38,12 @@ msgstr ""
 "X-POT-Import-Date: 2013-01-13 20:43:21+0000\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:536
+#: kglobalaccel.cpp:574
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Ristiriita työpöydänlaajuisen pikanäppäimen kanssa"
 
-#: kglobalaccel.cpp:537
+#: kglobalaccel.cpp:575
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -55,24 +55,24 @@ msgstr ""
 "%3.\n"
 "Haluatko korvata näppäinyhdistelmän tällä toiminnolla?"
 
-#: kglobalaccel.cpp:545 kglobalaccel.cpp:578
+#: kglobalaccel.cpp:583 kglobalaccel.cpp:616
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Sijoita uudelleen"
 
-#: kglobalaccel.cpp:564
+#: kglobalaccel.cpp:602
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "Näppäinyhdistelmä ”%1” on rekisteröity sovelluksen %2 toiminnolle %3:"
 
-#: kglobalaccel.cpp:568
+#: kglobalaccel.cpp:606
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "Käyttöyhteydessä ”%1” toiminnolle ”%2”\n"
 
-#: kglobalaccel.cpp:570
+#: kglobalaccel.cpp:608
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -82,7 +82,7 @@ msgstr ""
 "Näppäinyhdistelmän ”%1” on rekisteröinyt sovellus %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:573
+#: kglobalaccel.cpp:611
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Ristiriita työpöydänlaajuisen näppäinyhdistelmän kanssa"

@@ -23,12 +23,12 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:536
+#: kglobalaccel.cpp:574
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Konflikt s globálnymi skratkami"
 
-#: kglobalaccel.cpp:537
+#: kglobalaccel.cpp:575
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -40,24 +40,24 @@ msgstr ""
 "%3.\n"
 "Chcete ju priradiť aktuálnej akcii?"
 
-#: kglobalaccel.cpp:545 kglobalaccel.cpp:578
+#: kglobalaccel.cpp:583 kglobalaccel.cpp:616
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Znovu priradiť"
 
-#: kglobalaccel.cpp:564
+#: kglobalaccel.cpp:602
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "Klávesová kombinácia '%1' je použitá v aplikácii %2 pre akciu %3:"
 
-#: kglobalaccel.cpp:568
+#: kglobalaccel.cpp:606
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "V kontexte '%1' pre akciu '%2'\n"
 
-#: kglobalaccel.cpp:570
+#: kglobalaccel.cpp:608
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -67,7 +67,7 @@ msgstr ""
 "Klávesová kombinácia '%1' je použitá v aplikácii %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:573
+#: kglobalaccel.cpp:611
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konflikt s použitou globálnou skratkou"

@@ -30,13 +30,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:536
+#: kglobalaccel.cpp:574
 #, fuzzy
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "התנגשות עם קיצורים גלובליים"
 
-#: kglobalaccel.cpp:537
+#: kglobalaccel.cpp:575
 #, fuzzy, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -47,25 +47,25 @@ msgstr ""
 "שילוב המקשים \"%1\" כבר הוקצה לפעולה הגלובלית \"%2\" ב־%3.\n"
 "האם ברצונך לשנות את השיוך שלו מהפעולה הזו לפעולה לחדשה?"
 
-#: kglobalaccel.cpp:545 kglobalaccel.cpp:578
+#: kglobalaccel.cpp:583 kglobalaccel.cpp:616
 #, fuzzy
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "שייך מחדש"
 
-#: kglobalaccel.cpp:564
+#: kglobalaccel.cpp:602
 #, fuzzy, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "צירוף מקשים \"%1\" כבר רשום ליישום %2 עבור הפעולה %3:"
 
-#: kglobalaccel.cpp:568
+#: kglobalaccel.cpp:606
 #, fuzzy, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "בהקשר \"%1\" עבור פעולה \"%2\"\n"
 
-#: kglobalaccel.cpp:570
+#: kglobalaccel.cpp:608
 #, fuzzy, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -75,7 +75,7 @@ msgstr ""
 "צירוף המקשים \"%1\" עבר רשום עבור יישום %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:573
+#: kglobalaccel.cpp:611
 #, fuzzy
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"

@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 5.10.0 amd64
+# SymbolsHelper-Confirmed: 5.90.0 amd64 arm64 armhf ppc64el riscv64 s390x
 libKF5GlobalAccel.so.5 libkf5globalaccel5 #MINVER#, libkf5globalaccel-bin
 * Build-Depends-Package: libkf5globalaccel-dev
  _ZN12KGlobalAccel10setEnabledEb@Base 4.96.0
@@ -15,6 +15,7 @@ libKF5GlobalAccel.so.5 libkf5globalaccel5 #MINVER#, libkf5globalaccel-bin
  _ZN12KGlobalAccel17setGlobalShortcutEP7QActionRK5QListI12QKeySequenceE@Base 5.0.0
  _ZN12KGlobalAccel18removeAllShortcutsEP7QAction@Base 4.96.0
  _ZN12KGlobalAccel18setDefaultShortcutEP7QActionRK5QListI12QKeySequenceENS_21GlobalShortcutLoadingE@Base 4.96.0
+ _ZN12KGlobalAccel20globalShortcutsByKeyERK12QKeySequenceNS_9MatchTypeE@Base 5.90.0
  _ZN12KGlobalAccel21globalShortcutChangedEP7QActionRK12QKeySequence@Base 4.96.0
  _ZN12KGlobalAccel22allActionsForComponentERK11QStringList@Base 4.96.0
  _ZN12KGlobalAccel23getGlobalShortcutsByKeyERK12QKeySequence@Base 4.96.0
@@ -62,5 +63,7 @@ libKF5GlobalAccel.so.5 libkf5globalaccel5 #MINVER#, libkf5globalaccel-bin
  _ZTS19KGlobalShortcutInfo@Base 4.96.0
  _ZTV12KGlobalAccel@Base 4.96.0
  _ZTV19KGlobalShortcutInfo@Base 4.96.0
+ _ZlsR13QDBusArgumentRK12QKeySequence@Base 5.90.0
  _ZlsR13QDBusArgumentRK19KGlobalShortcutInfo@Base 4.96.0
+ _ZrsRK13QDBusArgumentR12QKeySequence@Base 5.90.0
  _ZrsRK13QDBusArgumentR19KGlobalShortcutInfo@Base 4.96.0

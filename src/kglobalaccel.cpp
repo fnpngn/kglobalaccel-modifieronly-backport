@@ -21,8 +21,13 @@
 #include <QMessageBox>
 #include <QPushButton>
 #include <config-kglobalaccel.h>
+
 #if HAVE_X11
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+#include <private/qtx11extras_p.h>
+#else
 #include <QX11Info>
+#endif
 #endif
 
 org::kde::kglobalaccel::Component *KGlobalAccelPrivate::getComponent(const QString &componentUnique, bool remember = false)
@@ -65,7 +70,7 @@ org::kde::kglobalaccel::Component *KGlobalAccelPrivate::getComponent(const QStri
                    &org::kde::kglobalaccel::Component::globalShortcutPressed,
                    q,
                    [this](const QString &componentUnique, const QString &shortcutUnique, qlonglong timestamp) {
-                       _k_invokeAction(componentUnique, shortcutUnique, timestamp);
+                       invokeAction(componentUnique, shortcutUnique, timestamp);
                    });
 
         components[componentUnique] = component;
@@ -96,7 +101,7 @@ KGlobalAccelPrivate::KGlobalAccelPrivate(KGlobalAccel *qq)
 {
     m_watcher = new QDBusServiceWatcher(serviceName(), QDBusConnection::sessionBus(), QDBusServiceWatcher::WatchForOwnerChange, q);
     q->connect(m_watcher, &QDBusServiceWatcher::serviceOwnerChanged, q, [this](const QString &serviceName, const QString &oldOwner, const QString &newOwner) {
-        _k_serviceOwnerChanged(serviceName, oldOwner, newOwner);
+        serviceOwnerChanged(serviceName, oldOwner, newOwner);
     });
 }
 
@@ -112,8 +117,15 @@ org::kde::KGlobalAccel *KGlobalAccelPrivate::iface()
                 qCritical() << "Couldn't start kglobalaccel from org.kde.kglobalaccel.service:" << reply.error();
             }
         }
+
+#if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(5, 90)
         q->connect(m_iface, &org::kde::KGlobalAccel::yourShortcutGotChanged, q, [this](const QStringList &actionId, const QList<int> &newKeys) {
-            _k_shortcutGotChanged(actionId, newKeys);
+            shortcutGotChanged(actionId, newKeys);
+        });
+#endif
+
+        q->connect(m_iface, &org::kde::KGlobalAccel::yourShortcutsChanged, q, [this](const QStringList &actionId, const QList<QKeySequence> &newKeys) {
+            shortcutsChanged(actionId, newKeys);
         });
     }
     return m_iface;
@@ -123,6 +135,8 @@ KGlobalAccel::KGlobalAccel()
     : d(new KGlobalAccelPrivate(this))
 {
     qDBusRegisterMetaType<QList<int>>();
+    qDBusRegisterMetaType<QKeySequence>();
+    qDBusRegisterMetaType<QList<QKeySequence>>();
     qDBusRegisterMetaType<QList<QStringList>>();
     qDBusRegisterMetaType<KGlobalShortcutInfo>();
     qDBusRegisterMetaType<QList<KGlobalShortcutInfo>>();
@@ -315,13 +329,13 @@ void KGlobalAccelPrivate::updateGlobalShortcut(/*const would be better*/ QAction
         }
 
         // Sets the shortcut, returns the active/real keys
-        const auto result = iface()->setShortcut(actionId, intListFromShortcut(activeShortcut), activeSetterFlags);
+        const auto result = iface()->setShortcutKeys(actionId, activeShortcut, activeSetterFlags);
 
         // Make sure we get informed about changes in the component by kglobalaccel
         getComponent(componentUniqueForAction(action), true);
 
         // Create a shortcut from the result
-        const QList<QKeySequence> scResult(shortcutFromIntList(result));
+        const QList<QKeySequence> scResult(result);
 
         if (isConfigurationAction && (globalFlags & NoAutoloading)) {
             // If this is a configuration action and we have set the shortcut,
@@ -331,10 +345,10 @@ void KGlobalAccelPrivate::updateGlobalShortcut(/*const would be better*/ QAction
             // at the time of comparison (now) the action *already has* the new shortcut.
             // We called setShortcut(), remember?
             // Also note that we will see our own signal so we may not need to call
-            // setActiveGlobalShortcutNoEnable - _k_shortcutGotChanged() does it.
+            // setActiveGlobalShortcutNoEnable - shortcutGotChanged() does it.
             // In practice it's probably better to get the change propagated here without
             // DBus delay as we do below.
-            iface()->setForeignShortcut(actionId, result);
+            iface()->setForeignShortcutKeys(actionId, result);
         }
         if (scResult != activeShortcut) {
             // If kglobalaccel returned a shortcut that differs from the one we
@@ -346,7 +360,7 @@ void KGlobalAccelPrivate::updateGlobalShortcut(/*const would be better*/ QAction
 
     if (actionFlags & DefaultShortcut) {
         const QList<QKeySequence> defaultShortcut = actionDefaultShortcuts.value(action);
-        iface()->setShortcut(actionId, intListFromShortcut(defaultShortcut), setterFlags | IsDefault);
+        iface()->setShortcutKeys(actionId, defaultShortcut, setterFlags | IsDefault);
     }
 }
 
@@ -366,7 +380,11 @@ QList<int> KGlobalAccelPrivate::intListFromShortcut(const QList<QKeySequence> &c
 {
     QList<int> ret;
     for (const QKeySequence &sequence : cut) {
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+        ret.append(sequence[0].toCombined());
+#else
         ret.append(sequence[0]);
+#endif
     }
     while (!ret.isEmpty() && ret.last() == 0) {
         ret.removeLast();
@@ -405,7 +423,7 @@ QString KGlobalAccelPrivate::componentFriendlyForAction(const QAction *action)
 }
 
 #if HAVE_X11
-int _k_timestampCompare(unsigned long time1_, unsigned long time2_) // like strcmp()
+int timestampCompare(unsigned long time1_, unsigned long time2_) // like strcmp()
 {
     quint32 time1 = time1_;
     quint32 time2 = time2_;
@@ -416,7 +434,7 @@ int _k_timestampCompare(unsigned long time1_, unsigned long time2_) // like strc
 }
 #endif
 
-void KGlobalAccelPrivate::_k_invokeAction(const QString &componentUnique, const QString &actionUnique, qlonglong timestamp)
+void KGlobalAccelPrivate::invokeAction(const QString &componentUnique, const QString &actionUnique, qlonglong timestamp)
 {
     QAction *action = nullptr;
     const QList<QAction *> candidates = nameToAction.values(actionUnique);
@@ -440,10 +458,10 @@ void KGlobalAccelPrivate::_k_invokeAction(const QString &componentUnique, const 
     // in the proper place in relation to the X events queue in order to avoid
     // the possibility of wrong ordering of user events.
     if (QX11Info::isPlatformX11()) {
-        if (_k_timestampCompare(timestamp, QX11Info::appTime()) > 0) {
+        if (timestampCompare(timestamp, QX11Info::appTime()) > 0) {
             QX11Info::setAppTime(timestamp);
         }
-        if (_k_timestampCompare(timestamp, QX11Info::appUserTime()) > 0) {
+        if (timestampCompare(timestamp, QX11Info::appUserTime()) > 0) {
             QX11Info::setAppUserTime(timestamp);
         }
     }
@@ -453,7 +471,8 @@ void KGlobalAccelPrivate::_k_invokeAction(const QString &componentUnique, const 
     action->trigger();
 }
 
-void KGlobalAccelPrivate::_k_shortcutGotChanged(const QStringList &actionId, const QList<int> &keys)
+#if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(5, 90)
+void KGlobalAccelPrivate::shortcutGotChanged(const QStringList &actionId, const QList<int> &keys)
 {
     QAction *action = nameToAction.value(actionId.at(KGlobalAccel::ActionUnique));
     if (!action) {
@@ -464,8 +483,20 @@ void KGlobalAccelPrivate::_k_shortcutGotChanged(const QStringList &actionId, con
     actionShortcuts.insert(action, shortcuts);
     Q_EMIT q->globalShortcutChanged(action, keys.isEmpty() ? QKeySequence() : shortcuts.first());
 }
+#endif
 
-void KGlobalAccelPrivate::_k_serviceOwnerChanged(const QString &name, const QString &oldOwner, const QString &newOwner)
+void KGlobalAccelPrivate::shortcutsChanged(const QStringList &actionId, const QList<QKeySequence> &keys)
+{
+    QAction *action = nameToAction.value(actionId.at(KGlobalAccel::ActionUnique));
+    if (!action) {
+        return;
+    }
+
+    actionShortcuts.insert(action, keys);
+    Q_EMIT q->globalShortcutChanged(action, keys.isEmpty() ? QKeySequence() : keys.first());
+}
+
+void KGlobalAccelPrivate::serviceOwnerChanged(const QString &name, const QString &oldOwner, const QString &newOwner)
 {
     Q_UNUSED(oldOwner);
     if (name == QLatin1String("org.kde.kglobalaccel") && !newOwner.isEmpty()) {
@@ -512,18 +543,25 @@ QList<QStringList> KGlobalAccel::allActionsForComponent(const QStringList &actio
 #if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(4, 2)
 QStringList KGlobalAccel::findActionNameSystemwide(const QKeySequence &seq)
 {
-    return self()->d->iface()->action(seq[0]);
+    return self()->d->iface()->actionList(seq);
 }
 #endif
 
+#if KGLOBALACCEL_BUILD_DEPRECATED_SINCE(5, 90)
 QList<KGlobalShortcutInfo> KGlobalAccel::getGlobalShortcutsByKey(const QKeySequence &seq)
 {
-    return self()->d->iface()->getGlobalShortcutsByKey(seq[0]);
+    return globalShortcutsByKey(seq);
+}
+#endif
+
+QList<KGlobalShortcutInfo> KGlobalAccel::globalShortcutsByKey(const QKeySequence &seq, MatchType type)
+{
+    return self()->d->iface()->globalShortcutsByKey(seq, type);
 }
 
 bool KGlobalAccel::isGlobalShortcutAvailable(const QKeySequence &seq, const QString &comp)
 {
-    return self()->d->iface()->isGlobalShortcutAvailable(seq[0], comp);
+    return self()->d->iface()->globalShortcutAvailable(seq, comp);
 }
 
 // static
@@ -585,19 +623,19 @@ bool KGlobalAccel::promptStealShortcutSystemwide(QWidget *parent, const QList<KG
 void KGlobalAccel::stealShortcutSystemwide(const QKeySequence &seq)
 {
     // get the shortcut, remove seq, and set the new shortcut
-    const QStringList actionId = self()->d->iface()->action(seq[0]);
+    const QStringList actionId = self()->d->iface()->actionList(seq);
     if (actionId.size() < 4) { // not a global shortcut
         return;
     }
-    QList<int> sc = self()->d->iface()->shortcut(actionId);
+    QList<QKeySequence> sc = self()->d->iface()->shortcutKeys(actionId);
 
     for (int i = 0; i < sc.count(); i++) {
-        if (sc[i] == seq[0]) {
-            sc[i] = 0;
+        if (sc[i] == seq) {
+            sc[i] = QKeySequence();
         }
     }
 
-    self()->d->iface()->setForeignShortcut(actionId, sc);
+    self()->d->iface()->setForeignShortcutKeys(actionId, sc);
 }
 
 bool checkGarbageKeycode(const QList<QKeySequence> &shortcut)
@@ -606,7 +644,11 @@ bool checkGarbageKeycode(const QList<QKeySequence> &shortcut)
     // at the moment (~mid 2008) Multimedia PlayPause is one of those keys.
     for (const QKeySequence &sequence : shortcut) {
         for (int i = 0; i < 4; i++) {
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+            if (sequence[i].toCombined() == -1) {
+#else
             if (sequence[i] == -1) {
+#endif
                 qWarning() << "Encountered garbage keycode (keycode = -1) in input, not doing anything.";
                 return true;
             }
@@ -663,8 +705,7 @@ QList<QKeySequence> KGlobalAccel::globalShortcut(const QString &componentName, c
     // action->setProperty("componentName", "kwin");
     // action->setObjectName("Kill Window");
 
-    const QList<int> result = self()->d->iface()->shortcut({componentName, actionId, QString(), QString()});
-    const QList<QKeySequence> scResult(d->shortcutFromIntList(result));
+    const QList<QKeySequence> scResult = self()->d->iface()->shortcutKeys({componentName, actionId, QString(), QString()});
     return scResult;
 }
 
