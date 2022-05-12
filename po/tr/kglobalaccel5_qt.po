@@ -17,28 +17,29 @@
 # Serdar SOYTETİR <tulliana@gmail.com>, 2010, 2012.
 # Volkan Gezer <volkangezer@gmail.com>, 2013, 2014.
 # Kaan Ozdincer <kaanozdincer@gmail.com>, 2014.
+# Emir SARI <emir_sari@icloud.com>, 2022.
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2015-06-19 17:36+0000\n"
-"Last-Translator: Necdet <necdetyucel@gmail.com>\n"
+"PO-Revision-Date: 2022-04-08 12:11+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 1.4\n"
+"X-Generator: Lokalize 21.12.3\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:574
+#: kglobalaccel.cpp:606
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Genel Kısayollarla Çakışma"
 
-#: kglobalaccel.cpp:575
+#: kglobalaccel.cpp:607
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -49,35 +50,35 @@ msgstr ""
 "'%1' kısayolu \"%3\" içerisindeki %2 eylemi için ayrılmış.\n"
 "Bu kısayolu yeni eylem için yeniden atamak ister misiniz?"
 
-#: kglobalaccel.cpp:583 kglobalaccel.cpp:616
+#: kglobalaccel.cpp:615 kglobalaccel.cpp:648
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Yeniden Ata"
 
-#: kglobalaccel.cpp:602
+#: kglobalaccel.cpp:634
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
-"'%1' tuş kombinasyonu %2 uygulaması tarafından %3 eylemi için kaydedildi:"
+"'%1' düğme kombinasyonu %2 uygulaması tarafından %3 eylemi için kaydedildi:"
 
-#: kglobalaccel.cpp:606
+#: kglobalaccel.cpp:638
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "'%2' eylemi için '%1' içeriği\n"
 
-#: kglobalaccel.cpp:608
+#: kglobalaccel.cpp:640
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
 "The '%1' key combination is registered by application %2.\n"
 "%3"
 msgstr ""
-"'%1' tuş kombinasyonu %2 uygulaması tarafından kaydedildi.\n"
+"'%1' düğme kombinasyonu %2 uygulaması tarafından kaydedildi.\n"
 "%3"
 
-#: kglobalaccel.cpp:611
+#: kglobalaccel.cpp:643
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Kaydedilmiş Genel Kısayollarda Çakışma"
@@ -90,4 +91,4 @@ msgstr "KDE Genel Kısayol Servisi"
 #: runtime/main.cpp:46 runtime/main.cpp:47
 msgctxt "QObject|"
 msgid "Maintainer"
-msgstr "Projeyi Yürüten"
+msgstr "Projeyi Sürdüren"
