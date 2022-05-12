@@ -1,3 +1,12 @@
+kglobalaccel (5.94.0-0ubuntu1) kinetic; urgency=medium
+
+  * New upstream release (5.94.0)
+  * New build depend on qtdeclarative5-dev and libxcb-record0-dev
+  * Update symbols.
+  * Disable acc test.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 May 2022 16:19:08 +0100
+
 kglobalaccel (5.93.0-0ubuntu1) kinetic; urgency=medium
 
   * New upstream release (5.93.0)

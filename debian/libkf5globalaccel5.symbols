@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 5.90.0 amd64 arm64 armhf ppc64el riscv64 s390x
+# SymbolsHelper-Confirmed: 5.94.0 amd64 arm64 armhf ppc64el s390x
 libKF5GlobalAccel.so.5 libkf5globalaccel5 #MINVER#, libkf5globalaccel-bin
 * Build-Depends-Package: libkf5globalaccel-dev
  _ZN12KGlobalAccel10setEnabledEb@Base 4.96.0
@@ -22,6 +22,7 @@ libKF5GlobalAccel.so.5 libkf5globalaccel5 #MINVER#, libkf5globalaccel-bin
  _ZN12KGlobalAccel23stealShortcutSystemwideERK12QKeySequence@Base 4.96.0
  _ZN12KGlobalAccel24findActionNameSystemwideERK12QKeySequence@Base 4.96.0
  _ZN12KGlobalAccel25isGlobalShortcutAvailableERK12QKeySequenceRK7QString@Base 4.96.0
+ _ZN12KGlobalAccel27globalShortcutActiveChangedEP7QActionb@Base 5.94.0
  _ZN12KGlobalAccel29activateGlobalShortcutContextERK7QStringS2_S2_@Base 4.96.0
  _ZN12KGlobalAccel29promptStealShortcutSystemwideEP7QWidgetRK11QStringListRK12QKeySequence@Base 4.96.0
  _ZN12KGlobalAccel29promptStealShortcutSystemwideEP7QWidgetRK5QListI19KGlobalShortcutInfoERK12QKeySequence@Base 4.96.0

@@ -26,12 +26,12 @@ msgstr ""
 "X-Text-Markup: qtrich\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:574
+#: kglobalaccel.cpp:606
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Konflikt med global snarvei"
 
-#: kglobalaccel.cpp:575
+#: kglobalaccel.cpp:607
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -43,12 +43,12 @@ msgstr ""
 "i %3.\n"
 "Vil du bruke kombinasjonen til den nye handlinga i stedet?"
 
-#: kglobalaccel.cpp:583 kglobalaccel.cpp:616
+#: kglobalaccel.cpp:615 kglobalaccel.cpp:648
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Tilordne på nytt"
 
-#: kglobalaccel.cpp:602
+#: kglobalaccel.cpp:634
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
@@ -56,13 +56,13 @@ msgstr ""
 "Tastekombinasjonen «%1» er allerede registrert av programmet %2 for "
 "handling %3:"
 
-#: kglobalaccel.cpp:606
+#: kglobalaccel.cpp:638
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "I konteksten «%1» for handling «%2»\n"
 
-#: kglobalaccel.cpp:608
+#: kglobalaccel.cpp:640
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -72,7 +72,7 @@ msgstr ""
 "Tastekombinasjonen «%1» er registrert av programmet %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:611
+#: kglobalaccel.cpp:643
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konflikt med registrert global snarvei"
