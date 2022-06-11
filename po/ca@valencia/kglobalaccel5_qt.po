@@ -39,7 +39,7 @@ msgid ""
 "\"%2\" in %3.\n"
 "Do you want to reassign it from that action to the current one?"
 msgstr ""
-"La combinació de tecles «%1» ja s'ha assignat a l'acció global «%2» en %3.\n"
+"La combinació de tecles «%1» ya s'ha assignat a l'acció global «%2» en %3.\n"
 "Voleu reassignar-la des d'esta acció a l'acció actual?"
 
 #: kglobalaccel.cpp:615 kglobalaccel.cpp:648
