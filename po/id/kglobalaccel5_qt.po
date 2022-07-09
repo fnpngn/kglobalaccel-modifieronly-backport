@@ -19,12 +19,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:606
+#: kglobalaccel.cpp:607
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Konflik Dengan Pintasan Global"
 
-#: kglobalaccel.cpp:607
+#: kglobalaccel.cpp:608
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -36,25 +36,25 @@ msgstr ""
 "Anda ingin menugaskan ulang kombinasi tombol dari aksi tersebut ke aksi saat "
 "ini?"
 
-#: kglobalaccel.cpp:615 kglobalaccel.cpp:648
+#: kglobalaccel.cpp:616 kglobalaccel.cpp:649
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Tugaskan Ulang"
 
-#: kglobalaccel.cpp:634
+#: kglobalaccel.cpp:635
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 "Kombinasi tombol '%1' telah didaftarkan oleh aplikasi %2 untuk aksi %3:"
 
-#: kglobalaccel.cpp:638
+#: kglobalaccel.cpp:639
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "Dalam konteks '%1' untuk aksi '%2'\n"
 
-#: kglobalaccel.cpp:640
+#: kglobalaccel.cpp:641
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -64,7 +64,7 @@ msgstr ""
 "Kombinasi tombol '%1' telah didaftarkan oleh aplikasi %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:643
+#: kglobalaccel.cpp:644
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konflik Dengan Pintasan Global Terdaftar"

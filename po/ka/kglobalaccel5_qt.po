@@ -13,12 +13,12 @@ msgstr ""
 "X-Qt-Contexts: true\n"
 "X-Generator: Poedit 3.0.1\n"
 
-#: kglobalaccel.cpp:606
+#: kglobalaccel.cpp:607
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "კონფლიქტი გლობალურ მალსახმობთან"
 
-#: kglobalaccel.cpp:607
+#: kglobalaccel.cpp:608
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -29,12 +29,12 @@ msgstr ""
 "„%1“ ღილაკთა კომბინაცია უკვე მინიჭებულია გლობალურ ქმედებაზე „%2“ %3-ში.\n"
 "გსურთ მისი თავ9დაჯ მინიჭება?"
 
-#: kglobalaccel.cpp:615 kglobalaccel.cpp:648
+#: kglobalaccel.cpp:616 kglobalaccel.cpp:649
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "მალსახმობის თავიდან მინიჭება"
 
-#: kglobalaccel.cpp:634
+#: kglobalaccel.cpp:635
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
@@ -42,13 +42,13 @@ msgstr ""
 "ღილაკების მიმდევრობა \"%1\" უკვე რეგისტრირებულია აპლიკაციის (%2) "
 "ქმედებისთვის(%3):"
 
-#: kglobalaccel.cpp:638
+#: kglobalaccel.cpp:639
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "%1-ის კონტექსტში, %2 ქმედებისთვის\n"
 
-#: kglobalaccel.cpp:640
+#: kglobalaccel.cpp:641
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -58,7 +58,7 @@ msgstr ""
 "ღილაკების მიმდევრობა \"%1\" უკვე რეგისტრირებულია აპლიკაციის (%2).\n"
 "%3"
 
-#: kglobalaccel.cpp:643
+#: kglobalaccel.cpp:644
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "კონფლიქტი გლობალურ მალსახმობთან"
