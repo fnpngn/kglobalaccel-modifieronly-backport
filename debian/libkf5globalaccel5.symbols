@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 5.94.0 amd64 arm64 armhf ppc64el s390x
+# SymbolsHelper-Confirmed: 5.96.0 amd64 arm64 armhf ppc64el s390x
 libKF5GlobalAccel.so.5 libkf5globalaccel5 #MINVER#, libkf5globalaccel-bin
 * Build-Depends-Package: libkf5globalaccel-dev
  _ZN12KGlobalAccel10setEnabledEb@Base 4.96.0
@@ -66,5 +66,7 @@ libKF5GlobalAccel.so.5 libkf5globalaccel5 #MINVER#, libkf5globalaccel-bin
  _ZTV19KGlobalShortcutInfo@Base 4.96.0
  _ZlsR13QDBusArgumentRK12QKeySequence@Base 5.90.0
  _ZlsR13QDBusArgumentRK19KGlobalShortcutInfo@Base 4.96.0
+ _ZlsR13QDBusArgumentRKN12KGlobalAccel9MatchTypeE@Base 5.96.0
  _ZrsRK13QDBusArgumentR12QKeySequence@Base 5.90.0
  _ZrsRK13QDBusArgumentR19KGlobalShortcutInfo@Base 4.96.0
+ _ZrsRK13QDBusArgumentRN12KGlobalAccel9MatchTypeE@Base 5.96.0
