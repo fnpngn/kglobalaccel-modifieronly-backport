@@ -43,11 +43,11 @@ struct KGlobalAccelDPrivate {
     void splitComponent(QString &component, QString &context) const
     {
         context = QStringLiteral("default");
-        if (component.indexOf('|') != -1) {
-            QStringList tmp = component.split('|');
-            Q_ASSERT(tmp.size() == 2);
-            component = tmp.at(0);
-            context = tmp.at(1);
+        const int index = component.indexOf('|');
+        if (index != -1) {
+            Q_ASSERT(component.indexOf('|', index + 1) == -1); // Only one '|' character
+            context = component.mid(index + 1);
+            component.truncate(index);
         }
     }
 
@@ -130,15 +130,8 @@ GlobalShortcut *KGlobalAccelDPrivate::addAction(const QStringList &actionId)
     Q_ASSERT(actionId.size() >= 4);
 
     QString componentUnique = actionId.at(KGlobalAccel::ComponentUnique);
-
-    QString contextUnique = QStringLiteral("default");
-
-    if (componentUnique.indexOf('|') != -1) {
-        QStringList tmp = componentUnique.split('|');
-        Q_ASSERT(tmp.size() == 2);
-        componentUnique = tmp.at(0);
-        contextUnique = tmp.at(1);
-    }
+    QString contextUnique;
+    splitComponent(componentUnique, contextUnique);
 
     QStringList actionIdTmp = actionId;
     actionIdTmp.replace(KGlobalAccel::ComponentUnique, componentUnique);
@@ -218,7 +211,7 @@ QList<QStringList> KGlobalAccelD::allMainComponents() const
         emptyList.append(QString());
     }
 
-    const auto components = GlobalShortcutsRegistry::self()->allMainComponents();
+    const auto &components = GlobalShortcutsRegistry::self()->allMainComponents();
     ret.reserve(components.size() * 4);
     for (const KdeDGlobalAccel::Component *component : components) {
         QStringList actionId(emptyList);
@@ -292,7 +285,7 @@ QList<QDBusObjectPath> KGlobalAccelD::allComponents() const
 {
     QList<QDBusObjectPath> allComp;
 
-    const auto lstMainComponents = GlobalShortcutsRegistry::self()->allMainComponents();
+    const auto &lstMainComponents = GlobalShortcutsRegistry::self()->allMainComponents();
     for (const KdeDGlobalAccel::Component *component : lstMainComponents) {
         allComp.append(component->dbusPath());
     }
