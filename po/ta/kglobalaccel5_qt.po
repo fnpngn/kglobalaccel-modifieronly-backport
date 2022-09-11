@@ -21,12 +21,12 @@ msgstr ""
 "X-Generator: Lokalize 21.12.0\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:607
+#: kglobalaccel.cpp:612
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "பொதுவான சுருக்குவழியுடன் முரண்பாடு"
 
-#: kglobalaccel.cpp:608
+#: kglobalaccel.cpp:613
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -38,12 +38,12 @@ msgstr ""
 "பயன்படுத்தப்படுகிறது.\n"
 "அதற்கு பதிலாக தற்போதைய செயலுக்கே இச்சுருக்குவழியை அமர்த்த வேண்டுமா?"
 
-#: kglobalaccel.cpp:616 kglobalaccel.cpp:649
+#: kglobalaccel.cpp:621 kglobalaccel.cpp:654
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "இதற்கே அமர்த்து"
 
-#: kglobalaccel.cpp:635
+#: kglobalaccel.cpp:640
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
@@ -51,13 +51,13 @@ msgstr ""
 "'%1' எனும் விசைக்கூட்டு, ஏற்கனவே %2 எனும் செயலியால் %3 என்ற செயலுக்காக "
 "பயன்படுத்தப்படுகிறது:"
 
-#: kglobalaccel.cpp:639
+#: kglobalaccel.cpp:644
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "'%1' எனும் சூழலில் '%2' எனும் செயலுக்கு\n"
 
-#: kglobalaccel.cpp:641
+#: kglobalaccel.cpp:646
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -67,17 +67,17 @@ msgstr ""
 "'%1' எனும் விசைக்கூட்டு, ஏற்கனவே %2 எனும் செயலியால் பயன்படுத்தப்படுகிறது.\n"
 "%3"
 
-#: kglobalaccel.cpp:644
+#: kglobalaccel.cpp:649
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "பயனிலுள்ள பொது சுருக்குவழியுடன் முரண்பாடு"
 
-#: runtime/main.cpp:41 runtime/main.cpp:43
+#: runtime/main.cpp:42 runtime/main.cpp:44
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "கே.டீ.யீ. பொது சுருக்குவழி சேவை"
 
-#: runtime/main.cpp:46 runtime/main.cpp:47
+#: runtime/main.cpp:47 runtime/main.cpp:48
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "பராமரிப்பாளர்"

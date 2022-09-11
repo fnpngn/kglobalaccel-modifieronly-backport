@@ -76,8 +76,8 @@ org::kde::kglobalaccel::Component *KGlobalAccelPrivate::getComponent(const QStri
         q->connect(component,
                    &org::kde::kglobalaccel::Component::globalShortcutReleased,
                    q,
-                   [this](const QString &componentUnique, const QString &shortcutUnique, qlonglong timestamp) {
-                       invokeDeactivate(componentUnique, shortcutUnique, timestamp);
+                   [this](const QString &componentUnique, const QString &shortcutUnique, qlonglong) {
+                       invokeDeactivate(componentUnique, shortcutUnique);
                    });
 
         components[componentUnique] = component;
@@ -283,7 +283,11 @@ void KGlobalAccelPrivate::remove(QAction *action, Removal removal)
 
         if (!action->property("isConfigurationAction").toBool()) {
             // If it's a session shortcut unregister it.
-            action->objectName().startsWith(QLatin1String("_k_session:")) ? unregister(actionId) : setInactive(actionId);
+            if (action->objectName().startsWith(QLatin1String("_k_session:"))) {
+                unregister(actionId);
+            } else {
+                setInactive(actionId);
+            }
         }
     }
 
@@ -403,9 +407,10 @@ QList<int> KGlobalAccelPrivate::intListFromShortcut(const QList<QKeySequence> &c
 QList<QKeySequence> KGlobalAccelPrivate::shortcutFromIntList(const QList<int> &list)
 {
     QList<QKeySequence> ret;
-    for (int i : list) {
-        ret.append(i);
-    }
+    ret.reserve(list.size());
+    std::transform(list.begin(), list.end(), std::back_inserter(ret), [](int i) {
+        return QKeySequence(i);
+    });
     return ret;
 }
 
@@ -492,7 +497,7 @@ void KGlobalAccelPrivate::invokeAction(const QString &componentUnique, const QSt
     action->trigger();
 }
 
-void KGlobalAccelPrivate::invokeDeactivate(const QString &componentUnique, const QString &actionUnique, qlonglong timestamp)
+void KGlobalAccelPrivate::invokeDeactivate(const QString &componentUnique, const QString &actionUnique)
 {
     QAction *action = findAction(componentUnique, actionUnique);
     if (!action) {

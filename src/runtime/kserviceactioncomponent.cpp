@@ -7,7 +7,6 @@
 */
 
 #include "kserviceactioncomponent.h"
-#include "globalshortcutcontext.h"
 #include "logging_p.h"
 
 #include <QDBusConnectionInterface>
@@ -17,10 +16,8 @@
 #include <KShell>
 #include <KWindowSystem>
 
-namespace KdeDGlobalAccel
-{
-KServiceActionComponent::KServiceActionComponent(const QString &serviceStorageId, const QString &friendlyName, GlobalShortcutsRegistry *registry)
-    : Component(serviceStorageId, friendlyName, registry)
+KServiceActionComponent::KServiceActionComponent(const QString &serviceStorageId, const QString &friendlyName)
+    : Component(serviceStorageId, friendlyName)
     , m_serviceStorageId(serviceStorageId)
 {
     QString filePath = QStandardPaths::locate(QStandardPaths::GenericDataLocation, QStringLiteral("kglobalaccel/") + serviceStorageId);
@@ -66,7 +63,7 @@ void KServiceActionComponent::runProcess(const KConfigGroup &group, const QStrin
         p.setArguments(args);
         QProcessEnvironment env = QProcessEnvironment::systemEnvironment();
         if (!token.isEmpty()) {
-            env.insert("XDG_ACTIVATION_TOKEN", token);
+            env.insert(QStringLiteral("XDG_ACTIVATION_TOKEN"), token);
         }
         p.setProcessEnvironment(env);
         if (!p.startDetached()) {
@@ -77,13 +74,12 @@ void KServiceActionComponent::runProcess(const KConfigGroup &group, const QStrin
     const auto kstart = QStandardPaths::findExecutable(QStringLiteral("kstart5"));
     if (!kstart.isEmpty()) {
         if (group.name() == QLatin1String("Desktop Entry") && m_isInApplicationsDir) {
-            args.prepend(QFileInfo(m_desktopFile->fileName()).completeBaseName());
-            args.prepend(QStringLiteral("--application"));
+            startDetachedWithToken(kstart, {QStringLiteral("--application"), QFileInfo(m_desktopFile->fileName()).completeBaseName()});
         } else {
             args.prepend(command);
             args.prepend(QStringLiteral("--"));
+            startDetachedWithToken(kstart, args);
         }
-        startDetachedWithToken(kstart, args);
         return;
     }
 
@@ -188,12 +184,7 @@ bool KServiceActionComponent::cleanUp()
         shortcut->setIsPresent(false);
     }
 
-    m_desktopFile->desktopGroup().writeEntry("NoDisplay", true);
-    m_desktopFile->desktopGroup().sync();
-
     return Component::cleanUp();
 }
-
-} // namespace KdeDGlobalAccel
 
 #include "moc_kserviceactioncomponent.cpp"

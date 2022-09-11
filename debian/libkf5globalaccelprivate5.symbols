@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 5.94.0 amd64 arm64 armhf ppc64el s390x
+# SymbolsHelper-Confirmed: 5.98.0 amd64 arm64 armhf ppc64el riscv64 s390x
 libKF5GlobalAccelPrivate.so.5 libkf5globalaccelprivate5 #MINVER#
 * Build-Depends-Package: libkf5globalaccel-dev
  _ZN13KGlobalAccelD10doRegisterERK11QStringList@Base 5.11.0+git
@@ -41,6 +41,10 @@ libKF5GlobalAccelPrivate.so.5 libkf5globalaccelprivate5 #MINVER#
  _ZN23KGlobalAccelInterfaceV216staticMetaObjectE@Base 5.94.0
  _ZN23KGlobalAccelInterfaceV2C1EP7QObject@Base 5.94.0
  _ZN23KGlobalAccelInterfaceV2C2EP7QObject@Base 5.94.0
+ _ZN5Utils10reverseKeyERK12QKeySequence@Base 5.98.0
+ _ZN5Utils14matchSequencesERK12QKeySequenceRK5QListIS0_E@Base 5.98.0
+ _ZN5Utils7cropKeyERK12QKeySequencei@Base 5.98.0
+ _ZN5Utils9mangleKeyERK12QKeySequence@Base 5.98.0
  _ZNK13KGlobalAccelD10actionListERK12QKeySequence@Base 5.90.0
  _ZNK13KGlobalAccelD10metaObjectEv@Base 5.11.0+git
  _ZNK13KGlobalAccelD12getComponentERK7QString@Base 5.11.0+git
