@@ -32,12 +32,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:607
+#: kglobalaccel.cpp:612
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Conflict met algemene sneltoets"
 
-#: kglobalaccel.cpp:608
+#: kglobalaccel.cpp:613
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -50,12 +50,12 @@ msgstr ""
 "Wilt u deze toetscombinatie daar verwijderen en toewijzen aan de huidige "
 "actie?"
 
-#: kglobalaccel.cpp:616 kglobalaccel.cpp:649
+#: kglobalaccel.cpp:621 kglobalaccel.cpp:654
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Opnieuw toewijzen"
 
-#: kglobalaccel.cpp:635
+#: kglobalaccel.cpp:640
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
@@ -63,13 +63,13 @@ msgstr ""
 "De toetsencombinatie '%1' is geregistreerd door het programma %2 voor de "
 "actie %3:"
 
-#: kglobalaccel.cpp:639
+#: kglobalaccel.cpp:644
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "In context '%1' voor actie '%2'\n"
 
-#: kglobalaccel.cpp:641
+#: kglobalaccel.cpp:646
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -79,17 +79,17 @@ msgstr ""
 "De toetscombinatie '%1' is geregistreerd door applicatie %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:644
+#: kglobalaccel.cpp:649
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Conflict met geregistreerde algemene sneltoets"
 
-#: runtime/main.cpp:41 runtime/main.cpp:43
+#: runtime/main.cpp:42 runtime/main.cpp:44
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "Service voor KDE algemene sneltoetsen"
 
-#: runtime/main.cpp:46 runtime/main.cpp:47
+#: runtime/main.cpp:47 runtime/main.cpp:48
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Onderhouder"

@@ -20,12 +20,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:607
+#: kglobalaccel.cpp:612
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Конфликт с глобална клавишна комбинация"
 
-#: kglobalaccel.cpp:608
+#: kglobalaccel.cpp:613
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -36,25 +36,25 @@ msgstr ""
 "Клавишната комбинация \"%1\" вече е зададена за действието \"%2\" в %3.\n"
 "Искате ли тя да бъде зададена за това действие?"
 
-#: kglobalaccel.cpp:616 kglobalaccel.cpp:649
+#: kglobalaccel.cpp:621 kglobalaccel.cpp:654
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Преназначаване"
 
-#: kglobalaccel.cpp:635
+#: kglobalaccel.cpp:640
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr ""
 "Клавишната комбинация \"%1\" е зададена от приложението %2 за действие %3:"
 
-#: kglobalaccel.cpp:639
+#: kglobalaccel.cpp:644
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "В контекста на \"%1\" за действие \"%2\"\n"
 
-#: kglobalaccel.cpp:641
+#: kglobalaccel.cpp:646
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -64,17 +64,17 @@ msgstr ""
 "Клавишната комбинация \"%1\" вече е зададена за %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:644
+#: kglobalaccel.cpp:649
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Конфликт с глобална клавишна комбинация"
 
-#: runtime/main.cpp:41 runtime/main.cpp:43
+#: runtime/main.cpp:42 runtime/main.cpp:44
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "Услуга за клавишни комбинации на KDE"
 
-#: runtime/main.cpp:46 runtime/main.cpp:47
+#: runtime/main.cpp:47 runtime/main.cpp:48
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Поддръжка"

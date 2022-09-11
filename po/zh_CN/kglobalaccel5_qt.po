@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
-"PO-Revision-Date: 2022-07-30 15:54\n"
+"PO-Revision-Date: 2022-08-20 14:17\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
@@ -15,12 +15,12 @@ msgstr ""
 "X-Crowdin-File: /kf5-trunk/messages/kglobalaccel/kglobalaccel5_qt.pot\n"
 "X-Crowdin-File-ID: 5543\n"
 
-#: kglobalaccel.cpp:607
+#: kglobalaccel.cpp:612
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "与全局快捷键冲突"
 
-#: kglobalaccel.cpp:608
+#: kglobalaccel.cpp:613
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -31,24 +31,24 @@ msgstr ""
 "按键/按键组合“%1”已被分配给“%3”的全局操作“%2”。\n"
 "您想要将该按键/按键组合分配给当前操作吗？"
 
-#: kglobalaccel.cpp:616 kglobalaccel.cpp:649
+#: kglobalaccel.cpp:621 kglobalaccel.cpp:654
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "重新分配"
 
-#: kglobalaccel.cpp:635
+#: kglobalaccel.cpp:640
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "按键/按键组合“%1”已被应用程序 %2 注册给 %3 操作："
 
-#: kglobalaccel.cpp:639
+#: kglobalaccel.cpp:644
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "在操作“%2”的“%1”条件下\n"
 
-#: kglobalaccel.cpp:641
+#: kglobalaccel.cpp:646
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -58,17 +58,17 @@ msgstr ""
 "按键/按键组合“%1”已被应用程序 %2 注册。\n"
 "%3"
 
-#: kglobalaccel.cpp:644
+#: kglobalaccel.cpp:649
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "与已注册的全局快捷键冲突"
 
-#: runtime/main.cpp:41 runtime/main.cpp:43
+#: runtime/main.cpp:42 runtime/main.cpp:44
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE 全局快捷键服务"
 
-#: runtime/main.cpp:46 runtime/main.cpp:47
+#: runtime/main.cpp:47 runtime/main.cpp:48
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "项目负责人"

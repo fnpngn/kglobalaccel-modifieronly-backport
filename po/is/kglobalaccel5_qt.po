@@ -23,12 +23,12 @@ msgstr ""
 "Plural-Forms: Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Qt-Contexts: true\n"
 
-#: kglobalaccel.cpp:607
+#: kglobalaccel.cpp:612
 msgctxt "KGlobalAccel|"
 msgid "Conflict with Global Shortcut"
 msgstr "Árekstur við víðværa flýtilykla kerfisins"
 
-#: kglobalaccel.cpp:608
+#: kglobalaccel.cpp:613
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -40,24 +40,24 @@ msgstr ""
 "%3.\n"
 "Viltu breyta henni úr þeirri aðgerð í núverandi aðgerð?"
 
-#: kglobalaccel.cpp:616 kglobalaccel.cpp:649
+#: kglobalaccel.cpp:621 kglobalaccel.cpp:654
 msgctxt "KGlobalAccel|"
 msgid "Reassign"
 msgstr "Endurúthluta"
 
-#: kglobalaccel.cpp:635
+#: kglobalaccel.cpp:640
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "The '%1' key combination is registered by application %2 for action %3:"
 msgstr "Lyklasamsetningin '%1' er skráð af forritinu %2 fyrir aðgerðina %3:"
 
-#: kglobalaccel.cpp:639
+#: kglobalaccel.cpp:644
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid "In context '%1' for action '%2'\n"
 msgstr "Í samhengi '%1' fyrir aðgerð '%2'\n"
 
-#: kglobalaccel.cpp:641
+#: kglobalaccel.cpp:646
 #, qt-format
 msgctxt "KGlobalAccel|"
 msgid ""
@@ -67,17 +67,17 @@ msgstr ""
 "Lyklasamsetningin '%1' er skráð af forritinu %2.\n"
 "%3"
 
-#: kglobalaccel.cpp:644
+#: kglobalaccel.cpp:649
 msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Árekstur við víðværan flýtilykil kerfisins"
 
-#: runtime/main.cpp:41 runtime/main.cpp:43
+#: runtime/main.cpp:42 runtime/main.cpp:44
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE-víðtæk flýtilyklaþjónusta"
 
-#: runtime/main.cpp:46 runtime/main.cpp:47
+#: runtime/main.cpp:47 runtime/main.cpp:48
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Umsjónarmaður"
