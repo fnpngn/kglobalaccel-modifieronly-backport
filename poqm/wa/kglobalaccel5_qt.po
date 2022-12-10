@@ -56,7 +56,7 @@ msgstr "Raroyî"
 #, fuzzy, qt-format
 #| msgid "Shortcut '%1' in Application %2 for action %3\n"
 msgctxt "KGlobalAccel|"
-msgid "The '%1' key combination is registered by application %2 for action %3:"
+msgid "The '%1' key combination is registered by application %2 for action %3."
 msgstr "Rascourti '%1' e programe %2 pol faitindje %3\n"
 
 #: kglobalaccel.cpp:644
@@ -80,12 +80,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Gn a fortcherwaedje avou les rascourtis globås"
 
-#: runtime/main.cpp:42 runtime/main.cpp:44
+#: runtime/main.cpp:43 runtime/main.cpp:45
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr ""
 
-#: runtime/main.cpp:47 runtime/main.cpp:48
+#: runtime/main.cpp:48 runtime/main.cpp:49
 #, fuzzy
 #| msgid "Maintainer"
 msgctxt "QObject|"

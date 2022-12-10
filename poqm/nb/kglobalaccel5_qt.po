@@ -51,10 +51,8 @@ msgstr "Tilordne på nytt"
 #: kglobalaccel.cpp:640
 #, qt-format
 msgctxt "KGlobalAccel|"
-msgid "The '%1' key combination is registered by application %2 for action %3:"
+msgid "The '%1' key combination is registered by application %2 for action %3."
 msgstr ""
-"Tastekombinasjonen «%1» er allerede registrert av programmet %2 for "
-"handling %3:"
 
 #: kglobalaccel.cpp:644
 #, qt-format
@@ -77,12 +75,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Konflikt med registrert global snarvei"
 
-#: runtime/main.cpp:42 runtime/main.cpp:44
+#: runtime/main.cpp:43 runtime/main.cpp:45
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "KDE-tjeneste forr globale hurtigtaster"
 
-#: runtime/main.cpp:47 runtime/main.cpp:48
+#: runtime/main.cpp:48 runtime/main.cpp:49
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Vedlikeholder:"
