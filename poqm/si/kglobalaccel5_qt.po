@@ -51,7 +51,7 @@ msgstr "යළි පැවරීම"
 #| msgid ""
 #| "The '%1' key combination is registered by application %2 for action %3:"
 msgctxt "KGlobalAccel|"
-msgid "The '%1' key combination is registered by application %2 for action %3:"
+msgid "The '%1' key combination is registered by application %2 for action %3."
 msgstr "'%1' යතුරු සංයෝජනය %2 වැඩසටහනේ %3 ක්‍රියාව සඳහා ලියාපදිංවි කර ඇත:"
 
 #: kglobalaccel.cpp:644
@@ -81,12 +81,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "ලියාපදිංචි කළ ලෝකව්‍යාප්ත කෙටි මං සමඟ ගැටේ"
 
-#: runtime/main.cpp:42 runtime/main.cpp:44
+#: runtime/main.cpp:43 runtime/main.cpp:45
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr ""
 
-#: runtime/main.cpp:47 runtime/main.cpp:48
+#: runtime/main.cpp:48 runtime/main.cpp:49
 #, fuzzy
 #| msgid "Maintainer"
 msgctxt "QObject|"

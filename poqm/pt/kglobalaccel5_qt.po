@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: kglobalaccel5_qt\n"
-"PO-Revision-Date: 2015-05-07 11:38+0100\n"
+"PO-Revision-Date: 2022-11-28 18:13+0000\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
 "Language: pt\n"
@@ -35,9 +35,9 @@ msgstr "Atribuir de Novo"
 #: kglobalaccel.cpp:640
 #, qt-format
 msgctxt "KGlobalAccel|"
-msgid "The '%1' key combination is registered by application %2 for action %3:"
+msgid "The '%1' key combination is registered by application %2 for action %3."
 msgstr ""
-"A combinação de teclas '%1' está registada pela aplicação %2 para a acção %3:"
+"A combinação de teclas '%1' está registada pela aplicação %2 para a acção %3."
 
 #: kglobalaccel.cpp:644
 #, qt-format
@@ -60,12 +60,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "Conflito com o Atalho Global Registado"
 
-#: runtime/main.cpp:42 runtime/main.cpp:44
+#: runtime/main.cpp:43 runtime/main.cpp:45
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr "Serviço de Atalhos Globais do KDE"
 
-#: runtime/main.cpp:47 runtime/main.cpp:48
+#: runtime/main.cpp:48 runtime/main.cpp:49
 msgctxt "QObject|"
 msgid "Maintainer"
 msgstr "Manutenção"

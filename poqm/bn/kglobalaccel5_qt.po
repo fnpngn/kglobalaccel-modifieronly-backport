@@ -53,7 +53,7 @@ msgstr "Reassign"
 #: kglobalaccel.cpp:640
 #, fuzzy, qt-format
 msgctxt "KGlobalAccel|"
-msgid "The '%1' key combination is registered by application %2 for action %3:"
+msgid "The '%1' key combination is registered by application %2 for action %3."
 msgstr " '%1' মূখ্য সম্মিলন ক্রিয়া %3এর জন্য অ্যাপলিকেশন %2এর মধ্যে নিবন্ধন করা হয়:"
 
 #: kglobalaccel.cpp:644
@@ -81,12 +81,12 @@ msgctxt "KGlobalAccel|"
 msgid "Conflict With Registered Global Shortcut"
 msgstr "পূর্বনির্দিষ্ট গ্লোবাল শর্টকাটের সঙ্গে বিরোধ"
 
-#: runtime/main.cpp:42 runtime/main.cpp:44
+#: runtime/main.cpp:43 runtime/main.cpp:45
 msgctxt "QObject|"
 msgid "KDE Global Shortcuts Service"
 msgstr ""
 
-#: runtime/main.cpp:47 runtime/main.cpp:48
+#: runtime/main.cpp:48 runtime/main.cpp:49
 #, fuzzy
 #| msgid "Maintainer"
 msgctxt "QObject|"
