@@ -1,3 +1,9 @@
+kglobalaccel (5.102.0-0ubuntu1) lunar; urgency=medium
+
+  * New upstream release (5.102.0)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 05 Feb 2023 15:56:51 +0000
+
 kglobalaccel (5.101.0-0ubuntu1) lunar; urgency=medium
 
   * New upstream release (5.101.0)
