@@ -13,6 +13,7 @@
 #include "kglobalshortcutinfo_p.h"
 #include "kserviceactioncomponent.h"
 #include "logging_p.h"
+#include "sequencehelpers_p.h"
 #include <config-kglobalaccel.h>
 
 #include <KDesktopFile>
@@ -218,26 +219,48 @@ GlobalShortcutsRegistry *GlobalShortcutsRegistry::self()
  */
 static void correctKeyEvent(int &keyQt)
 {
-    switch (keyQt) {
-    case Qt::ShiftModifier | Qt::Key_Shift:
-        keyQt = Qt::Key_Shift;
+    int keyMod = keyQt & Qt::KeyboardModifierMask;
+    int keySym = keyQt & ~Qt::KeyboardModifierMask;
+    switch (keySym) {
+    case Qt::Key_Super_L:
+    case Qt::Key_Super_R:
+        keySym = Qt::Key_Meta;
+        keyMod |= Qt::MetaModifier;
         break;
-    case Qt::ControlModifier | Qt::Key_Control:
-        keyQt = Qt::Key_Control;
-        break;
-    case Qt::AltModifier | Qt::Key_Alt:
-        keyQt = Qt::Key_Alt;
-        break;
-    case Qt::MetaModifier | Qt::Key_Meta:
-        keyQt = Qt::Key_Meta;
+    case Qt::Key_SysReq:
+        // Known limitation:
+        //     When shortcut is Mod(s)+Alt+Print, only works when Alt is released before Mod(s),
+        //     Does not work with multikey shortcuts.
+        // When the user presses Mod(s)+Alt+Print, the SysReq event is fired only
+        // when the Alt key is released. Before we get the Mod(s)+SysReq event, we
+        // first get a Mod(s)+Alt event, breaking multikey shortcuts.
+        keySym = Qt::Key_Print;
+        keyMod |= Qt::AltModifier;
         break;
     }
+    keyQt = keySym | keyMod;
 }
 
 bool GlobalShortcutsRegistry::keyPressed(int keyQt)
 {
     correctKeyEvent(keyQt);
-    return processKey(keyQt);
+    const int key = keyQt & ~Qt::KeyboardModifierMask;
+    const Qt::KeyboardModifiers modifiers = static_cast<Qt::KeyboardModifiers>(keyQt & Qt::KeyboardModifierMask);
+    switch (key) {
+    case Qt::Key_Shift:
+    case Qt::Key_Control:
+    case Qt::Key_Alt:
+    case Qt::Key_Super_L:
+    case Qt::Key_Super_R:
+    case Qt::Key_Meta:
+        m_state = PressingModifierOnly;
+        m_currentModifiers = Utils::keyToModifier(key) | modifiers;
+        return false;
+    default:
+        m_state = Normal;
+        m_currentModifiers = modifiers;
+        return processKey(keyQt);
+    }
 }
 
 bool GlobalShortcutsRegistry::processKey(int keyQt)
@@ -338,12 +361,42 @@ bool GlobalShortcutsRegistry::processKey(int keyQt)
 
 bool GlobalShortcutsRegistry::keyReleased(int keyQt)
 {
-    Q_UNUSED(keyQt)
+    correctKeyEvent(keyQt);
+    bool handled = false;
+    const int key = keyQt & ~Qt::KeyboardModifierMask;
+    const Qt::KeyboardModifiers modifiers = static_cast<Qt::KeyboardModifiers>(keyQt & Qt::KeyboardModifierMask);
+    switch (key) {
+    case Qt::Key_Super_L:
+    case Qt::Key_Super_R:
+    case Qt::Key_Meta:
+    case Qt::Key_Shift:
+    case Qt::Key_Control:
+    case Qt::Key_Alt: {
+        constexpr auto releaseTimeout = std::chrono::milliseconds(200);
+        const auto currentTime = std::chrono::steady_clock::now().time_since_epoch();
+        if (m_state == PressingModifierOnly) {
+            m_modifierOnlyModifiers = m_currentModifiers;
+            m_state = ReleasingModifierOnly;
+            m_modifierFirstReleaseTime = currentTime;
+        }
+        m_currentModifiers = modifiers & ~Utils::keyToModifier(key);
+        if (m_state == ReleasingModifierOnly && !m_currentModifiers) {
+            m_state = Normal;
+            if (currentTime - m_modifierFirstReleaseTime < releaseTimeout) {
+                handled = processKey(m_modifierOnlyModifiers);
+            }
+        }
+        break;
+    }
+    default:
+        m_state = Normal;
+        break;
+    }
     if (m_lastShortcut) {
         m_lastShortcut->context()->component()->emitGlobalShortcutReleased(*m_lastShortcut);
         m_lastShortcut = nullptr;
     }
-    return false;
+    return handled;
 }
 
 Component *GlobalShortcutsRegistry::createComponent(const QString &uniqueName, const QString &friendlyName)
