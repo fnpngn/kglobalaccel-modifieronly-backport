@@ -21,3 +21,6 @@ if (BUILD_RUNTIME)
         LINK_LIBRARIES Qt${QT_MAJOR_VERSION}::Test KF5::GlobalAccelPrivate ${additionalLibraries}
     )
 endif()
+add_library(dummyplugin OBJECT dummy.cpp)
+target_compile_definitions(dummyplugin PRIVATE QT_STATICPLUGIN)
+target_link_libraries(dummyplugin K::KGlobalAccelD)
