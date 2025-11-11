@@ -547,7 +547,7 @@ void KGlobalShortcutTest::testMangle()
     };
 
     for (const auto &pair : values) {
-        QCOMPARE(Utils::mangleKey(pair.first), pair.second);
+        QCOMPARE(Utils::normalizeSequence(pair.first), pair.second);
     }
 }
 
