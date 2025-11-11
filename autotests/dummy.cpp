@@ -18,7 +18,7 @@ KGlobalAccelImpl *KGlobalAccelImpl::instance()
 }
 
 KGlobalAccelImpl::KGlobalAccelImpl(QObject *parent)
-    : KGlobalAccelInterface(parent)
+    : KGlobalAccelInterfaceV2(parent)
 {
 }
 

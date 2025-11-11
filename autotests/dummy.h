@@ -8,7 +8,7 @@
 #ifndef DUMMY_H
 #define DUMMY_H
 
-#include "kglobalaccel_interface.h"
+#include "../src/runtime/kglobalaccel_interface.h"
 
 #include <QObject>
 
@@ -18,11 +18,11 @@
  * The KGlobalAccel private class handles grabbing of global keys,
  * and notification of when these keys are pressed.
  */
-class KGlobalAccelImpl : public KGlobalAccelInterface
+class KGlobalAccelImpl : public KGlobalAccelInterfaceV2
 {
     Q_OBJECT
     Q_PLUGIN_METADATA(IID "org.kde.kglobalaccel5.KGlobalAccelInterface" FILE "dummy.json")
-    Q_INTERFACES(KGlobalAccelInterface)
+    Q_INTERFACES(KGlobalAccelInterfaceV2)
 
 public:
     KGlobalAccelImpl(QObject *parent = nullptr);

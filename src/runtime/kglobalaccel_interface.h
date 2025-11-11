@@ -11,11 +11,12 @@
 
 #include <QObject>
 
-#include "kf5globalaccelprivate_export.h"
+#include "../src/runtime/kf5globalaccelprivate_export.h"
 
 class GlobalShortcutsRegistry;
 
 #define KGlobalAccelInterface_iid "org.kde.kglobalaccel5.KGlobalAccelInterface"
+#define KGlobalAccelInterfaceV2_iid "org.kde.kglobalaccel5.KGlobalAccelInterfaceV2"
 
 /**
  * Abstract interface for plugins to implement
@@ -105,5 +106,6 @@ protected:
 };
 
 Q_DECLARE_INTERFACE(KGlobalAccelInterface, KGlobalAccelInterface_iid)
+Q_DECLARE_INTERFACE(KGlobalAccelInterfaceV2, KGlobalAccelInterfaceV2_iid)
 
 #endif
