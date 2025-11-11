@@ -64,26 +64,6 @@ protected:
     bool keyPressed(int keyQt);
     void grabKeys();
     void ungrabKeys();
-
-    class Private;
-    QScopedPointer<Private> d;
-};
-
-class KGLOBALACCELPRIVATE_EXPORT KGlobalAccelInterfaceV2 : public KGlobalAccelInterface
-{
-    Q_OBJECT
-public:
-    KGlobalAccelInterfaceV2(QObject *parent);
-
-protected:
-    /**
-     * Called by the implementation to inform us about key releases
-     *
-     * @param keyQt the key that was just released
-     *
-     * @returns @c true if the key was handled
-     **/
-    bool keyReleased(int keyQt);
     /**
      * Called by the implementation to inform us about pointer presses
      * Currently only used for clearing modifier only shortcuts
@@ -105,6 +85,23 @@ protected:
 
     class Private;
     QScopedPointer<Private> d;
+};
+
+class KGLOBALACCELPRIVATE_EXPORT KGlobalAccelInterfaceV2 : public KGlobalAccelInterface
+{
+    Q_OBJECT
+public:
+    KGlobalAccelInterfaceV2(QObject *parent);
+
+protected:
+    /**
+     * Called by the implementation to inform us about key releases
+     *
+     * @param keyQt the key that was just released
+     *
+     * @returns @c true if the key was handled
+     **/
+    bool keyReleased(int keyQt);    
 };
 
 Q_DECLARE_INTERFACE(KGlobalAccelInterface, KGlobalAccelInterface_iid)
