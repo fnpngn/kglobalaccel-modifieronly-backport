@@ -11,7 +11,7 @@
 
 #include <QObject>
 
-#include "../src/runtime/kf5globalaccelprivate_export.h"
+#include "kf5globalaccelprivate_export.h"
 
 class GlobalShortcutsRegistry;
 
